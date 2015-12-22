@@ -1,0 +1,33 @@
+#MegaMek
+1. Edit history.txt and MegaMek.java version numbers
+2. Export new Official Unit List with java -jar MegaMek.jar -oul
+3. Commit & push with development snapshot <version>
+4. Run ant -f packaging.xml
+5. Close all tickets for the release
+6. Go to https://sourceforge.net/projects/megamek/files/development/
+7. Click add folder, create one named "snapshot yyyy-mm-dd" with the current date
+8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+
+#MegaMekLab
+1. Edit history.txt and MegaMekLab.java version numbers
+2. Commit & push with development snapshot <version>
+3. Run ant -f packaging.xml
+4. Close all tickets for the release
+5. Go to https://sourceforge.net/projects/megameklab/files/megameklab/
+6. Click add folder, create one named "MegaMekLab <version>"
+7. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+
+#MekHQ
+1. Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
+2. Commit & push with development snapshot <version>
+3. Run ant -f packaging.xml
+4. Close all tickets for the release
+5. Go to https://sourceforge.net/projects/mekhq/files/development/
+6. Click add folder, create one named "MekHQ-<version>" with the current date
+7. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+
+#Post Packaging
+1. Update the dowload links on megamek.info/downloads
+2. Create a new release thread on the bt forums, and a new blog post on the main page
+3. Set up MegaMek.java and history.txt with next dev version #
+4. Commit each project as ready to develop <version>
