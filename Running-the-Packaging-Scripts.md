@@ -9,22 +9,24 @@
 8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
 
 #MegaMekLab
-1. Edit history.txt and MegaMekLab.java version numbers
-2. Commit & push with development snapshot <version>
-3. Run ant -f packaging.xml
-4. Close all tickets for the release
-5. Go to https://sourceforge.net/projects/megameklab/files/megameklab/
-6. Click add folder, create one named "MegaMekLab <version>"
-7. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+1. Add the new MegaMek.jar that was built above
+2. Edit history.txt and MegaMekLab.java version numbers
+3. Commit & push with development snapshot <version>
+4. Run ant -f packaging.xml
+5. Close all tickets for the release
+6. Go to https://sourceforge.net/projects/megameklab/files/megameklab/
+7. Click add folder, create one named "MegaMekLab <version>"
+8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
 
 #MekHQ
-1. Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
-2. Commit & push with development snapshot <version>
-3. Run ant -f packaging.xml
-4. Close all tickets for the release
-5. Go to https://sourceforge.net/projects/mekhq/files/development/
-6. Click add folder, create one named "MekHQ-<version>" with the current date
-7. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+1. Add the new MegaMek.jar and MegaMekLab.jar files created by the 2 previous builds above
+2. Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
+3. Commit & push with development snapshot <version>
+4. Run ant -f packaging.xml
+5. Close all tickets for the release
+6. Go to https://sourceforge.net/projects/mekhq/files/development/
+7. Click add folder, create one named "MekHQ-<version>" with the current date
+8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
 
 #Post Packaging
 1. Update the dowload links on megamek.info/downloads
