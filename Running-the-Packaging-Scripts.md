@@ -29,5 +29,7 @@
 #Post Packaging
 1. Update the dowload links on megamek.info/downloads
 2. Create a new release thread on the bt forums, and a new blog post on the main page
-3. Set up MegaMek.java and history.txt with next dev version #
-4. Commit each project as ready to develop <version>
+3. Set up MegaMek.java and history.txt with next dev version number
+4. Set up MegaMekLab.java and history.txt with next dev version number
+5. Set up MekHQ.properties, packaging.xml, packaging_local.xml, and history.txt with next dev version number
+6. Commit each project as ready to develop <version>
