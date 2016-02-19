@@ -3,9 +3,9 @@
 3. Choose the Clone URI
 4. Click Next
 5. Put in the appropriate git URI
-    git://git.code.sf.net/p/megamek/git
-    git://git.code.sf.net/p/megameklab/git
-    git://git.code.sf.net/p/mekhq/git
+    git@github.com:MegaMek/megamek.git
+    git@github.com:MegaMek/megameklab.git
+    git@github.com:MegaMek/mekhq.git
 6. Click Next
 7. Click Next
 8. Choose a Location
