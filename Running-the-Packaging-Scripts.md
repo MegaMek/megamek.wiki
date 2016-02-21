@@ -4,29 +4,32 @@
 3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
-6. Go to https://sourceforge.net/projects/megamek/files/development/
-7. Click add folder, create one named "snapshot yyyy-mm-dd" with the current date
-8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+6. Go to https://github.com/MegaMek/megamek/releases/new
+7. Upload the release zips and copy the changelog for that version (pull history.txt section for that version)
+8. Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
+9. Set release title to the release version as well, then click Publish Release
 
 #MegaMekLab
 1. Add the new MegaMek.jar that was built above
 2. Edit history.txt and MegaMekLab.java version numbers
-3. Commit & push with development snapshot >version<
+3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
-6. Go to https://sourceforge.net/projects/megameklab/files/megameklab/
-7. Click add folder, create one named "MegaMekLab >version<"
-8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+6. Go to https://github.com/MegaMek/megamek/releases/new
+7. Upload the release zips and copy the changelog for that version (pull history.txt section for that version)
+8. Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
+9. Set release title to the release version as well, then click Publish Release
 
 #MekHQ
 1. Add the new MegaMek.jar and MegaMekLab.jar files created by the 2 previous builds above
 2. Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
-3. Commit & push with development snapshot >version<
+3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
-6. Go to https://sourceforge.net/projects/mekhq/files/development/
-7. Click add folder, create one named "MekHQ->version<" with the current date
-8. Upload the release zips to that folder, and add a readme.txt with just the changes from that version (pull history.txt section for that version)
+6. Go to https://github.com/MegaMek/megamek/releases/new
+7. Upload the release zips and copy the changelog for that version (pull history.txt section for that version)
+8. Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
+9. Set release title to the release version as well, then click Publish Release
 
 #Post Packaging
 1. Update the dowload links on megamek.info/downloads
@@ -34,4 +37,4 @@
 3. Set up MegaMek.java and history.txt with next dev version number
 4. Set up MegaMekLab.java and history.txt with next dev version number
 5. Set up MekHQ.properties, packaging.xml, packaging_local.xml, and history.txt with next dev version number
-6. Commit each project as ready to develop <version>
+6. Commit each project as ready to develop &lt;version&gt;
