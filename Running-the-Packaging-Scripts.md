@@ -1,7 +1,7 @@
 #MegaMek
 1. Edit history.txt and MegaMek.java version numbers
 2. Export new Official Unit List with java -jar MegaMek.jar -oul
-3. Commit & push with development snapshot &gt;version&lt;
+3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
 6. Go to https://sourceforge.net/projects/megamek/files/development/
