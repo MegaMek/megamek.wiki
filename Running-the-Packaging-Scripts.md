@@ -15,7 +15,7 @@
 3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
-6. Go to https://github.com/MegaMek/megamek/releases/new
+6. Go to https://github.com/MegaMek/megameklab/releases/new
 7. Upload the release zips and copy the changelog for that version (pull history.txt section for that version)
 8. Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
 9. Set release title to the release version as well, then click Publish Release
@@ -26,7 +26,7 @@
 3. Commit & push with development snapshot &lt;version&gt;
 4. Run ant -f packaging.xml
 5. Close all tickets for the release
-6. Go to https://github.com/MegaMek/megamek/releases/new
+6. Go to https://github.com/MegaMek/mekhq/releases/new
 7. Upload the release zips and copy the changelog for that version (pull history.txt section for that version)
 8. Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
 9. Set release title to the release version as well, then click Publish Release
