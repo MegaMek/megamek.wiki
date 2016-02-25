@@ -1,13 +1,13 @@
 Many people have had issues over the years I've been a staff member on these projects that are related to the default memory settings. To help us with these issues, I've outlined some things one can do in order to alleviate this, and also find out what is the maximum you can set your memory to.
 
 ##Know what your JVM can do##
-First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...
-Any OS with 'awk' (ie Linux, Unix, or Windows with [UnxUtils](http://unxutils.sourceforge.net/) installed and on the PATH environment variable):
-`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'`
-The above command will print it out in GB. If you want the MB value that you can assign in the various shell scripts and ini files use this version:
-`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024}'`
-For OS without 'awk':
-`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize`
+First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...<br/>
+Any OS with 'awk' (ie Linux, Unix, or Windows with [UnxUtils](http://unxutils.sourceforge.net/) installed and on the PATH environment variable):<br/>
+`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'`<br/>
+The above command will print it out in GB. If you want the MB value that you can assign in the various shell scripts and ini files use this version:<br/>
+`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024}'`<br/>
+For OS without 'awk':<br/>
+`java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize`<br/>
 In order to get meaningful values from the above command, you must divide the output yourself. To get the answer in GB, divide by 1073741824. For example: 4294967296÷1073741824 is 4GB. To get the answer in usable MB... divide instead by 1048576. For example: 4294967296÷1048576 is 4096MB.
 
 ##Setting the appropriate memory values##
