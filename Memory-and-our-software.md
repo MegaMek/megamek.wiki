@@ -1,6 +1,7 @@
 Many people have had issues over the years I've been a staff member on these projects that are related to the default memory settings. To help us with these issues, I've outlined some things one can do in order to alleviate this, and also find out what is the maximum you can set your memory to.
 
-##First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...##
+##Know what your JVM can do##
+First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...
 Any OS with 'awk' (ie Linux, Unix, or Windows with [UnxUtils](http://unxutils.sourceforge.net/) installed and on the PATH environment variable):
     java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'
 The above command will print it out in GB. If you want the MB value that you can assign in the various shell scripts and ini files use this version:
