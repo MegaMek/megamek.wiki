@@ -3,11 +3,11 @@ Many people have had issues over the years I've been a staff member on these pro
 ##Know what your JVM can do##
 First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...
 Any OS with 'awk' (ie Linux, Unix, or Windows with [UnxUtils](http://unxutils.sourceforge.net/) installed and on the PATH environment variable):
-    java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'
+<java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'>
 The above command will print it out in GB. If you want the MB value that you can assign in the various shell scripts and ini files use this version:
-    java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024}'
+<java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024}'>
 For OS without 'awk':
-    java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize
+<java -XX:+PrintFlagsFinal -version 2>&1 | grep MaxHeapSize>
 In order to get meaningful values from the above command, you must divide the output yourself. To get the answer in GB, divide by 1073741824. For example: 4294967296÷1073741824 is 4GB. To get the answer in usable MB... divide instead by 1048576. For example: 4294967296÷1048576 is 4096MB.
 
 ##Setting the appropriate memory values##
