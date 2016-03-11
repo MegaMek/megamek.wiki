@@ -2,7 +2,7 @@ Many people have had issues over the years I've been a staff member on these pro
 
 ##Know what your JVM can do##
 First up is a wonderful command that will tell you the maximum amount of RAM you can set for Java's JVM...<br/>
-**Substitute your value in place of the 2048 in the -Xmx2048M flag in the below commands. So for testing 4GB you would put -Xmx4096M or -Xmx4G**
+**Substitute your value in place of the 2048 in the -Xmx2048M flag in the below commands. So for testing 4GB you would put -Xmx4096M or -Xmx4G**<br/>
 Any OS with 'awk' (ie Linux, Unix, or Windows with [UnxUtils](http://unxutils.sourceforge.net/) installed and on the PATH environment variable):<br/>
 `java -XX:+PrintFlagsFinal -Xmx2048M 2>&1 | grep MaxHeapSize | awk '{printf "%.2f GB\n",$4/1024/1024/1024}'`<br/>
 The above command will print it out in GB. If you want the MB value that you can assign in the various shell scripts and ini files use this version:<br/>
