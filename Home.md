@@ -18,6 +18,11 @@ Welcome to the MegaMek wiki!
 ***
 
 ### Developer Information
+
+[[Code Formatting]]
+
+[[Commit Procedures]]
+
 [[Procedure for creating a release|Running-the-Packaging-Scripts]]
 
 [[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
