@@ -10,6 +10,7 @@ Welcome to the MegaMek wiki!
 
 [[Memory-and-our-software]] - information related to setting the proper amount of memory available
 
+[[Making a Bug Report]]
 
 ***
 
