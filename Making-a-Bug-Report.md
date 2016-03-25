@@ -16,7 +16,9 @@ The first step in creating a bug report is to search the bug tracker to see if t
 GitHub is now the primary place for new versions of the code and the latest issues, however there are a number of legacy issue tickets on SourceForge which have not been moved over.  These issues are still used by team members, although new issues cannot be reported there.  SourceForge should be checked for duplicate issues as well.  Links to legacy issue trackers:
 
 [MegaMek Tickets](https://sourceforge.net/p/megamek/_list/tickets)
+
 [MekHQ Tickets](https://sourceforge.net/p/mekhq/_list/tickets)
+
 [MegaMekLab Tickets](https://sourceforge.net/p/megameklab/_list/tickets)
 
 <u>**Be detailed**</u>
