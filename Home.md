@@ -1,5 +1,7 @@
 Welcome to the MegaMek wiki!
 
+List of current [team members](https://github.com/orgs/MegaMek/people).
+
 ***
 
 ### General Information
