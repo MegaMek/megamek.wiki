@@ -42,3 +42,5 @@ Under no circumstances should excerpts from a logfile be posted into the ticket.
 <u>**Attach a saved game**</u>
 
 In addition to attaching a log file, it is also helpful to attach a saved game.  If you have a saved game prior to the bug occurring, often the devs can load the saved game and quickly reproduce the bug.  This is very helpful as the dev can then attach a debugger and step through the code to figure out exactly what is going on.  Megamek automatically creates an autosave at the start of a turn and there is also the "paranoid save" option that will make Megamek save an autosave at the start of every phase instead of at the start of a turn. Changing the name of the save game (not the extension part) to the name of the player the dev should connect as would help streamline the devs effort to fix bugs. Do **not** say, "see this other ticket...** kind of comments. Attach relevant files to the ticket itself.
+
+Sometimes, a saved game won't be enough to reproduce a particularly nasty and hard to catch bug. In this case, you can consider [[creating a "heap dump" of the running game|Creating-a-Heap-Dump]] and submitting it.
