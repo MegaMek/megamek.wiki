@@ -19,3 +19,5 @@ Making a thread dump and application snapshot from there is not strictly require
 Make sure to note which exact version you're using when you submit the heap dump.
 
 If you have a modified game, including your MegaMek.jar, MekHQ.jar and MegaMekLab.jar (they are located either in the installation folder or the `lib` subfolder) is very helpful as well, but keep in mind that the devs have only limited amount of time and resources and can't be expected to support every custom code there is out there, or very old versions of the game for that matter.
+
+The resulting files can be rather large, even after compression. You will likely need to use a service like DropBox to make them available for download.
