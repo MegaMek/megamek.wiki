@@ -12,7 +12,7 @@ In the "Applications" panel on the left side, expand the "Local" tree. It should
 * Right-click on the game process, pick "Heap Dump". It should appear right under the process in the tree.
 * Right-click on the heap dump, pick "Save As ...". Save, compress, upload somewhere we can download from. Those can get quite large, so be warned.
 
-![](http://i.imgur.com/BziR6Ru.png)
+![](http://i.imgur.com/CXYCPRs.png)
 
 Making a thread dump and application snapshot from there is not strictly required, but can be helpful.
 
