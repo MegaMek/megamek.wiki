@@ -9,9 +9,19 @@ The GitHub Issue tracker keeps track of all issues, including bug reports, featu
 Once a report has been submitted, a team member can add labels to it to help categorize the issue (ie., bug, enhancement, etc.).
 Users should try their best to report the issue to the right program (MM, MML, MHQ), but team members can move issues if they end up on the wrong issue tracker (frequently, issues in MML could actually come from MM, but we don't expect users to know the precisely where the bug came from).
 
+Quicklinks for the GitHub Issue trackers:
+
+[MegaMek Issues](https://github.com/MegaMek/megamek/issues)
+
+[MekHQ Issues](https://github.com/MegaMek/mekhq/issues)
+
+[MegaMekLab Issues](https://github.com/MegaMek/megameklab/issues)
+
 <u>**Check for duplicates**</u>
 
-The first step in creating a bug report is to search the bug tracker to see if the bug has already been reported.  When on the bug tracker page, the in upper left is a search box.  
+The first step in creating a bug report is to search the bug tracker to see if the bug has already been reported. 
+
+<u>**GitHub vs SourceForge**</u>
 
 GitHub is now the primary place for new versions of the code and the latest issues, however there are a number of legacy issue tickets on SourceForge which have not been moved over.  These issues are still used by team members, although new issues cannot be reported there.  SourceForge should be checked for duplicate issues as well.  Links to legacy issue trackers:
 
