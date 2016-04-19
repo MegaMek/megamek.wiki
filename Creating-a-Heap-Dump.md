@@ -2,7 +2,7 @@ Occasionally, a simple log file and save game won't suffice to debug the problem
 
 To generate one, you'll need a full JDK (Java Development Kit) installed, not just the JRE (Java Runtime Environment). You can find it at the same location as the normal Java, currently in [Oracle's Java download page](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Grab the current JDK for your system and install it if you're experiencing the bug regularly.
 
-One handy tool the full JDK installation directory is the "Java VisualVM", usually located under the "bin" subfolder of the installation (it's in `bin\jvisualvm.exe` in Windows, for example). When the bug strikes, start this tool.
+One handy tool inside the full JDK installation directory is the "Java VisualVM", usually located under the "bin" subfolder of the installation (it's in `bin\jvisualvm.exe` in Windows, for example). When the bug strikes, start this tool.
 
 In the "Applications" panel on the left side, expand the "Local" tree. It should have the game (along with every other Java program running on your machine, including Java VisualVM itself). The process name will typically be something along the lines of `megamek.MegaMek` for MM and `mekhq.MekHQ` for MHQ.
 
