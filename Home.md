@@ -18,6 +18,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 ### [[User Manual]]
 
+[[Known Issues and Workarounds]]
+
 ***
 
 ### Developer Information
