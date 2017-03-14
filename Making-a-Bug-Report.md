@@ -19,7 +19,11 @@ Quicklinks for the GitHub Issue trackers:
 
 <u>**Check for duplicates**</u>
 
-The first step in creating a bug report is to search the bug tracker to see if the bug has already been reported. 
+The first step in creating a bug report is to search the bug tracker to see if the bug has already been reported.
+
+<u>**One Issue Per Ticket**</u>
+
+Please only put one issue in each issue ticket. This allows each separate issue to be worked on individually, and the ticket for each issue closed as it has been worked on. This helps team members, any 3rd party contributors, and also the ticket filer.
 
 <u>**GitHub vs SourceForge**</u>
 
