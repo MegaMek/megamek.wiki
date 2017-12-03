@@ -20,6 +20,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Known Issues and Workarounds]]
 
+[[Name Issues with Units]]
+
 ***
 
 ### Developer Information
