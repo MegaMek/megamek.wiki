@@ -1,4 +1,4 @@
-#MegaMek
+###MegaMek
 
 	Edit history.txt and MegaMek.java version numbers
 		-megamek/src/megamek/MegaMek.java
@@ -18,7 +18,7 @@
 	Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
 	Set release title to the release version as well, then click Publish Release
 
-#MegaMekLab
+###MegaMekLab
 
 	Add the new MegaMek.jar that was built above
 	Edit history.txt and MegaMekLab.java version numbers
@@ -33,7 +33,7 @@
 	Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
 	Set release title to the release version as well, then click Publish Release
 
-#MekHQ
+###MekHQ
 
 	Add the new MegaMek.jar and MegaMekLab.jar files created by the 2 previous builds above
 	Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
@@ -51,7 +51,7 @@
 	Set tag version to the release version, and from the dropdown next to it choose the git commit for that version
 	Set release title to the release version as well, then click Publish Release
 	
-#Post Packaging
+###Post Packaging
 
 	Update the dowload links on megamek.info/downloads
 	Create a new release thread on the bt forums, and a new blog post on the main page
