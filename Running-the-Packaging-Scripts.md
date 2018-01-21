@@ -3,7 +3,7 @@
 * Edit history.txt and MegaMek.java version numbers
     * megamek/src/megamek/MegaMek.java
     * megamek/docs/history.txt
-* Run ant build.xml to create a new MegaMek.jar
+* Run ant -f build.xml to create a new MegaMek.jar
 * Export a new Unit List with java -jar MegaMek.jar -oul (creates a units.cache)
     * Right-click the new Megamek.jar > Run As > Run Configurations...
     * Project: megamek
@@ -24,7 +24,7 @@
 * Edit history.txt and MegaMekLab.java version numbers
      * src/megameklab.com/MegaMekLab.java
      * docs/history.txt
-* Run ant build.xml to create a new MegaMekLab.jar
+* Run ant -f build.xml to create a new MegaMekLab.jar
 * Commit & push with development snapshot <version>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Close all tickets for the release
@@ -39,7 +39,7 @@
 * Edit history.txt, packaging.xml, packaging_local.xml, and MekHQ.properties version numbers
      * Referenced Libraries/MekHQ/docs/history.txt
      * src/mekhq.resources/MekHQ.properties
-* Run ant build.xml to create a new MekHQ.jar
+* Run ant -f build.xml to create a new MekHQ.jar
 * Commit & push with development snapshot <version>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Will ask for the root folder of MegaMek and MegaMekLab
