@@ -22,6 +22,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Name Issues with Units]]
 
+[[OSX Permissions]]
+
 ***
 
 ### Developer Information
