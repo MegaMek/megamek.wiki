@@ -11,7 +11,7 @@
     * Program Arguments: -oul
     * Working Directory: [Other:] ${workspace_loc:megamek/megamek}
 * Export new docs/equipment with java -jar MegaMek.jar -eqdb
-* Commit & push with development snapshot <version>
+* Commit & push with development snapshot \<version\>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Close all tickets for the release
 * Go to https://github.com/MegaMek/megamek/releases/new
@@ -26,7 +26,7 @@
      * src/megameklab.com/MegaMekLab.java
      * docs/history.txt
 * Run ant -f build.xml to create a new MegaMekLab.jar
-* Commit & push with development snapshot <version>
+* Commit & push with development snapshot \<version\>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Close all tickets for the release
 * Go to https://github.com/MegaMek/megameklab/releases/new
@@ -41,7 +41,7 @@
      * Referenced Libraries/MekHQ/docs/history.txt
      * src/mekhq.resources/MekHQ.properties
 * Run ant -f build.xml to create a new MekHQ.jar
-* Commit & push with development snapshot <version>
+* Commit & push with development snapshot \<version\>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Will ask for the root folder of MegaMek and MegaMekLab
      * Unzip/extract a release of MegaMek (OS doesnt matter) and use that root folder's filepath (for zipped up unit files and image atlases for HQ)
@@ -59,4 +59,4 @@
 * Set up MegaMek.java and history.txt with next dev version number
 * Set up MegaMekLab.java and history.txt with next dev version number
 * Set up MekHQ.properties, packaging.xml, packaging_local.xml, and history.txt with next dev version number
-* Commit each project as ready to develop <version>
+* Commit each project as ready to develop \<version\>
