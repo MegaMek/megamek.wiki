@@ -4,12 +4,13 @@
     * megamek/src/megamek/MegaMek.java
     * megamek/docs/history.txt
 * Run ant -f build.xml to create a new MegaMek.jar
-* Export a new Unit List with java -jar MegaMek.jar -oul (creates a units.cache)
+* Export a new Official Unit List with java -jar MegaMek.jar -oul (creates docs/OfficalUnitList.txt)
     * Right-click the new Megamek.jar > Run As > Run Configurations...
     * Project: megamek
     * Main Class: megamek.MegaMek
     * Program Arguments: -oul
     * Working Directory: [Other:] ${workspace_loc:megamek/megamek}
+* Export new docs/equipment with java -jar MegaMek.jar -eqdb
 * Commit & push with development snapshot <version>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Close all tickets for the release
