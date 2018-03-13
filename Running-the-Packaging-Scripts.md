@@ -10,7 +10,6 @@
     * Main Class: megamek.MegaMek
     * Program Arguments: -oul
     * Working Directory: [Other:] ${workspace_loc:megamek/megamek}
-* Export new docs/equipment with java -jar MegaMek.jar -eqdb
 * Commit & push with development snapshot \<version\>
 * Run ant -f packaging.xml (packaging_local.xml for an unofficial release)
 * Close all tickets for the release
