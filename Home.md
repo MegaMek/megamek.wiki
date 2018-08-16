@@ -28,7 +28,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 ### Developer Information
 
-[[Code Formatting]]
+[[MegaMek-Coding-Style-Guide]]
 
 [[Commit Procedures]]
 
