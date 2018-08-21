@@ -13,6 +13,7 @@ MegaMek is an unofficial, online version of the Classic BattleTech board game. M
 Well we are software, but no we are a fan run project.
 
 **What rule sets does Megamek follow?**
+
 As a general rule Megamek and it's programs will always use rules from the Total Warfare, Tech Manual, Tactical Operations, Strategic Operations, Interstellar Operations, and Campaign Operations. We always try to update the code to errata changes but being a small team it's likely there will be delays.
 
 **Where can I learn all about BattleTech?**
