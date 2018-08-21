@@ -5,14 +5,11 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ***
 
 ### General Information
+[[Megamek and BattleTech]]
 
 [[Mission Statement]]
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
-
-[[Memory-and-our-software]] - information related to setting the proper amount of memory available
-
-[[Making a Bug Report]]
 
 ***
 
@@ -39,8 +36,11 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ***
 
 ### How to's ###
+[[Making a Bug Report]]
+
 [[How to draw MegaMek Icons the Deadborder way]]
 
 [[How do I get Fluff Images to work]]
 
+[[Memory-and-our-software]] - Information related to setting the proper amount of memory available
 ***
