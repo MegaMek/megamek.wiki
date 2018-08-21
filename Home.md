@@ -11,6 +11,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
 
+[[Social Media and Website locations]]
+
 ***
 
 ### [[User Manual]]
