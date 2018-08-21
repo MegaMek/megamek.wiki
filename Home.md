@@ -35,3 +35,10 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[Procedure for creating a release|Running-the-Packaging-Scripts]]
 
 [[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
+
+***
+
+### How to's ###
+[[How to draw MegaMek Icons the Deadborder way]]
+
+***
