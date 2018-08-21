@@ -13,6 +13,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Social Media and Website locations]]
 
+[[I want to help]]
+
 ***
 
 ### [[User Manual]]
