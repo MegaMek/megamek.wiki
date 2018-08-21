@@ -23,6 +23,16 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 ***
 
+### How to's ###
+[[Making a Bug Report]]
+
+[[How to draw MegaMek Icons the Deadborder way]]
+
+[[How do I get Fluff Images to work]]
+
+[[Memory-and-our-software]] - Information related to setting the proper amount of memory available
+***
+
 ### Developer Information
 
 [[MegaMek-Coding-Style-Guide]]
@@ -33,14 +43,4 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
 
-***
-
-### How to's ###
-[[Making a Bug Report]]
-
-[[How to draw MegaMek Icons the Deadborder way]]
-
-[[How do I get Fluff Images to work]]
-
-[[Memory-and-our-software]] - Information related to setting the proper amount of memory available
 ***
