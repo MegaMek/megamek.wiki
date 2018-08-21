@@ -15,7 +15,7 @@ The first step is to know what you’re drawing, and that means getting referenc
 
 Bringing all this together gives me most of what I need to develop an Icon. By this point, I’ve generally got a good idea of what I want to do and what general shape and size the unit should be.
 
-**Step 2: Preperation**
+**Step 2: Preparation**
 
 I draw all my icons in GiMP, a freeware graphics program that has all the functions I need for the process. I assume that this would work in other programs such as Photoshop. I can also assure you now that this doesn’t work in MS Paint, and I will never use Paint to draw an icon. Again.
 
