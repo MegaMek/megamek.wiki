@@ -18,5 +18,5 @@ There are a couple of ways to do this depending on if you need a single record s
      4) Save the MUL
      5) Go into MegaMekLab and use the Print from MUL option.
 
-![](https://imgur.com/gi6KlUK)
+![Print Dialog](https://imgur.com/gi6KlUK)
 
