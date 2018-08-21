@@ -36,7 +36,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[How do I get Record Sheets I can use with table top game?]]
 
-[[How do I add custom units]]
+[[How do I add custom units?]]
 ***
 
 ### Developer Information
