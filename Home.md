@@ -41,4 +41,6 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ### How to's ###
 [[How to draw MegaMek Icons the Deadborder way]]
 
+[[How do I get Fluff Images to work]]
+
 ***
