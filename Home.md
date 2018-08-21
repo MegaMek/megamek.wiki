@@ -33,6 +33,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[How do I get Fluff Images to work]]
 
 [[Memory-and-our-software]] - Information related to setting the proper amount of memory available
+
+[[How do I get Record Sheets I can use with table top game?]]
 ***
 
 ### Developer Information
