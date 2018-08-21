@@ -10,7 +10,7 @@ https://www.megamek.org/bb/forum-9.html
 **Our Semi-Official Forums**
 
 https://bg.battletech.com/forums/index.php?board=29.0
-(These forums are located on the CGL Main BattleTech website. We are guests their please be aware of there rules)
+(These forums are located on the CGL Main BattleTech website. We are guests there please be aware of their rules)
 
 **Do you have a Discord?**
 
