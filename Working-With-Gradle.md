@@ -29,3 +29,10 @@ MekHQ: resources/mekhq.resources/MekHQ.properties
 5. For each project, go to https://github.com/MegaMek/(projectname)/releases/new, set the tag version to the version number, add the release name, copy the change log for that version from the history.txt file, and drop the release packages in the upload window, and click __Publish Release__.
 6. Increment the version numbers and add -SNAPSHOT to the end and change them as in step 1, adding a new section to the docs/history.txt files. Commit and push.
 
+### Cloning from local
+The release task clones the repository to get a clean copy. By default it will clone it from GitHub, but if your local copy is up to date you can save time by having it clone from your local copy. If you have a file in the project's root directory named __settings_local.gradle__, Gradle will load custom options from it but git will ignore it. An example of how to do this for MekHQ, assuming that you have the three project repositories in the same parent directory:
+```
+rootProject.ext.hqGitRoot = "${rootDir}/.git"
+rootProject.ext.mmGitRoot = "${rootDir}/../megamek/.git"
+rootProject.ext.mmlGitRoot = "${rootDir}/../megameklab/.git"
+```
