@@ -20,9 +20,9 @@ Artifacts need to be published to GitHub when producing a release and when there
 ## Release Procedure
 The procedure for generating a release is nearly the same for each project.
 1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the docs/history.txt document, the build.gradle file in the root project directory, and in the following location for each project:
-MegaMek: src/megamek/MegaMek.java
-MegaMekLab: src/megameklab/com/MegaMekLab.java
-MekHQ: resources/mekhq.resources/MekHQ.properties
+* MegaMek: src/megamek/MegaMek.java
+* MegaMekLab: src/megameklab/com/MegaMekLab.java
+* MekHQ: resources/mekhq.resources/MekHQ.properties
 2. Commit the changes. If not using the clone-from-local option (see below), push the changes.
 3. Run the **release** task. If building releases for all packages at once, you can run the **releaseAll** task in MekHQ to build all of them at once. The packages will be found in build/distributions.
 4. Run the **publish** task in each project and upload to the mavenrepo repository on GitHub as above.
