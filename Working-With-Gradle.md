@@ -14,5 +14,18 @@ We have custom repository for maven artifacts set up on GitHub. This is not mean
 Feature: Large naval support vehicle construction in MegaMekLab.
 This requires changes in MegaMek to support this unit type. So you create a large_naval_support branch in MegaMek, and run the **publishToMavenLocal** task, which will create a megamek-large_naval_support artifact in your local repository cache. You also create a large_naval_construction branch in MegaMekLab (The branches don't have to have separate names, but that is done here for clarity). You edit the build.gradle file to change the mmBranch property from master to large_naval_support, which will make it depend on the megamek-large_naval_support module. Any time you need work on the MegMek branch to be available to MegaMekLab, you run the **publishToMavenLocal** task. There is no need to have that branch checked out in MegaMek in order to use it in MegaMekLab. When the changes are finished and approved, the MML gradle.build file will need to have the mmBranch property changed back to master. The maven repository on GitHub will also need to be updated so that when others pull the updates on the MegaMekLab master branch they will also get the new version of the MegaMek dependency with the necessary support.
 
-### Publishing Artifacts to GitHub
+## Publishing Artifacts to GitHub
 Artifacts need to be published to GitHub when producing a release and when there are changes in one of the projects that depend on changes also made to another project, in which case the latter needs to be published. Publishing should only be done after merging into the master branch. Ongoing work in other branches should fulfill the dependency through the local maven repository. Publishing to the GitHub repository requires commit permissions. The output of the **publish** task will be found in the build/mavenrepo directory, which can be committed to the root directory of the mavenrepo repository on GitHub using the upload files button on the web interface, then dragging and dropping the top-level __org__ directory into the window. The default commit message will be fine.
+
+## Release Procedure
+The procedure for generating a release is nearly the same for each project.
+1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the docs/history.txt document, the build.gradle file in the root project directory, and in the following location for each project:
+MegaMek: src/megamek/MegaMek.java
+MegaMekLab: src/megameklab/com/MegaMekLab.java
+MekHQ: resources/mekhq.resources/MekHQ.properties
+2. Commit the changes. If not using the clone-from-local option (see below), push the changes.
+3. Run the **release** task. If building releases for all packages at once, you can run the **releaseAll** task in MekHQ to build all of them at once. The packages will be found in build/distributions.
+4. Run the **publish** task in each project and upload to the mavenrepo repository on GitHub as above.
+5. For each project, go to https://github.com/MegaMek/(projectname)/releases/new, set the tag version to the version number, add the release name, copy the change log for that version from the history.txt file, and drop the release packages in the upload window, and click __Publish Release__.
+6. Increment the version numbers and add -SNAPSHOT to the end and change them as in step 1, adding a new section to the docs/history.txt files. Commit and push.
+
