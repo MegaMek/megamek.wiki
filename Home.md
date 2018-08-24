@@ -41,6 +41,10 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[How do I add custom units?]]
 ***
 
+### How to's In game stuff ###
+Plant Demolition Charges with Infantry.
+***
+
 ### Developer Information
 
 [[MegaMek-Coding-Style-Guide]]
