@@ -1,7 +1,7 @@
 [Gradle](http://gradle.org) is a build automation tool used for managing dependencies and packaging releases.
 
 ## Getting Started
-When setting up a workspace managed by Gradle you will need to set up your IDE to work with it. IntelliJ IDEA has robust Gradle support, and will ask whether you want to import Gradle support. Eclipse does not include Gradle support automatically, but it is available as a plugin called Buildship. With the plugin installed, right-click on the project in the package explorer and choose Configure > Add Gradle Nature.
+When setting up a workspace managed by Gradle you will need to set up your IDE to work with it. IntelliJ IDEA has robust Gradle support, and will ask whether you want to import Gradle support. Eclipse Photon includes Gradle support, but older versions of Eclipse require the user to download the Buildship plugin. With the plugin installed, right-click on the project in the package explorer and choose Configure > Add Gradle Nature.
 
 The first time it is run as a Gradle project it will take some time as Gradle sources and downloads the dependencies and stores them locally. Gradle handles setting the build and runtime class paths.
 
