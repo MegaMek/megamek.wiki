@@ -51,6 +51,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[MegaMek-Coding-Style-Guide]]
 
+[[Working-With-Gradle]]
+
 [[Commit Procedures]]
 
 [[Procedure for creating a release|Running-the-Packaging-Scripts]]
