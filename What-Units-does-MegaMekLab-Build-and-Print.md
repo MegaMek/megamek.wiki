@@ -14,9 +14,6 @@
 
 * Infantry  - Building and printing
 
-
-**Fall 2018**
-
 * Jumpship - Building only, printing support is 90% complete
 
 * Warships - Building only, printing support is 90% complete
