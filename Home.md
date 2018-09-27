@@ -20,6 +20,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ***
 
 ### [[User Manual]]
+[[Java Road Map and MegaMek]]
 
 [[Known Issues and Workarounds]]
 
