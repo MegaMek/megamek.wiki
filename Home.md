@@ -17,7 +17,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[What Units does MegaMekLab build and Print]]
 
-[[What can the bot currently handle?]]
+[[What can the bot currently Handle do?]]
 
 ***
 
