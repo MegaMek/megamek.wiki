@@ -1,9 +1,8 @@
-What often get request for what princess can and can't do.  She is the main bot used, we have the older Test bot but it's not as effective as Princess.
+What often get request for what princess can and can't do.  She is the main bot used, we have the older Test bot but it's not as effective as Princess. And is considerably slower.
 
-As of November 2018
+As of December 2018
 At this point, the bot can use just about any unit properly, with the following exceptions:
 
-- Cannot fire artillery
 - Does not spot or use indirect-fire weapons
 - Cannot fly spheroid dropships on ground or low-atmospheric maps
 - Does not know how to load units into transports (but will happily unload infantry)
