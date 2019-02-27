@@ -20,9 +20,7 @@
 
 * Space Stations - Building only, printing support is 90% complete
 
-**Winter 2018**
-
-* Protomech - Building, currently can print ProtoMechs.
+* Protomech - Building and printing of Biped Standard ProtoMechs.
 
 **In 2019**
 
