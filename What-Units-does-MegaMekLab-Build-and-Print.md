@@ -1,6 +1,6 @@
 **Currently Supported Units.**
 
-* Mechs. (Normal, IM, Tripod, Super Heavy) - Building and printing
+* Mechs. (Normal, IM, Tripod, Super Heavy) - Building and printing (except handheld weapons)
 
 * Combat Vehicles  - Building and printing except for Naval Units of all sizes.
 
