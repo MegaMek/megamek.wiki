@@ -14,11 +14,11 @@
 
 * Infantry  - Building and printing
 
-* Jumpship - Building only, printing support is 90% complete
+* Jumpship - Building and printing
 
-* Warships - Building only, printing support is 90% complete
+* Warships - Building and printing
 
-* Space Stations - Building only, printing support is 90% complete
+* Space Stations - Building and printing
 
 * Protomech - Building and printing of Biped Standard ProtoMechs.
 
