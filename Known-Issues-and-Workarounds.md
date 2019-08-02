@@ -1,7 +1,7 @@
 ## Running under Java 9+
 (Only applies to releases before 0.45.2)
 
-Java 9 includes a new way to split libraries ("JAR" files) into modules. This means that some Java classes, which were until Java 8 part of the normal Java installation, aren't automatically found. Adding the following to the command line or the `megamek.l4j.ini` file fixes it for now.
+Java 9 includes a new way to split libraries ("JAR" files) into modules. This means that some Java classes, which were until Java 8 part of the normal Java installation, aren't automatically found. Adding the following to the command line or the `*.l4j.ini` files (Windows package) or the value for DEFAULT_JVM_OPTS in the startup scripts (generic package) fixes it for now.
 
 `--add-modules java.se.ee`
 
