@@ -17,9 +17,10 @@ https://bg.battletech.com/forums/index.php?board=29.0
 No not as this time, but we have a Slack - https://bit.ly/2KSu5yQ
 
 Their are a couple of fan Discords with MegaMek channels
-Everything BattleTech - https://discord.gg/DzU2drm 
 
-Classic BattleTech - https://discord.gg/k8BkEHt
+* Everything BattleTech - https://discord.gg/DzU2drm 
+
+* Classic BattleTech - https://discord.gg/k8BkEHt
 
 **What about the other Social Media places?**
 
