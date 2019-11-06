@@ -22,6 +22,8 @@
 
 * Protomech - Building and printing of Biped Standard ProtoMechs.
 
-**In 2019**
+* Support Vee's (standard support vees from TW/TM) printing still to come.
 
-* Support Vee's (standard support vees from TW/TM)
+TBD
+* Support Vee's from Tactical Operations
+* Handheld Weapons for Mechs
