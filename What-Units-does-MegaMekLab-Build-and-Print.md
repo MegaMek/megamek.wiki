@@ -1,8 +1,8 @@
 **Currently Supported Units.**
 
-* Mechs. (Normal, IM, Tripod, Super Heavy) - Building and printing (except handheld weapons)
+* Mechs. (Normal, IM, Tripod, Super Heavy, LAMs, QuadVee) - Building and printing (except handheld weapons)
 
-* Combat Vehicles  - Building and printing except for Naval Units of all sizes.
+* Combat Vehicles  - Building(including Naval units) and printing (except for Naval Units of all sizes.)
 
 * Battle Armor  - Building and printing
 
@@ -22,8 +22,9 @@
 
 * Protomech - Building and printing of Biped Standard ProtoMechs.
 
-* Support Vee's (standard support vees from TW/TM) printing still to come.
+* Support Vee's (standard support vees from TW/TM except Airships but including Rail) printing still to come.
 
 TBD
 * Support Vee's from Tactical Operations
 * Handheld Weapons for Mechs
+* Mobile Structures
