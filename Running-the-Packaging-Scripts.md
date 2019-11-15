@@ -1,6 +1,6 @@
 ## Release Procedure
 The procedure for generating a release is nearly the same for each project.
-1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the docs/history.txt document, the build.gradle file in the root project directory, and in the following location for each project:
+1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the docs/history.txt document, the build.gradle file in the root project directory of each project, and in the following location for each project:
 * MegaMek: src/megamek/MegaMek.java
 * MegaMekLab: src/megameklab/com/MegaMekLab.java
 * MekHQ: resources/mekhq.resources/MekHQ.properties
