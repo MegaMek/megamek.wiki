@@ -22,9 +22,9 @@
 
 * Protomech - Building and printing of Biped Standard ProtoMechs.
 
-* Support Vee's (standard support vees from TW/TM except Airships but including Rail) printing still to come.
+* Support Vees (standard support vees from TW/TM except Airships but including Rail) printing still to come.
 
 TBD
-* Support Vee's from Tactical Operations
+* Support Vees from Tactical Operations (satellite, large naval and airship)
 * Handheld Weapons for Mechs
 * Mobile Structures
