@@ -14,7 +14,7 @@ The procedure for generating a release is nearly the same for each project.
 * docs/history.txt
 * MekHQRoot/build.gradle
 
-2. Commit the changes. If not using the clone-from-local option (see below), push the changes.
+2. Commit the changes as **Development snapshot <v0.XX.X>** If not using the clone-from-local option (see below), push the changes.
 3. Run the **publish local** task
 4. Run the **release** task. If building releases for all packages at once, you can run the **releaseAll** task in MekHQ to build all of them at once. The packages will be found in build/distributions.
 5. Run the **publishPublish__LibraryPublicationToMavenRepository** task in each project
