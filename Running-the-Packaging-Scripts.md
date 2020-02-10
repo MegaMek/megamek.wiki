@@ -21,3 +21,5 @@ The procedure for generating a release is nearly the same for each project.
 6. In the build directory of each project, upload the 'org' folder from inside mavenrepo folder. Use the upload files function on the Github webpage interface to drop it into the root directory. Do this for each project.
 7. For each project, go to https://github.com/MegaMek/(projectname)/releases/new, set the tag version to the version number, add the release name, copy the change log for that version from the history.txt file, and drop the release packages in the upload window, and click __Publish Release__.
 8. Increment the version numbers and add -SNAPSHOT to the end and change them as in step 1, adding a new section to the docs/history.txt files. Commit and push.
+9. Run the **publishPublish__LibraryPublicationToMavenRepository** task again.
+10. Use the upload files function on the Github webpage interface to drop it into the root directory. Do this for each project.
