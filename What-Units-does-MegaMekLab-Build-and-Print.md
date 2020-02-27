@@ -2,7 +2,7 @@
 
 * Mechs. (Normal, IM, Tripod, Super Heavy, LAMs, QuadVee) - Building and printing (except handheld weapons)
 
-* Combat Vehicles  - Building(including Naval units) and printing (except for Naval Units of all sizes.)
+* Combat Vehicles  - Building and printing (including Naval units)
 
 * Battle Armor  - Building and printing
 
