@@ -1,31 +1,35 @@
 The best way to manage custom units in Megamek is to create a folder called "Customs" in \Megamek\data\mechfiles folder. Make sure you keep all your custom units in their.
 
 Our recommended way of building custom units is with [MegaMekLab](https://github.com/MegaMek/megameklab/releases). The program is always kept current and currently can build the following unit types.
-* Meks (Including Industrial, Super Heavy, Tripod, LAMs)                                                                              
-* Aerospace Fighters
-* Conventional Fighters
-* Combat Vehicles only (vehicles with a BAR rating are currently not supported)
-* BattleArmor
-* Infantry
-* Dropships
-* Small Craft
-* Primitive versions of above units
 
-**Coming Soon (by end of 2018)**
-* Jumpships
-* Warships
-* Space Stations.
+* Mechs. (Normal, IM, Tripod, Super Heavy, LAMs, QuadVee) - Building and printing (except handheld weapons)
+* Combat Vehicles  - Building and printing (including Naval units)
+* Battle Armor  - Building and printing
+* Aerospace Fighters.  - Building and printing
+* Conventional Fighters.  - Building and printing
+* Dropships - Building and printing
+* Infantry  - Building and printing
+* Jumpship - Building and printing
+* Warships - Building and printing
+* Space Stations - Building and printing
+* Protomech - Building and printing of Biped Standard ProtoMechs.
+* Support Vees (standard support vees from TW/TM except Airships but including Rail) printing still to come.
 
-**Planned for 2019**
-* ProtoMeks
+**TBD**
+* Support Vees from Tactical Operations (satellite, large naval and airship)
+* Handheld Weapons for Mechs
+* Mobile Structures
 
-Simply build the unit and save it to the customs folder. Make sure the file saves with either it's BLK or MTF (for meks) extension.  Once you start MegaMek the units will be added.
-
-If you can't find the unit in the Unit Selector check the games date, and rules level. As a last option go into the \Megamek\data\mechfiles folder and delete the file called units.cache. On restart Megamek will rebuild this file and your custom unit should show up.
+**STEPS TO ADD CUSTOM UNIT**
+1. Create a folder called customs in the Data-Mechfiles folder.
+2. Copy the custom units to the customs folder
+3. Delete the units.cache file in the mechfiles folder.
+4. Start Megamek/Megameklab/MekHQ
+5. Make sure the games year/tech level are set to what you need.
 
 **Note on the Construction Rules.**
 
-Units will be constructed and validated against the current construction rules. Refer to CGL Tech Manual, Tactical Operations, Strategic Operations, and Intersteller Operations. These books/PDF's are available from DriveThruRPG or Catalyst Game Labs Store.
+Units will be constructed and validated against the current construction rules. Refer to CGL Tech Manual, Tactical Operations, Strategic Operations, and Interstellar Operations. These books/PDF's are available from DriveThruRPG or Catalyst Game Labs Store.
 
 The program is not designed to tell you what things do, or special abilities or rules.  We do include a reference to the book and page number for the equipment.
 
