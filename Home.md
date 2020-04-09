@@ -56,11 +56,13 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[MegaMek-Coding-Style-Guide]]
 
-[[Importing Projects to Eclipse]]
-
 [[Working-With-Gradle]]
 
+[[Importing Projects to Eclipse]]
+
 [[Commit Procedures]]
+
+[[Creating a Pull Request(PR) if an outside contributor]]
 
 [[Procedure for creating a release|Running-the-Packaging-Scripts]]
 
