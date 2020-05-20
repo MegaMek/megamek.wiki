@@ -20,7 +20,7 @@
 
 * Space Stations - Building and printing
 
-* Protomech - Building and printing of Biped Standard ProtoMechs.
+* Protomech - Building and printing
 
 * Support Vees (standard support vees from TW/TM except Airships but including Rail) printing still to come.
 
