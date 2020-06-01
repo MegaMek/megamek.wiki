@@ -12,7 +12,7 @@ Our recommended way of building custom units is with [MegaMekLab](https://github
 * Jumpship - Building and printing
 * Warships - Building and printing
 * Space Stations - Building and printing
-* Protomech - Building and printing of Biped Standard ProtoMechs.
+* Protomech - Building and printing
 * Support Vees (standard support vees from TW/TM except Airships but including Rail) printing still to come.
 
 **TBD**
