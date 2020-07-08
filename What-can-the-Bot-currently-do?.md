@@ -8,7 +8,6 @@ At this point, the bot can use just about any unit properly, with the following 
 - Doesn't know how to lay mines
 - Won't reveal hidden units voluntarily
 - Has limited support for Double blind (will move toward the middle of the map)
-- Units will sometimes get stuck and "hump the wall" in rough or urban terrain
 - No support for "advanced vehicle movement" rules
 - Submarines will not move, but will fire
 - Probably can't use "manually guided" ordnance in space battles
