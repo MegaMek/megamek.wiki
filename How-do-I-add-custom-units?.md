@@ -26,6 +26,7 @@ Our recommended way of building custom units is with [MegaMekLab](https://github
 3. Delete the units.cache file in the mechfiles folder.
 4. Start Megamek/Megameklab/MekHQ
 5. Make sure the games year/tech level are set to what you need.
+6. Also double check that Canon units only isn't checked
 
 **Note on the Construction Rules.**
 
