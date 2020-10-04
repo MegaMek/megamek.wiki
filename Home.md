@@ -46,6 +46,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[How do I add custom units?]]
 
 [[How to join and host a game of Megamek]]
+
+[[Adding Portraits]]
 ***
 
 ### How to's In game stuff ###
