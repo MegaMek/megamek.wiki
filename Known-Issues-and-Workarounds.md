@@ -16,3 +16,12 @@ Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file
 -or-
 
 -Xmx1200m -Dsun.java2d.opengl=true
+
+If you've edited your ini files previously to increase memory to the programs you can keep the value in the Xmx comment.
+i.e it could be 
+
+-Xmx2048m -Dsun.java2d.d3d=false
+
+-or-
+
+-Xmx2048m -Dsun.java2d.opengl=true
