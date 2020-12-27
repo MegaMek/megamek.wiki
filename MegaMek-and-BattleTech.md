@@ -4,7 +4,7 @@ _BattleTech is a science-fiction “space opera”: a factional, militarized uni
 
 _Initially published over thirty years ago as a tabletop board game, BattleTech has gone on to become one of the gaming industry’s most important and longest-lasting science-fiction universes._ 
 
-**What is Megamek?**
+**What is MegaMek?**
 
 MegaMek is an unofficial, online version of the Classic BattleTech board game. MegaMek is open source, free software. It is licenced under the GPL. System Requirements MegaMek is programmed in Java and will run on any system with a compatible Java Virtual Machine. It has been tested on Windows, Linux and MacOS X.
 
@@ -12,9 +12,9 @@ MegaMek is an unofficial, online version of the Classic BattleTech board game. M
 
 Well we are software, but no we are a fan run project.
 
-**What rule sets does Megamek follow?**
+**What rule sets does MegaMek follow?**
 
-As a general rule Megamek and it's programs will always use rules from the Total Warfare, Tech Manual, Tactical Operations, Strategic Operations, Interstellar Operations, and Campaign Operations. We always try to update the code to errata changes but being a small team it's likely there will be delays.
+As a general rule MegaMek and it's programs will always use rules from the Total Warfare, Tech Manual, Tactical Operations, Strategic Operations, Interstellar Operations, and Campaign Operations. We always try to update the code to errata changes but being a small team it's likely there will be delays.
 
 **Where can I learn all about BattleTech?**
 
