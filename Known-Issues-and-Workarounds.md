@@ -11,20 +11,20 @@ Java 9 includes a new way to split libraries ("JAR" files) into modules. This me
 You can try one of these solutions.
 Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file
 
--Xmx1200m -Dsun.java2d.d3d=false
+`-Xmx1200m -Dsun.java2d.d3d=false`
 
 -or-
 
--Xmx1200m -Dsun.java2d.opengl=true
+`-Xmx1200m -Dsun.java2d.opengl=true`
 
 If you've edited your ini files previously to increase memory to the programs you can keep the value in the Xmx comment.
 i.e it could be 
 
--Xmx2048m -Dsun.java2d.d3d=false
+`-Xmx2048m -Dsun.java2d.d3d=false`
 
 -or-
 
--Xmx2048m -Dsun.java2d.opengl=true
+`-Xmx2048m -Dsun.java2d.opengl=true`
 
 ## Exporting PDFs in MegaMekLab ##
 Modern fonts contain characters [that MML's PDF exporting system cannot handle](https://issues.apache.org/jira/browse/FOP-2704) (up to 0.47.16). You will notice this problem as being able to select the font in MML but exporting the record sheet as a PDF results in a font like Times New Roman or Arial being used in the PDF. Updating the PDF exporting system to support modern fonts is expected in the 0.49 development line.
