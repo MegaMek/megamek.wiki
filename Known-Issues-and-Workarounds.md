@@ -30,7 +30,7 @@ i.e it could be
 Modern fonts contain characters [that MML's PDF exporting system cannot handle](https://issues.apache.org/jira/browse/FOP-2704) (up to 0.47.16). You will notice this problem as being able to select the font in MML but exporting the record sheet as a PDF results in a font like Times New Roman or Arial being used in the PDF. Updating the PDF exporting system to support modern fonts is expected in the 0.49 development line.
 
 ### Clearing the Font Cache ###
-If you run into an issue with fonts when exporting PDFs, you can delete the font cache folder used by Apache FOP:
-- Windows: %USERHOME%\.fop
-- Linux: ~/.fop
-- MacOS: ~/.fop
+If you run into an issue with fonts when exporting PDFs, you can try deleting the font cache folder used by Apache FOP:
+- Windows: `%USERHOME%\.fop`
+- Linux: `~/.fop`
+- MacOS: `~/.fop`
