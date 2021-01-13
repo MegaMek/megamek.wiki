@@ -8,7 +8,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
 
     /*  
-    * MegaMek - Copyright (C) 2020 - The MegaMek Team  
+    * MegaMek - Copyright (C) 2021 - The MegaMek Team  
     *  
     * This program is free software; you can redistribute it and/or modify it under  
     * the terms of the GNU General Public License as published by the Free Software  
