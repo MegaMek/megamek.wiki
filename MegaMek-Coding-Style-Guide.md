@@ -6,7 +6,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 # Source File Structure
 
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
-
+```
 /*
  * Copyright (c) 2021 - The MegaMek Team. All Rights Reserved.
  *
@@ -25,7 +25,7 @@ All source files must begin with a block comment that contains a copyright notic
  * You should have received a copy of the GNU General Public License
  * along with MegaMek. If not, see <http://www.gnu.org/licenses/>.
  */
-
+```
 Wildcard imports are permitted.
 
 # Formatting
