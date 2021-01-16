@@ -10,7 +10,7 @@ All source files must begin with a block comment that contains a copyright notic
 /*
  * Copyright (c) 2021 - The MegaMek Team. All Rights Reserved.
  *
- * This file is part of MegaMek .
+ * This file is part of MegaMek.
  *
  * MegaMek is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
