@@ -121,6 +121,11 @@ The process is repeated with a new icon for each variant as needed.
 
 This one is relatively simple. The icons are copied over to the /Megamek/data/images/(vehicle type) folder. I then edit the mechset.txt file to refer to the new icons by file name.
 
+**DEV WARNING**
+
+This is a very important step, when Deadborder provides us with the sprites we get the Mechset file from him. But if adding a unit to a local game follow the same steps but make sure to add them to the _local_mechset.txt_ file **NOT** the _mechset.txt_ file
+
+
 ![](https://i.imgur.com/MJet9iz.png)
 
 **Step 11: Testing**
