@@ -30,6 +30,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Name Issues with Units]]
 
+[[Slow Unzipping or Errors Unzipping]]
+
 [[OSX Permissions]]
 
 ***
