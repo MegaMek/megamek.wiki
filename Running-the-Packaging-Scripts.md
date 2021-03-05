@@ -20,6 +20,11 @@ The procedure for generating a release is nearly the same for each project.
 5. Run the **publishPublish__LibraryPublicationToMavenRepository** task in each project
 6. In the build directory of each project, upload the 'org' folder from inside mavenrepo folder. Use the upload files function on the Github webpage interface to drop it into the root directory. Do this for each project.
 7. For each project, go to https://github.com/MegaMek/(projectname)/releases/new, set the tag version to the version number, add the release name, copy the change log for that version from the history.txt file, and drop the release packages in the upload window, and click __Publish Release__.
+
+     FOR STABLE ONLY
+     On the website delete the old stable branch. Then using website create new stable branches built off current state of master.
+     https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository
+
 8. Increment the version numbers and add -SNAPSHOT to the end and change them as in step 1, adding a new section to the docs/history.txt files. Commit and push as **Ready to Develop <v0.XX.X>**
 9. Run the **publishPublish__LibraryPublicationToMavenRepository** task again.
 10. Use the upload files function on the Github webpage interface to drop it into the root directory. Do this for each project.
