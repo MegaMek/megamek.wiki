@@ -57,7 +57,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ### How to's In game stuff ###
 [[Plant Demolition Charges with Infantry.]]
 
-[[Loading Infantry.]]
+[[Loading Infantry/BattleArmor.]]
 ***
 
 ### Developer Information
