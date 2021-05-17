@@ -58,6 +58,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[Plant Demolition Charges with Infantry.]]
 
 [[Loading Infantry/BattleArmor.]]
+
+[[Using TAG with Arrow IV]]
 ***
 
 ### Developer Information
