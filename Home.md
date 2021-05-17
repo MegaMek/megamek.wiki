@@ -32,7 +32,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Slow Unzipping or Errors Unzipping]]
 
-[[OSX Permissions]]
+[[OSX Issues]]
 
 ***
 
