@@ -59,7 +59,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Loading Infantry/BattleArmor.]]
 
-[[Using TAG with Arrow IV]]
+[[Using TAG with Artillery]]
 ***
 
 ### Developer Information
