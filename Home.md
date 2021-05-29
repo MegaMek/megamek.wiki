@@ -53,7 +53,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Adding Portraits]]
 
-Drawing Boards: Advanced Topics
+[[Drawing Boards: Advanced Topics]]
 
 ***
 
