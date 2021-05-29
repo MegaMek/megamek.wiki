@@ -36,3 +36,5 @@ Rectangular shapes like runways can be created by providing some manual exits va
 Note that pavement:4 currently does not support different textures for different elevations. It will look the same for every hex level.
 
 ![Pavement How-To](https://i.imgur.com/hOW0e35.jpg)
+
+![Pavement ](https://i.imgur.com/Z57K56i.jpg)
