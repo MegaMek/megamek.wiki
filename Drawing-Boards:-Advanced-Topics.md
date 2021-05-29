@@ -24,3 +24,15 @@ This behavior can be overridden by explicitly setting exits. When a water hex sh
 Note that terrain at the water's edge like sand or the theme itself should continue into the water hex as it will be visible wherever the water does not fill the hex entirely.
 
 ![Water Info](https://i.imgur.com/tN4oMzv.jpg)
+
+### Pavement
+
+Normal pavement (pavement:1) will continue to behave as before. Pavement:4 offers pavement with a smoother outline with the same texture as pavement:1. As existing maps usually use pavement:1 they will not experience any automatic changes with MegaMek version 0.49.2. 
+
+As described for water above, MegaMek will automatically create a smooth outline for pavement:4 when no exits value is specified. This behavior can be overridden by manually specifying an exits value or by using pavement:1 which always fills the hex entirely.
+
+Rectangular shapes like runways can be created by providing some manual exits values at the corners. See the screenshots below for how to do this and which values to set. Note that exits values above 63 cannot be set graphically using the "Exits" button but must be set using the arrow buttons or by directly entering the number into the exits text field. Exits values above 63 do not really correspond to neighbor connections but can still be used for fluff graphics as in this case.
+
+Note that pavement:4 currently does not support different textures for different elevations. It will look the same for every hex level.
+
+![Pavement How-To](https://i.imgur.com/hOW0e35.jpg)
