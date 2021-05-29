@@ -52,6 +52,9 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 [[How to join and host a game of Megamek]]
 
 [[Adding Portraits]]
+
+Drawing Boards: Advanced Topics
+
 ***
 
 ### How to's In game stuff ###
