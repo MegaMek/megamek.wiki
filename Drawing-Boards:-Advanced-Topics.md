@@ -21,4 +21,6 @@ Water no longer fills each hex but instead has an outline that makes it look som
 
 This behavior can be overridden by explicitly setting exits. When a water hex should fill the hex completely regardless of neighboring hexes, use water:d:63 (with d being the depth value).
 
+Note that terrain at the water's edge like sand or the theme itself should continue into the water hex as it will be visible wherever the water does not fill the hex entirely.
+
 ![Water Info](https://i.imgur.com/tN4oMzv.jpg)
