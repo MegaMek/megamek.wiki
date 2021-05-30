@@ -12,7 +12,7 @@ Ground Fluff:1:5 looks exactly like desert theme floor while Ground Fluff:3:5 lo
 
 ![(Transitions How-To)](https://i.imgur.com/L9B7GXR.jpg)
 
-### Water
+## Water
 
 Water no longer fills each hex but instead has an outline that makes it look somewhat more natural for both lakes/oceans and rivers. This happens automatically as long as no exits value is used for the water, e.g. "water:3" for depth 3 water. Without an exits value, MegaMek will choose exits automatically to align the water hex with neighboring water hexes (of all depths), creating a continuous outline.
 
