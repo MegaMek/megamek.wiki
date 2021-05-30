@@ -43,9 +43,13 @@ Note that pavement:4 currently does not support different textures for different
 
 Several alternatives to the standard single hex and multi-hex buildings are available. 
 
+## Modular, Free-form Buildings
+
 The buildings in the following image are modular, multi-hex buildings that can have any desired shape (i.e. number of hexes). They are available by choosing a normal light, medium, heavy or hardened building, adding Building Fluff:100, and then painting in the hexes.
 
 ![How-To Buildings 1](https://i.imgur.com/BITyPu8.jpg)
+
+## Fixed-shape Buildings
 
 The buildings in the image below are non-modular, i.e. they are either single-hex or multi-hex with a fixed shape. They are available by choosing a normal light, medium, heavy or hardened building, and adding Building Fluff:XX, where the image shows the number to be used in the place of XX for each of the buildings. 
 
