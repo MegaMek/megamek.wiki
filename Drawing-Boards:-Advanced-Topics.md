@@ -1,9 +1,6 @@
-Work in Progress....
+The fluff terrain uses shown here work starting with **version 0.49.2** (except for the buildings which have been around for a while already) and with the **Saxarba** tileset. In older versions and other tilesets they will largely have no effect; boards using these fluff effects are therefore generally backwards compatible and usable on other tilesets.
 
-
-The fluff terrain uses shown here work starting with **version 0.49.2** and with the **Saxarba** tileset. In older versions and other tilesets they will largely have no effect; boards using these fluff effects are therefore generally backwards compatible and usable on other tilesets.
-
-### Base Terrain Transitions
+## Base Terrain Transitions
 
 The terrain type "Ground Fluff" contains the ground textures of grass, desert, mars and tropical themes with different levels of transparency as well as fully opaque. These can be used to create a soft transition between two types of theme. They can also be used to have the trees, roads or other theme-dependent terrains on a ground texture of another theme.
 
@@ -25,7 +22,7 @@ Note that terrain at the water's edge like sand or the theme itself should conti
 
 ![Water Info](https://i.imgur.com/tN4oMzv.jpg)
 
-### Pavement
+## Pavement
 
 Normal pavement (pavement:1) will continue to behave as before. Pavement:4 offers pavement with a smoother outline with the same texture as pavement:1. As existing maps usually use pavement:1 they will not experience any automatic changes with MegaMek version 0.49.2. 
 
@@ -39,17 +36,17 @@ Note that pavement:4 currently does not support different textures for different
 
 ![Pavement ](https://i.imgur.com/Z57K56i.jpg)
 
-### Buildings
+## Buildings
 
 Several alternatives to the standard single hex and multi-hex buildings are available. 
 
-## Modular, Free-form Buildings
+### Modular, Free-form Buildings
 
 The buildings in the following image are modular, multi-hex buildings that can have any desired shape (i.e. number of hexes). They are available by choosing a normal light, medium, heavy or hardened building, adding Building Fluff:100, and then painting in the hexes.
 
 ![How-To Buildings 1](https://i.imgur.com/BITyPu8.jpg)
 
-## Fixed-shape Buildings
+### Fixed-shape Buildings
 
 The buildings in the image below are non-modular, i.e. they are either single-hex or multi-hex with a fixed shape. They are available by choosing a normal light, medium, heavy or hardened building, and adding Building Fluff:XX, where the image shows the number to be used in the place of XX for each of the buildings. 
 
