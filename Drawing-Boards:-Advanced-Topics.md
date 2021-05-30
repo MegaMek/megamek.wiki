@@ -41,7 +41,7 @@ Note that pavement:4 currently does not support different textures for different
 
 ### Buildings
 
-There are several alternatives to the standard single hex and multi-hex buildings. 
+Several alternatives to the standard single hex and multi-hex buildings are available. 
 
 The buildings in the following image are modular, multi-hex buildings that can have any desired shape (i.e. number of hexes). They are available by choosing a normal light, medium, heavy or hardened building, adding Building Fluff:100, and then painting in the hexes.
 
@@ -49,10 +49,10 @@ The buildings in the following image are modular, multi-hex buildings that can h
 
 
 
-The buildings in the following image are non-modular, i.e. they are either single-hex or multi-hex with a fixed shape. They are available by choosing a normal light, medium, heavy or hardened building, and adding Building Fluff:XX, where the image shows the number to be used in the place of XX for each of the buildings. 
+The buildings in the image below are non-modular, i.e. they are either single-hex or multi-hex with a fixed shape. They are available by choosing a normal light, medium, heavy or hardened building, and adding Building Fluff:XX, where the image shows the number to be used in the place of XX for each of the buildings. 
 
 In the case of a single-hex building, painting a single hex should make that building appear. If the building is adjacent to another building (as many of them are in the image below), the exits value of the Building terrain (not the Building Fluff) must be manually set to 0, i.e. the hex must contain the terrain "Light (or Medium, Heavy, Hardened) Building (Exits: 0)" and "Building Fluff XX". For example, the uppermost building in the image below contains the terrains "Heavy Building (Exits:0)" and "Building Fluff 19" in addition to the CF and building height.
 
-In the case of a multi-hex building, no exits value should be set (so that MegaMek can set them automatically). Carefully paint the exact hexes that make up its shape. This should set the exits values appropriately and make the building appear. If a hex that falls outside its shape is set, it can be cleared. If the hexes of the remaining building do not all clear up automatically, use the button "Validate" to make the map editor re-calculate all hexes.
+In the case of a multi-hex building, no exits value should be set (so that MegaMek can set them automatically). Carefully paint the exact hexes that make up its shape. This should set the exits values appropriately and make the building appear. If an adjacent hex that falls outside its shape is set accidentally, it should be cleared again. If the hexes of the remaining building do not all clear up automatically, use the button "Validate" to make the map editor re-calculate all hexes. If the building is adjacent to another building (as many of the multi-hex buildings in the image below are), the exits values of the hexes that touch other buildings must be set manually. The rules for this are the same as for roads and the graphical exits editor can be used. Always make sure to set the exits on the Building terrain (the exits value has no effect for CF, height and fluff).
 
 ![HowTo Bldgs2](https://i.imgur.com/pY0bsAu.jpg)
