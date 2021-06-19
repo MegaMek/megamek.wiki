@@ -15,7 +15,7 @@ The procedure for generating a release is nearly the same for each project.
 * MekHQRoot/build.gradle
 
 2. Commit the changes as **Development snapshot <v0.XX.X>** If not using the clone-from-local option (see below), push the changes.
-3. Run the **publish local** task
+3. Run the **publish local** task for each project.
 4. Run the **release** task. If building releases for all packages at once, you can run the **releaseAll** task in MekHQ to build all of them at once. The packages will be found in build/distributions.
 5. Run the **publishPublish__LibraryPublicationToMavenRepository** task in each project
 6. In the build directory of each project, upload the 'org' folder from inside mavenrepo folder. Use the upload files function on the Github webpage interface to drop it into the root directory. Do this for each project.
