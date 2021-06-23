@@ -5,7 +5,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ***
 
 ### General Information
-[[Megamek and BattleTech]]
+[[MegaMek and BattleTech]]
 
 [[Mission Statement]]
 
@@ -49,7 +49,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[How do I add custom units?]]
 
-[[How to join and host a game of Megamek]]
+[[How to join and host a game of MegaMek]]
 
 [[Adding Portraits]]
 
@@ -60,7 +60,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ### How to's In game stuff ###
 [[Plant Demolition Charges with Infantry.]]
 
-[[Loading Infantry/BattleArmor.]]
+[[Loading Infantry/Battle Armor.]]
 
 [[Using TAG with Artillery]]
 ***
