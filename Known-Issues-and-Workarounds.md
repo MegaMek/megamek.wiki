@@ -1,5 +1,5 @@
 ## Increasing Memory (Can help with the bot) ##
-If you've edited your ini files previously to increase memory to the programs you can keep the value in the Xmx comment.
+If you've edited your ini files previously to increase memory to the programs you can keep the value in the Xmx comment. As a general rule try not to allocate more than 25% of system memory to MegaMek(Java) this way. Realistically 4 Gig of memory is a lot of performance for MegaMek and MekHQ.
 
 **For systems with 8 or 16 Gig**
 
