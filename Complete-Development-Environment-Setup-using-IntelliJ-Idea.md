@@ -167,6 +167,33 @@ mmlDir = '../mml'
 You need to save all of the file changes in Notepad++ before continuing to the next step.
 
 # Step 9: Setup IDEA
+1. Open IDEA. I would recommend not doing this from one of the repository folders, but instead just using the standard launcher (I used the one on my desktop).
+2. Go through the initial load pages, which last until you hit a welcome page.
+3. Select Open
+4. Navigate to your local repositories. You should note that they have a black box (see below) on the folder. I believe that means that project files have been detected.
+
+![Post-Navigation File System Image](https://i.imgur.com/E5varT5.png)
+
+5. Select the megamek / mm folder, then press "OK"
+6. Select Gradle project, as this will then automatically configure the repositories 
+
+![Make sure you select Gradle!](https://i.imgur.com/Ok15DNE.png)
+
+7. Select "Trust the Project", then okay.
+
+8. It will now load the project. You can close the daily hint and what's new, but otherwise just wait. In the backend it is doing a sync, base build, configuration, and creating an index. This will take a few minutes to do. I don't use the prebuild indexes, but that may speed it up a bit.
+
+9. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, go to File/Open in the top bar, and open the megameklab / mml folder. Trust the project, and open in this window.
+
+10. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek / mm and megameklab / mml repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+
+11. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, go to File/Open in the top bar, and open the mekhq / mhq folder. Trust the project, and open in this window.
+
+12. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the mekhq / mhq project). You should see all three repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+
+13. The repositories are now setup and will do a composite build.
+
+14. This is just a verification, to ensure the build happens properly. I suggest going to the gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
 
 # Guide Information
 Author: Windchild
