@@ -69,6 +69,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[MegaMek-Coding-Style-Guide]]
 
+[[Complete Development Environment Setup using IntelliJ Idea]]
+
 [[Working-With-Gradle]]
 
 [[Importing Projects to Eclipse]]
