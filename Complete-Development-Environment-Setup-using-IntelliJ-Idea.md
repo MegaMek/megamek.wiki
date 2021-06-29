@@ -112,6 +112,7 @@ I personally rename the megamek, megameklab, and mekhq folders to mm, mml, and m
 Go to [here](https://megamek.org/downloads.html) and download a stable and a recent dev release MekHQ bundle. These allow one to refer to the previous behaviour while coding, and are great for keeping ones test campaign files in. I put these into the same folder as the upper level of my git repositories.
 
 # Step 8: Setup Composite Build
+This just provides a faster step by step guide to doing so. There's significantly more detail information about it [[here|Working-With-Gradle]].
 ## Step 8.1: MegaMekLab
 1. Open the MegaMekLab folder
 2. Copy the settings.gradle file, and rename the copy to settings_local.gradle.
