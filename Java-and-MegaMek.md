@@ -5,6 +5,7 @@ The [Oracle Java SE Support Roadmap.](https://www.oracle.com/technetwork/java/ja
 Date: 01-Apr-2021
 
 Minimum Version (0.48.X): Java 8
+
 Minimum Version (0.49.0 and later): Java 11
 
 Recommended Version: Java 11
