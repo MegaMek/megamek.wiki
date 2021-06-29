@@ -4,7 +4,7 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 # Table of Contents
 1. Install Base Programs
     1. Install Notepad++
-    2. Install Zipper
+    2. Install a Zipper - 7-Zip
     3. Install Git
     4. Install JDK
     5. Install IntelliJ IDEA
