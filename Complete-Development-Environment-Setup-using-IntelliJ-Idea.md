@@ -102,6 +102,7 @@ With all the installs done thus far, I highly recommend rebooting your computer 
 13. Enter `cd mekhq` into the Git Terminal
 14. Enter `git remote add upstream https://github.com/MegaMek/mekhq` into the Git Terminal
 15. Enter `git fetch --all` into the Git Terminal
+16. Enter `git push` into the Git Terminal. If this executes fine, your git repositories should be properly setup. Otherwise, open a PowerShell or Command prompt window. If you opened a PowerShell window, enter `cmd`, then `git push`. It should bring up the ability to sign into GitHub using the website. If you do so, it will set up an OAuth token for the computer, which will allow you to push to GitHub going forward.
 
 # Step 6: Rename Git Repositories (Optional)
 I personally rename the megamek, megameklab, and mekhq folders to mm, mml, and mhq. This makes it far faster to navigate between the repositories, but does require an additional step down the road. This leaves you with the following base file setup if you do step 7.
