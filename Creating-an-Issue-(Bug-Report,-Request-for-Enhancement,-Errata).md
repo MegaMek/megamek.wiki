@@ -47,13 +47,11 @@ The title for a RFE should start with "[RFE]" before describing what the enhance
 
 ## 2. Creating the Body
 ### Be Detailed
-After making sure the issue isn't a duplicate and isn't , it's time to think about what makes a quality issue. It is important to be clear and detailed; the developers cannot read your mind and the only information they have to go off of is what is in the issue. Often, something that seems obvious to the reporter will not be obvious to the developer, because the developer can be in a different frame of mind.
-Furthermore, bug reports without sufficient details to reproduce are not beneficial at all. They just waste the devs time.
+After making sure the issue isn't a duplicate, isn't caused by confusion, and isn't a question, it's time to think about what makes a quality issue. It is important to be clear and detailed; the developers cannot read your mind and the only information they have to go off of is what is in the issue. Often, something that seems obvious to the reporter will not be obvious to the developer, because the developer can be in a different frame of mind. This is expecially true for bug reports, as without sufficient information we cannot fix the issues.
 
 Issues with single sentence descriptions or descriptions that say things like "see title" will not be well received, as they tend to waste dev time. There is an exception for enhancement requests that can be covered based on a single sentence, like the "Assign Person to Unit from Hangar Tab" issue containing the required information from the title and a sentence description.
 
-It is also important to only report one issue per ticket. Creating a new ticket is cheap and it's easy to cross reference tickets. When multiple issues get reported in a single issue it just ends up confusing the discussion.
-
+It is also important to only report one issue per ticket. Creating a new ticket is simple and it's also easy to cross reference tickets. When multiple issues get reported in a single issue it just ends up confusing the discussion.
 
 Further, for bugs: Describe the situation leading up to the bug in as much detail as possible. Also include steps to reproduce: these should be detailed steps that a developer can use to reproduce the bug (a saved game can help here, see below).
 
