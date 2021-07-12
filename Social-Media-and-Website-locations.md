@@ -29,8 +29,7 @@ https://bit.ly/2KSu5yQ
 
 **What about the other Social Media places?**
 
-We are on Facebook - https://www.facebook.com/MegaMek and https://www.facebook.com/groups/5124394675/
-We also drop into [BattleTech - International](https://www.facebook.com/groups/battletechinternational/) Group.
+We are on Facebook - https://www.facebook.com/MegaMek and https://www.facebook.com/groups/5124394675/. We also drop into [BattleTech - International](https://www.facebook.com/groups/battletechinternational/) Group.
 
 We do have a Twitter here [@megamekteam](https://twitter.com/megamekteam)
 
