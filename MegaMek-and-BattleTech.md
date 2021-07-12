@@ -14,7 +14,7 @@ Well, we are software, but no, we are a fan run project.
 
 **What rule sets does MegaMek follow?**
 
-As a general rule MegaMek and it's programs will always use rules from the Total Warfare, Tech Manual, Tactical Operations, Strategic Operations, Interstellar Operations, and Campaign Operations. We always try to update the code to errata changes but being a small team it's likely there will be delays.
+As a general rule MegaMek and its programs will always use rules from the Total Warfare, Tech Manual, Tactical Operations, Strategic Operations, Interstellar Operations, and Campaign Operations. We always try to update the code to errata changes but being a small team it's likely there will be delays.
 
 **Where can I learn all about BattleTech?**
 
