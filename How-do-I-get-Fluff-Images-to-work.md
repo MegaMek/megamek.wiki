@@ -1,9 +1,9 @@
 ![](https://i.imgur.com/Wu9u02Z.png)
 
-First we can't provide the Fluff images.  That said you with a bit of Googling they can be found.
+First, we can't provide the Fluff images. That said you with a bit of Googling they can be found.
 
-Fluff images have to go into the \Megamek\data\images\fluff folder in the correct unit type folder.
+Fluff images have to go into the \Megamek\data\images\fluff folder within the correct unit type subfolder.
 
-Very important the name of image must exactly match the name in the unit selector.  So in the picture above.
+It is very important that the name of image exactly matches the name in the unit selector.
 
-The image goes in the mech folder, and would be called Sunder SD1-0G.xxx.  Where xxx is the image extension.
+So, for the image seen above, the image goes in the mech folder. It would be called Sunder SD1-0G.xxx, where xxx is the image file extension.
