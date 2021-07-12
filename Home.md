@@ -37,7 +37,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ***
 
 ### How to's ###
-[[Making a Bug Report]]
+[[Creating an Issue (Bug Report, Request for Enhancement, Errata)]]
 
 [[How to draw MegaMek Icons the Deadborder way]]
 
