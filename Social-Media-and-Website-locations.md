@@ -4,7 +4,8 @@ https://www.megamek.org
 
 **Our Official Forums**  
 
-https://forum.megamek.org/ (Warning: these are extremely quiet)
+https://forum.megamek.org/
+(Warning: these are extremely quiet)
 
 **Our Semi-Official Forums**
 
@@ -22,7 +23,9 @@ There are also a couple of fan Discords with MegaMek channels:
 * Classic BattleTech - https://discord.gg/k8BkEHt
 
 **Slack**
-https://bit.ly/2KSu5yQ (Warning: This is extremely quiet outside of the dev team.)
+
+https://bit.ly/2KSu5yQ
+(Warning: This is extremely quiet outside of the dev team.)
 
 **What about the other Social Media places?**
 
