@@ -69,7 +69,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Complete Development Environment Setup using IntelliJ Idea]]
 
-[[Working-With-Gradle]]
+[[Working With Gradle]]
 
 [[Importing Projects to Eclipse]]
 
