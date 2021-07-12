@@ -75,7 +75,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[Commit Procedures]]
 
-[[Creating a Pull Request(PR) if an outside contributor]]
+[[Creating a Pull Request (PR) as an Outside Contributor]]
 
 [[Procedure for creating a release|Running-the-Packaging-Scripts]]
 
