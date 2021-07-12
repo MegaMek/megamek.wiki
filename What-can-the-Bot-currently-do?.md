@@ -1,7 +1,6 @@
-What often get request for what princess can and can't do.  She is the main bot used, we have the older Test bot but it's not as effective as Princess. And is considerably slower.
+What often get asked what Princess can and can't do. She is the main bot used in MegaMek, with our largely retired Test Bot being less effective and considerably slower.
 
-As of July 2020
-At this point, the bot can use just about any unit properly, with the following exceptions:
+As of July 2020, the bot can use just about any unit properly, with the following exceptions:
 
 - Does not know how to load units into transports (but will happily unload infantry)
 - Probably doesn't know how to launch fighters
