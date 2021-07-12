@@ -1,4 +1,4 @@
-1. On the artillery phase, shoot the Arrow IV Homing Missile or Copperhead round (Thumper/Sniper/Long Tom).
+1. In the artillery phase, shoot the Arrow IV Homing Missile or Copperhead round (Thumper/Sniper/Long Tom).
 2. Wait until it lands (at least one turn unless the artillery is on board and the destination is 17 hexes or shorter).
 3. Fire TAG at the target the turn the artillery lands.
 4. If the TAG hits and:
