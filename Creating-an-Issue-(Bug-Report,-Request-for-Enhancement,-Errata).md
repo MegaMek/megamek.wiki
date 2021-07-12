@@ -10,7 +10,7 @@ A bug is an error with the program itself, whether functionality is not working 
 An enhancement request (RFE) is a request to make changes to the project that expand the functionality (e.g. "Add On Leave Personnel Status"), add missing rules, and/or improve the program's current functionality (e.g. "Assign Person to Unit from Hangar Tab").
 
 ### Errata
-Errata is when the implemented rules are out of date because of errata after the implementation date.
+Errata is when the implemented rules are out of date because of errata after the implementation date. Follow the bug report setup when opening up an errata issue.
 
 
 # Issue Creation Decisions
@@ -38,8 +38,8 @@ Please only put one issue in each issue ticket. This allows each separate issues
 
 # Creating the Issue
 ## 1. Crafting the Title
-### Bug/Errata
-The title for a bug or errata issue should start with the version the issue occurs in and then cover the issue prompty. Examples of good bug/errata issue titles are "[49.2] Firing Phase IllegalAssignmentException", "[49.0] Radical Heat Sink Failure Chance Errata", and "[48.0] Critical bonus from Direct Blows applied twice for Tandem-Charge Warheads".
+### Bug
+The title for a bug (and errata) issue should start with the version the issue occurs in and then cover the issue promptly. Examples of good bug/errata issue titles are "[49.2] Firing Phase IllegalAssignmentException", "[49.0] Radical Heat Sink Failure Chance Errata", and "[48.0] Critical bonus from Direct Blows applied twice for Tandem-Charge Warheads".
 
 ### RFE
 The title for a RFE should start with "[RFE]" before describing what the enhancement requested is. Examples of good RFE titles are "[RFE] Assign Person to Unit from Hangar Tab", "[RFE] Add On Leave Personnel Status", "[RFE] Nova CEWs In-game UI", and "[RFE] Surrendering Bot".
