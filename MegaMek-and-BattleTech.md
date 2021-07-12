@@ -10,7 +10,7 @@ MegaMek is an unofficial, online version of the Classic BattleTech board game. M
 
 **Are you guys official software?**
 
-Well we are software, but no we are a fan run project.
+Well, we are software, but no, we are a fan run project.
 
 **What rule sets does MegaMek follow?**
 
@@ -18,5 +18,5 @@ As a general rule MegaMek and it's programs will always use rules from the Total
 
 **Where can I learn all about BattleTech?**
 
-The BattleTech IP is owned by The Topps Company, Inc and is licensed by Catalyst Game Labs.  The main website for BattleTech is here - [BattleTech: The Board Game of Armored Combat](https://bg.battletech.com/)
+The BattleTech IP is owned by The Topps Company, Inc and is licensed by Catalyst Game Labs. The main website for BattleTech is here - [BattleTech: The Board Game of Armored Combat](https://bg.battletech.com/)
 
