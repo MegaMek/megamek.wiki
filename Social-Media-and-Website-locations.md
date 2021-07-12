@@ -4,23 +4,25 @@ https://www.megamek.org
 
 **Our Official Forums**  
 
-https://forum.megamek.org/
-(Warning these are very very quite)
+https://forum.megamek.org/ (Warning: these are extremely quiet)
 
 **Our Semi-Official Forums**
 
 https://bg.battletech.com/forums/index.php?board=29.0
-(These forums are located on the CGL Main BattleTech website. We are guests there please be aware of their rules)
+(These forums are located on the CGL Main BattleTech website. We are guests there, please be aware of their rules)
 
-**Do you have a Discord?**
+**Discord**
 
-No not as this time, but we have a Slack - https://bit.ly/2KSu5yQ
+We have an official Discord, which can be joined [here](https://discord.gg/XM54YH9396).
 
-Their are a couple of fan Discords with MegaMek channels
+There are also a couple of fan Discords with MegaMek channels:
 
 * Everything BattleTech - https://discord.gg/DzU2drm 
 
 * Classic BattleTech - https://discord.gg/k8BkEHt
+
+**Slack**
+https://bit.ly/2KSu5yQ (Warning: This is extremely quiet outside of the dev team.)
 
 **What about the other Social Media places?**
 
