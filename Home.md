@@ -17,7 +17,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[What Units does MegaMekLab build and Print]]
 
-[[What can the Bot currently do?]]
+[[What Can Princess (the Bot) Currently Do?]]
 
 ***
 
