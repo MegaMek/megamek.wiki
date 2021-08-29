@@ -56,7 +56,7 @@ Create a 'Scenario' using the GM tools button in the players', the OpFor's, and 
 
 DO NOT launch the game from MekHQ. Instead, export the forces for each faction to a MUL using the provided button.
 
-Open up MegaMek as a server (make sure ports are forwarded) - share your IP with your players so they can connect. Load the MULs from the different MHQ saves by importing them and assign units to each player.
+Open up [MegaMek as a server](https://github.com/MegaMek/megamek/wiki/How-to-join-and-host-a-game-of-MegaMek) (make sure ports are forwarded) - share your IP with your players so they can connect. Load the MULs from the different MHQ saves by importing them and assign units to each player.
 
 ### Play the mission!
 
