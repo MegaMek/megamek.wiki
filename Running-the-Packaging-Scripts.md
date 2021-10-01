@@ -2,15 +2,13 @@
 The procedure for generating a release is nearly the same for each project.
 1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the following areas:
 ### MegaMek: 
-* src/megamek/MegaMek.java
+* src/megamek/SuiteConstants.java
 * docs/history.txt
 * MegaMekRoot/build.gradle
 ### MegaMekLab: 
-* src/megameklab/com/MegaMekLab.java
 * docs/history.txt
 * build.gradle
-### MekHQ: 
-* resources/mekhq.resources/MekHQ.properties
+### MekHQ:
 * docs/history.txt
 * MekHQRoot/build.gradle
 
