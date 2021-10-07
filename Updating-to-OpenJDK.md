@@ -25,4 +25,4 @@ When done it should look like this:
 5. Click next to finish the install.
 6. Reboot your machine.
 
-You should now have Java 11 installed.
+You should now have the recommended Java installed.
