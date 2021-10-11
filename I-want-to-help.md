@@ -28,6 +28,6 @@ Word of warning: we are a large project and our documentation is currently very 
 
 **I can't do any of the above**
 
-Good news! You can still help! Play the games, find bugs and post them [(read this first)](https://github.com/MegaMek/megamek/wiki/Making-a-Bug-Report).
+Good news! You can still help! Play the games, find bugs and post them [(read this first)](https://github.com/MegaMek/megamek/wiki/Making-a-Bug-Report). It's especially helpful if you can download one of the nightly builds, so that bugs can be spotted prior to putting out a dev or "stable" release.
 
 Also, if you notice rules from Table Top that are missing or errata hasn't been implemented, open a RFE (Request for Enhancement) on the tracker. If you open an RFE, please include the page numbers and references to the rules.
