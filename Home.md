@@ -24,7 +24,7 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 ### User Manual
 [[Java and MegaMek]]
 
-[[Updating to OpenJDK]]
+[[Updating to Adoptium]]
 
 [[Known Issues and Workarounds]]
 
