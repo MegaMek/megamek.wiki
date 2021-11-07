@@ -49,6 +49,8 @@ List of current [team members](https://github.com/orgs/MegaMek/people).
 
 [[How do I add custom units?]]
 
+[[How do I add Quirks to Customs Units]]
+
 [[How to join and host a game of MegaMek]]
 
 [[Running a Co-op campaign with MekHQ.]]
