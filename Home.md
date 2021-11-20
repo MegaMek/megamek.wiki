@@ -1,4 +1,4 @@
-Welcome to the [[MegaMek Suite]] wiki!
+Welcome to the MegaMek Suite wiki!
 
 We follow our [[Mission Statement]], as per [[MegaMek and BattleTech]].
 
