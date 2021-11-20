@@ -1,10 +1,8 @@
 Welcome to the [[MegaMek Suite]] wiki!
 
-[[Mission Statement]]
+We follow our [[Mission Statement]], as per [[MegaMek and BattleTech]].
 
-[[MegaMek and BattleTech]]
-
-List of current [team members](https://github.com/orgs/MegaMek/people).
+Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed here.
 
 ***
 
