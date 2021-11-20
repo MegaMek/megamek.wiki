@@ -1,4 +1,4 @@
-Welcome to the MegaMek wiki!
+Welcome to the [[MegaMek Suite]] wiki!
 
 [[Mission Statement]]
 
