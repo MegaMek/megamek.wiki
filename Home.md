@@ -1,13 +1,14 @@
 Welcome to the MegaMek wiki!
 
+[[Mission Statement]]
+
+[[MegaMek and BattleTech]]
+
 List of current [team members](https://github.com/orgs/MegaMek/people).
 
 ***
 
 ### General Information
-[[MegaMek and BattleTech]]
-
-[[Mission Statement]]
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
 
