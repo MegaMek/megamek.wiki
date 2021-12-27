@@ -38,7 +38,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 ### How to's ###
 [[Creating an Issue (Bug Report, Request for Enhancement, Errata)]]
 
-[[How to draw MegaMek Icons the Deadborder way]]
+[[How to draw MegaMek Sprites the Deadborder way]]
 
 [[How do I get Fluff Images to work]]
 
