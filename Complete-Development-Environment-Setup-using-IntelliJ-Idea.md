@@ -185,19 +185,41 @@ You need to save all of the file changes in Notepad++ before continuing to the n
 
 8. It will now load the project. You can close the daily hint and what's new, but otherwise just wait. In the backend it is doing a sync, base build, configuration, and creating an index. This will take a few minutes to do. I don't use the prebuild indexes, but that may speed it up a bit.
 
-9. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, go to File/Open in the top bar, and open the megameklab / mml folder. Trust the project, and open in this window.
+9. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, go to File, Manage IDE Settings, and select Settings Repository.
 
-10. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek / mm and megameklab / mml repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+![Settings Repository](https://i.imgur.com/9U7sxdg.png)
 
-11. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, go to File/Open in the top bar, and open the mekhq / mhq folder. Trust the project, and open in this window.
+10. Enter `https://github.com/MegaMek/IDEASettings` into the Upstream URL field, then select overwrite local. This will pull down the standard MegaMek configuration settings.
 
-12. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the mekhq / mhq project). You should see all three repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+![Make sure you overwrite local, not remote!](https://i.imgur.com/2Zp0BG2.png)
 
-13. The repositories are now setup and will do a composite build.
+11. Next, go to File and select Settings.
 
-14. This is just a verification, to ensure the build happens properly. I suggest going to the gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
+12. Go to Code Style, expand it, and then ensure all of the code styles use the Default IDE scheme.
+
+![Default IDE should be here!](https://i.imgur.com/Iyxr0au.png)
+
+13. In the same settings dialog, select Inspections and change the profile from Project Default to MegaMek Default.
+
+![MegaMek Default should be here!](https://i.imgur.com/wtSXkLH.png)
+
+14. Next, go to File/Open in the top bar, and open the megameklab / mml folder. Trust the project, and open in this window.
+
+15. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek / mm and megameklab / mml repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+
+16. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, repeat steps 11 to 13 for MegaMekLab.
+
+17. Next, go to File/Open in the top bar, and open the mekhq / mhq folder. Trust the project, and open in this window.
+
+18. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the mekhq / mhq project). You should see all three repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+
+19. Repeat steps 11 to 13 for MekHQ.
+
+20. The repositories are now setup and will do a composite build.
+
+21. This is just a verification, to ensure the build happens properly. I suggest going to the Gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
 
 # Guide Information
 Author: Windchild
 
-Date: 29-Jun-2021
+Date: 08-Jan-2022
