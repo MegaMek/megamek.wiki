@@ -8,12 +8,12 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
     3. Install Git
     4. Install JDK
     5. Install IntelliJ IDEA
-    6. Install Slack (Recommended)
-    7. Install Discord (Recommended)
+    6. Install Discord
+    7. Install Slack (Optional and Legacy - slow responses, but the only place to reach the full dev team)
 2. Create Accounts and Account Setup
     1. Create GitHub Account and Setup Forks
-    2. Create Slack Account and Join Our Slack (Recommended)
-    3. Create Discord Account and Join Our Discord Server (Recommended)
+    2. Create Discord Account and Join Our Discord Server
+    3. Create Slack Account and Join Our Slack (Optional and Legacy - slow responses, but the only place to reach the full dev team)
 3. Reboot Your Computer (Recommended)
 4. Setup Git
 5. Initialize Git Repositories
@@ -51,11 +51,11 @@ This is best covered by [[this guide|Updating to OpenJDK]], so I won't retread i
 ![Recommended IDEA Settings](https://i.imgur.com/OjHHgdj.png)
 
 3. I went with restart later, which is step 3.
-## Step 1.6: Install Slack (Recommended)
-1. Download the installer [here](https://slack.com/intl/en-ca/downloads/).
-2. Run the installer.
-## Step 1.7: Install Discord (Recommended)
+## Step 1.6: Install Discord
 1. Download the installer [here](https://discord.com/download) for your operating system.
+2. Run the installer.
+## Step 1.7: Install Slack (Legacy - slow responses, but the only place to reach the full dev team)
+1. Download the installer [here](https://slack.com/intl/en-ca/downloads/).
 2. Run the installer.
 
 # Step 2: Create Accounts and Account Setup
@@ -65,15 +65,15 @@ This is best covered by [[this guide|Updating to OpenJDK]], so I won't retread i
 3. Go through the sign up to create your account.
 4. Open the [MegaMek](https://github.com/MegaMek/megamek), [MegaMekLab](https://github.com/MegaMek/megameklab), and [MekHQ](https://github.com/MegaMek/mekhq) GitHub pages.
 5. Select Fork on the top right of each webpage to create the fork for that part of the suite. Don't click on the numbers, as that just opens up a list of all forks.
-## Step 2.2: Create Slack Account and Join Our Slack (Recommended)
-1. Click [here](https://join.slack.com/t/megamek-public/shared_invite/enQtMzU1MTE1MDA2MTM0LWQ1YTMwN2Y5NTY0MDc4ZmU0NDNkNzE3ZDY0YWE1ZjE3MzJmYjdjODc4NTI3YzhjOGE0YjI4NWRmMjFiY2ZlZGY) to be invited to our Slack. 
-2. You can use any of the three formats to join the Slack, each of which will create an account for you. I personally use my Google account to log in.
-3. Load the Slack app when prompted by your browser, and you will be in our Slack.
-## Step 2.3: Create Discord Account and Join Our Discord Server (Recommended)
+## Step 2.2: Create Discord Account and Join Our Discord Server
 1. Load the Discord App.
 2. Selected Register, which is currently located right under login.
 3. Fill everything in, thus creating the account.
 4. Join our Discord using [this link](https://discord.gg/XM54YH9396).
+## Step 2.3: Create Slack Account and Join Our Slack (Legacy - slow responses, but the only place to reach the full dev team)
+1. Click [here](https://join.slack.com/t/megamek-public/shared_invite/enQtMzU1MTE1MDA2MTM0LWQ1YTMwN2Y5NTY0MDc4ZmU0NDNkNzE3ZDY0YWE1ZjE3MzJmYjdjODc4NTI3YzhjOGE0YjI4NWRmMjFiY2ZlZGY) to be invited to our Slack. 
+2. You can use any of the three formats to join the Slack, each of which will create an account for you. I personally use my Google account to log in.
+3. Load the Slack app when prompted by your browser, and you will be in our Slack.
 
 # Step 3: Reboot Your Computer (Recommended)
 With all the installs done thus far, I highly recommend rebooting your computer at this stage.
