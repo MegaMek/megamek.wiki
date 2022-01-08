@@ -26,7 +26,7 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 9. Setup IDEA
 
 # Step 1: Install Base Programs
-This goes over downloading and installing the base programs you will need to work on the suite. The last two are not required, but are recommended for discussion with the developers (Slack) and the community (Discord).
+This goes over downloading and installing the base programs you will need to work on the suite. The last one is not required, merely recommended for discussion with some of the developers who are only there (Slack).
 ## Step 1.1: Install Notepad++
 1. Download the latest version listed [here](https://notepad-plus-plus.org/downloads/). I recommend downloading the 64-bit installer.
 2. Run the installer to install Notepad++.
@@ -48,7 +48,7 @@ This is best covered by [[this guide|Updating to OpenJDK]], so I won't retread i
 1. Download the installer [here](https://www.jetbrains.com/idea/download/). I recommend the Community version, .exe installer.
 2. Run the installer. The only part you'll need to make changes to is the installation options. I recommend (and used) the following settings.
 
-![Recommended IDEA Settings](https://i.imgur.com/OjHHgdj.png)
+![Recommended IDEA Settings](https://i.imgur.com/g7waW02.png)
 
 3. I went with restart later, which is step 3.
 ## Step 1.6: Install Discord
