@@ -1,19 +1,7 @@
 ## Increasing Memory (Can help with the bot) ##
 If you've edited your ini files previously to increase memory to the programs you can keep the value in the Xmx comment. As a general rule try not to allocate more than 25% of system memory to MegaMek (Java) this way. Realistically 4 gigs of memory provides the memory required to improve performance in MegaMek and MekHQ.
 
-**For systems with 8 or 16 Gig**
-
-`-Xmx2048m -Dsun.java2d.d3d=false`
-
--or-
-
-`-Xmx2048m -Dsun.java2d.opengl=true`
-
-
-***
-
-
-**Systems with 32 gig of memory should safely be able to go to**
+**For systems with 16 Gig**
 
 `-Xmx4096m -Dsun.java2d.d3d=false`
 
@@ -25,16 +13,28 @@ If you've edited your ini files previously to increase memory to the programs yo
 ***
 
 
+**Systems with 32 gig of memory should safely be able to go to**
+
+`-Xmx8192m -Dsun.java2d.d3d=false`
+
+-or-
+
+`-Xmx8192m -Dsun.java2d.opengl=true`
+
+
+***
+
+
 ## Weird artifacts/Screen Distortions ##
 
 You can try one of these solutions.
 Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file
 
-`-Xmx1200m -Dsun.java2d.d3d=false`
+`-Xmx2048m -Dsun.java2d.d3d=false`
 
 -or-
 
-`-Xmx1200m -Dsun.java2d.opengl=true`
+`-Xmx2048m -Dsun.java2d.opengl=true`
 
 
 If you still have issues with UI Scaling some players have reported success adding
