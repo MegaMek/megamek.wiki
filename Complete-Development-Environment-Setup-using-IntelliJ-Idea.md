@@ -28,10 +28,10 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 # Step 1: Install Base Programs
 This goes over downloading and installing the base programs you will need to work on the suite. The last one is not required, merely recommended for discussion with some of the developers who are only there (Slack).
 ## Step 1.1: Install Notepad++
-1. Download the latest version listed [here](https://notepad-plus-plus.org/downloads/). I recommend downloading the 64-bit installer.
+1. Download the latest version listed [here](https://notepad-plus-plus.org/downloads/). We recommend downloading the 64-bit installer.
 2. Run the installer to install Notepad++.
 ## Step 1.2: Install a Zipper - 7-Zip
-1. Select your preferred zipper. We recommend using 7-Zip, and that's the one I'm continuing with. Do not use the built-in Windows Zipper (see [[here|Slow Unzipping or Errors Unzipping]] for reasons why).
+1. Select your preferred zipper. We recommend using 7-Zip. Do not use the built-in Windows Zipper (see [[here|Slow Unzipping or Errors Unzipping]] for reasons why).
 2. Download the latest stable (non-Alpha/Beta/Dev) release listed [here](https://www.7-zip.org/download.html). I recommend downloading the 64-bit exe installer.
 3. Run the installer to install 7-Zip.
 ## Step 1.3: Install Git
@@ -41,16 +41,16 @@ This goes over downloading and installing the base programs you will need to wor
 
 ![Default Text Editor Selection](https://i.imgur.com/0DjZIaa.png)
 
-4. Continue through the installer. I used the recommended settings, and highly recommend the "Checkout Windows-style, commit Unix-style line endings", "Use MinTTY", and "Enable file system caching" option selections, all of which should be as per default.
+4. Continue through the installer. We use the recommended settings, and highly recommend the "Checkout Windows-style, commit Unix-style line endings", "Use MinTTY", and "Enable file system caching" option selections, all of which should be as per default.
 ## Step 1.4: Install JDK
-This is best covered by [[this guide|Updating to OpenJDK]], so I won't retread it here.
+This is best covered by [[this guide|Updating to OpenJDK]].
 ## Step 1.5: Installing IntelliJ IDEA
-1. Download the installer [here](https://www.jetbrains.com/idea/download/). I recommend the Community version, .exe installer.
-2. Run the installer. The only part you'll need to make changes to is the installation options. I recommend (and used) the following settings.
+1. Download the installer [here](https://www.jetbrains.com/idea/download/). We recommend the Community version, .exe installer.
+2. Run the installer. The only part you'll need to make changes to is the installation options. We recommend (and use) the following settings.
 
 ![Recommended IDEA Settings](https://i.imgur.com/g7waW02.png)
 
-3. I went with restart later, which is step 3.
+3. We went with restart later, which is step 3.
 ## Step 1.6: Install Discord
 1. Download the installer [here](https://discord.com/download) for your operating system.
 2. Run the installer.
@@ -72,7 +72,7 @@ This is best covered by [[this guide|Updating to OpenJDK]], so I won't retread i
 4. Join our Discord using [this link](https://discord.gg/XM54YH9396).
 ## Step 2.3: Create Slack Account and Join Our Slack (Legacy - slow responses, but the only place to reach the full dev team)
 1. Click [here](https://join.slack.com/t/megamek-public/shared_invite/enQtMzU1MTE1MDA2MTM0LWQ1YTMwN2Y5NTY0MDc4ZmU0NDNkNzE3ZDY0YWE1ZjE3MzJmYjdjODc4NTI3YzhjOGE0YjI4NWRmMjFiY2ZlZGY) to be invited to our Slack. 
-2. You can use any of the three formats to join the Slack, each of which will create an account for you. I personally use my Google account to log in.
+2. You can use any of the three formats to join the Slack, each of which will create an account for you. 
 3. Load the Slack app when prompted by your browser, and you will be in our Slack.
 
 # Step 3: Reboot Your Computer (Recommended)
@@ -169,7 +169,7 @@ mmlDir = '../mml'
 You need to save all of the file changes in Notepad++ before continuing to the next step.
 
 # Step 9: Setup IDEA
-1. Open IDEA. I would recommend not doing this from one of the repository folders, but instead just using the standard launcher (I used the one on my desktop).
+1. Open IDEA. We would recommend not doing this from one of the repository folders, but instead just using the standard launcher.
 2. Go through the initial load pages, which last until you hit a welcome page.
 3. Select Open
 4. Navigate to your local repositories. You should note that they have a black box (see below) on the folder. I believe that means that project files have been detected.
@@ -217,7 +217,7 @@ You need to save all of the file changes in Notepad++ before continuing to the n
 
 20. The repositories are now setup and will do a composite build.
 
-21. This is just a verification, to ensure the build happens properly. I suggest going to the Gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
+21. This is just a verification, to ensure the build happens properly. We suggest going to the Gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
 
 # Guide Information
 Author: Windchild
