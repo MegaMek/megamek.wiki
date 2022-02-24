@@ -28,7 +28,7 @@ If you've edited your ini files previously to increase memory to the programs yo
 ## Weird artifacts/Screen Distortions ##
 
 You can try one of these solutions.
-Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file
+Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file. 
 
 `-Xmx2048m -Dsun.java2d.d3d=false`
 
@@ -36,6 +36,13 @@ Adding the following flags in the Megamek.l4j.ini and Mekhq.l4j.ini file
 
 `-Xmx2048m -Dsun.java2d.opengl=true`
 
+For MegaMekLab issues add the following to the MegaMekLab.l4j.ini
+
+`-Xmx1024m -Dsun.java2d.d3d=false`
+
+-or-
+
+`-Xmx1024m -Dsun.java2d.opengl=true`
 
 If you still have issues with UI Scaling some players have reported success adding
 
