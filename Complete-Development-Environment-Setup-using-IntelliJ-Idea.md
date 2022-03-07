@@ -93,11 +93,11 @@ With all the installs done thus far, I highly recommend rebooting your computer 
 4. In your Git terminal, type in `git clone https://github.com/JohnDoe/megamek` three times, replacing the link with the one from your forks one by one.
 5. Enter `cd megamek` into the Git Terminal
 6. Enter `git remote add upstream https://github.com/MegaMek/megamek` into the Git Terminal
-7. Enter `cd fetch --all` into the Git Terminal
+7. Enter `git fetch --all` into the Git Terminal
 8. Enter `cd ..` into the Git Terminal
 9. Enter `cd megameklab` into the Git Terminal
 10. Enter `git remote add upstream https://github.com/MegaMek/megameklab` into the Git Terminal
-11. Enter `cd fetch --all` into the Git Terminal
+11. Enter `git fetch --all` into the Git Terminal
 12. Enter `cd ..` into the Git Terminal
 13. Enter `cd mekhq` into the Git Terminal
 14. Enter `git remote add upstream https://github.com/MegaMek/mekhq` into the Git Terminal
