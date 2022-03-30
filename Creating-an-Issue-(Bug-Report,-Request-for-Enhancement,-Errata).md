@@ -73,4 +73,8 @@ In addition to attaching a log file, it is also helpful to attach a saved game. 
 MekHQ bugs require the campaign file, any custom unit files (zipping the mechfiles/customs folder is best), and any other custom data (awards being the primary additional one from experience). Do this even if the error seems to just be in MegaMek or MegaMekLab, as it may be an error originating from their integrations.
 
 ### Heap Dump
-Sometimes, a saved game won't be enough to reproduce a particularly nasty and hard to catch bug. In this case, you can consider [[creating a "heap dump" of the running game|Creating-a-Heap-Dump]] and submitting it.
+Sometimes, a saved game won't be enough to reproduce a particularly nasty and hard to catch a bug. In this case, you can consider [[creating a "heap dump" of the running game|Creating-a-Heap-Dump]] and submitting it.
+
+
+## 3. Great Issue Examples
+[MekHQ #3195](https://github.com/MegaMek/mekhq/issues/3195): The opener wrote a great overview and included all data to handle any debugging. Do note this is an example for the content, as it was opened on the wrong repository as they didn't realize MekHQ uses its own repository, and thus missed that the issue had already been fixed.
