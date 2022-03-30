@@ -5,12 +5,13 @@ This guide is written to assist one in switching to the recommended version when
 Steps:
 1. Uninstall your current Java install **first**, or you **will** have problems (multiple players have found this out the hard way and reported it to me)
 2. Reboot your machine.
-3. Go to https://adoptium.net/index.html?variant=openjdk11 and choose Temurin of the version recommended at the top of this file. The link pre-selects Temurin JDK 11, as that's the recommended version at the time of writing.
+3. Go to https://adoptium.net/temurin/archive and under choose a version make sure OpenJDK 11 is selected.
 
-![](https://i.imgur.com/4V46A0W.png)
+![](https://i.imgur.com/K1At2ZF.png)
 
-4. Download and run the installer.
-5. When you get to the install options:
+4. Download the version for your OS
+5. Download and run the installer.
+6. When you get to the install options:
 
 ![](https://i.imgur.com/yZR2GTIl.png)
 
