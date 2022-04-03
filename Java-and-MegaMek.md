@@ -12,4 +12,4 @@ Minimum Version (0.49.0 and later): Java 11
 
 Recommended Version: Java 11
 
-Maximum Supported Version: Java 11
+Maximum Supported Version: Java 11 (reminder we do not support any Java beyond Java 11, including Java 17)
