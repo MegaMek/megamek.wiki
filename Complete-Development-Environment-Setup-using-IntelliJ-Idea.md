@@ -24,7 +24,7 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 9. Setup IDEA
 
 # Step 1: Install Base Programs
-This goes over downloading and installing the base programs you will need to work on the suite. The last one is not required, merely recommended for discussion with some of the developers who are only there (Slack).
+This goes over downloading and installing the base programs you will need to work on the suite.
 ## Step 1.1: Install Notepad++
 1. Download the latest version listed [here](https://notepad-plus-plus.org/downloads/). We recommend downloading the 64-bit installer.
 2. Run the installer to install Notepad++.
@@ -52,9 +52,6 @@ This is best covered by [[this guide|Updating to OpenJDK]].
 ## Step 1.6: Install Discord
 1. Download the installer [here](https://discord.com/download) for your operating system.
 2. Run the installer.
-## Step 1.7: Install Slack (Legacy - slow responses, but the only place to reach the full dev team)
-1. Download the installer [here](https://slack.com/intl/en-ca/downloads/).
-2. Run the installer.
 
 # Step 2: Create Accounts and Account Setup
 ## Step 2.1: Create GitHub Account and Setup Forks
@@ -68,10 +65,6 @@ This is best covered by [[this guide|Updating to OpenJDK]].
 2. Selected Register, which is currently located right under login.
 3. Fill everything in, thus creating the account.
 4. Join our Discord using [this link](https://discord.gg/XM54YH9396).
-## Step 2.3: Create Slack Account and Join Our Slack (Legacy - slow responses, but the only place to reach the full dev team)
-1. Click [here](https://join.slack.com/t/megamek-public/shared_invite/enQtMzU1MTE1MDA2MTM0LWQ1YTMwN2Y5NTY0MDc4ZmU0NDNkNzE3ZDY0YWE1ZjE3MzJmYjdjODc4NTI3YzhjOGE0YjI4NWRmMjFiY2ZlZGY) to be invited to our Slack. 
-2. You can use any of the three formats to join the Slack, each of which will create an account for you. 
-3. Load the Slack app when prompted by your browser, and you will be in our Slack.
 
 # Step 3: Reboot Your Computer (Recommended)
 With all the installs done thus far, I highly recommend rebooting your computer at this stage.
