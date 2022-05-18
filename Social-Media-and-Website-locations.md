@@ -22,11 +22,6 @@ There are also a couple of fan Discords with MegaMek channels:
 
 * Classic BattleTech - https://discord.gg/k8BkEHt
 
-**Slack**
-
-https://bit.ly/2KSu5yQ
-(Warning: This is extremely quiet outside of the dev team.)
-
 **What about the other Social Media places?**
 
 We are on Facebook - https://www.facebook.com/MegaMek and https://www.facebook.com/groups/5124394675/. We also drop into [BattleTech - International](https://www.facebook.com/groups/battletechinternational/) Group.
