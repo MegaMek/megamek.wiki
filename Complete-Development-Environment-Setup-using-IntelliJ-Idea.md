@@ -9,11 +9,9 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
     4. Install JDK
     5. Install IntelliJ IDEA
     6. Install Discord
-    7. Install Slack (Optional and Legacy - slow responses, but the only place to reach the full dev team)
 2. Create Accounts and Account Setup
     1. Create GitHub Account and Setup Forks
     2. Create Discord Account and Join Our Discord Server
-    3. Create Slack Account and Join Our Slack (Optional and Legacy - slow responses, but the only place to reach the full dev team)
 3. Reboot Your Computer (Recommended)
 4. Setup Git
 5. Initialize Git Repositories
