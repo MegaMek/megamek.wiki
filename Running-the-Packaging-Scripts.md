@@ -2,7 +2,7 @@
 The procedure for generating a release is nearly the same for each project.
 1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the following areas:
 ### MegaMek: 
-* src/megamek/SuiteConstants.java
+* src/megamek/SuiteConstants.java (Also change the _public static final LocalDate RELEASE_DATE = LocalDate.of_)
 * docs/history.txt
 * MegaMekRoot/build.gradle
 ### MegaMekLab: 
