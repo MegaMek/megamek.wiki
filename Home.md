@@ -63,9 +63,13 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 ### How to's - In-game stuff ###
 [[Plant Demolition Charges with Infantry]]
 
+[[Laying Mines with the Fa Shih]]
+
 [[Loading Infantry and Battle Armor]]
 
 [[Using TAG with Artillery]]
+
+
 ***
 
 ### Developer Information
