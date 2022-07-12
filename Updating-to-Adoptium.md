@@ -12,7 +12,7 @@ Steps (need to be followed exactly!):
 
 4. Download the version for your OS
 5. Download and run the installer.
-6. When you get to the install options:
+6. When you get to the install options (**This is a critical step**):
 
 ![](https://i.imgur.com/yZR2GTIl.png)
 
