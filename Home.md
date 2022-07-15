@@ -90,4 +90,6 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
 
+[[Adding Language Support to MegaMek]]
+
 ***
