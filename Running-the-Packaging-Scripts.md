@@ -7,7 +7,7 @@ The procedure for generating a release is nearly the same for each project.
 * MegaMekRoot/build.gradle
 ### MegaMekLab: 
 * docs/history.txt
-* build.gradle
+* MegaMekLab/Rootbuild.gradle
 ### MekHQ:
 * docs/history.txt
 * MekHQRoot/build.gradle
