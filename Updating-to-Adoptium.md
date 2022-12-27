@@ -1,4 +1,4 @@
-First, I must specify two things. Today's date is 23-Oct-2021, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
+First, I must specify two things. Today's date is 22-Dec-2022, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
 
 This guide is written to assist one in switching to the recommended version when using Adoptium.
 
@@ -8,7 +8,8 @@ Steps (need to be followed exactly!):
 3. Go to https://adoptium.net/temurin/archive and in the dropdown menu (circled in red) make sure the version **11** is selected. 
 
 ![Make sure the version is 11.](https://i.imgur.com/PEO5miH.png)
-# **WE DO NOT SUPPORT ANY HIGHER VERSIONS OF JAVA!!!**
+### We have recently added support for Java 17 and is ONLY available for 0.49.11 or higher versions. 
+### The recommend version of Java is still **Java 11**. 
 
 4. Download the version for your OS
 5. Download and run the installer.
