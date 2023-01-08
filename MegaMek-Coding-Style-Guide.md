@@ -8,7 +8,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
 ```
 /*
- * Copyright (c) 2022 - The MegaMek Team. All Rights Reserved.
+ * Copyright (c) 2023 - The MegaMek Team. All Rights Reserved.
  *
  * This file is part of MegaMek.
  *
