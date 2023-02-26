@@ -69,6 +69,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Using TAG with Artillery]]
 
+[[Strafing]]
 
 ***
 
