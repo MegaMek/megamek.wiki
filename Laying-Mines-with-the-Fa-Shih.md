@@ -1,4 +1,11 @@
-To Lay mines they are deployed in the Movement phase. Using the MORE option until you see **Lay Mine**
+To Lay mines they are deployed in the Movement phase. 
+
+It literally depends on when you click "lay mines" relative to determine if they drop at beginning of movement or end.
+
+* declare jumping mode, click lay mines, click target hex to jump to, done should drop at beginning of movement (edited)
+* declare jumping mode, click target hex to jump to, click lay mines, done should drop at end of movement
+
+Using the MORE option until you see **Lay Mine**
 
 ![image](https://user-images.githubusercontent.com/13752452/177224449-913c78da-a699-4f9b-b404-54186fcfef1f.png)
 
