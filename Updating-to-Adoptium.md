@@ -25,7 +25,7 @@ When done it should look like this:
 
 ![](https://i.imgur.com/FWXRvx7l.png)
 
-5. Click next to finish the install.
-7. Reboot your machine.
+7. Click next to finish the install.
+8. Reboot your machine.
 
 You should now have the recommended Java version installed.
