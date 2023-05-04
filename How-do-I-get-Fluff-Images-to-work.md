@@ -2,7 +2,7 @@
 
 First, we can't provide the Fluff images. That said you with a bit of Googling they can be found.
 
-Fluff images have to go into the \Megamek\data\images\fluff folder within the correct unit type subfolder.
+Fluff images have to go into the \data\images\fluff folder within the correct unit type subfolder.
 
 It is very important that the name of image exactly matches the name in the unit selector.
 
