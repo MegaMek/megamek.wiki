@@ -74,6 +74,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 ***
 
 ### Developer Information
+[[Developer Expectations]]
 
 [[MegaMek Coding Style Guide]]
 
