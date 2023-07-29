@@ -33,7 +33,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[OSX Issues]]
 
-*** Linux Issues
+*** 
+### Linux Issues
 
 [[MekHQ select Campaign Preset box behind splash]]
 
