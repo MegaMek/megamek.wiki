@@ -31,6 +31,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Increasing Memory (Can help with the bot)]]
 
+[[Memory and our software]] - Information related to setting the proper amount of memory available
+
 [[Name Issues with Units]]
 
 [[Slow Unzipping or Errors Unzipping]]
@@ -57,8 +59,6 @@ Mac Issues
 [[How to draw MegaMek Sprites the Deadborder way]]
 
 [[How do I get Fluff Images to work]]
-
-[[Memory and our software]] - Information related to setting the proper amount of memory available
 
 [[How do I get Record Sheets I can use with table top game?]]
 
