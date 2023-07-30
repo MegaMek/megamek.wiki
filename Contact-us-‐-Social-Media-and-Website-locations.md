@@ -2,11 +2,6 @@
  
 https://www.megamek.org
 
-**Our Official Forums**  
-
-https://forum.megamek.org/
-(Warning: these are extremely quiet)
-
 **Our Semi-Official Forums**
 
 https://bg.battletech.com/forums/index.php?board=29.0
@@ -14,7 +9,7 @@ https://bg.battletech.com/forums/index.php?board=29.0
 
 **Discord**
 
-We have an official Discord, which can be joined [here](https://discord.gg/XM54YH9396).
+We have an official Discord, which can be joined [here](https://discord.gg/megamek).
 
 There are also a couple of fan Discords with MegaMek channels:
 
@@ -26,9 +21,4 @@ There are also a couple of fan Discords with MegaMek channels:
 
 We are on Facebook - https://www.facebook.com/MegaMek and https://www.facebook.com/groups/5124394675/. We also drop into [BattleTech - International](https://www.facebook.com/groups/battletechinternational/) Group.
 
-We do have a Twitter here [@megamekteam](https://twitter.com/megamekteam)
-
 Lastly we can be reached via email at megamekteam @ gmail.com
-
-
-
