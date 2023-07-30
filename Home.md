@@ -4,7 +4,7 @@ We follow our [[Mission Statement]], as per [[MegaMek and BattleTech]].
 
 Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed here.
 
-[[Contact us - Social Media and Website locations]]
+[[Contact us ‐ Social Media and Website locations]]
 ***
 
 ### General Information
