@@ -4,13 +4,12 @@ We follow our [[Mission Statement]], as per [[MegaMek and BattleTech]].
 
 Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed here.
 
+[[Contact us - Social Media and Website locations]]
 ***
 
 ### General Information
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
-
-[[Social Media and Website locations]]
 
 [[I want to help]]
 
