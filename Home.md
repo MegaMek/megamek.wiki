@@ -93,20 +93,27 @@ Mac Issues
 
 [[MegaMek Coding Style Guide]]
 
-[[Complete Development Environment Setup using IntelliJ Idea]]
-
 [[Working With Gradle]]
 
+[[Adding Language Support to MegaMek]]
+
+### Setting up Development Environments
+
+[[Complete Development Environment Setup using IntelliJ Idea]]
+
 [[Importing Projects to Eclipse]]
+
+[[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
+
+### General Information
 
 [[Commit Procedures]]
 
 [[Creating a Pull Request (PR) as an Outside Contributor]]
 
+### Release Engineer Process
 [[Release Creation Procedure|Running-the-Packaging-Scripts]]
 
-[[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
 
-[[Adding Language Support to MegaMek]]
 
 ***
