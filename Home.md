@@ -25,18 +25,29 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Updating to Adoptium]]
 
-[[Known Issues and Workarounds]]
+*** 
+### Known Issues and Workarounds
+[[Weird artifacts Screen Distortions]]
+
+[[Increasing Memory (Can help with the bot)]]
 
 [[Name Issues with Units]]
 
 [[Slow Unzipping or Errors Unzipping]]
 
-[[OSX Issues]]
+[[Exporting PDFs in MegaMekLab]]
+
+[[Clearing the Font Cache]]
 
 *** 
-### Linux Issues
+Linux Issues
 
-[[MekHQ select Campaign Preset box behind splash]]
+[[MekHQ select Campaign Preset box behind splash (Linux specific)]]
+
+*** 
+Mac Issues
+
+[[OSX Issues]]
 
 ***
 
