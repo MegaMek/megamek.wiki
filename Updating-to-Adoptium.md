@@ -5,11 +5,12 @@ This guide is written to assist one in switching to the recommended version when
 Steps (need to be followed exactly!):
 1. Uninstall your current Java install **first**, or you **will** have problems (multiple players have found this out the hard way and reported it to us)
 2. Reboot your machine.
-3. Go to https://adoptium.net/temurin/archive and in the dropdown menu (circled in red) make sure the version **11** is selected. 
+3. Go to https://adoptium.net/temurin/archive and in the dropdown menu (circled in red) make sure the version **11 - LTS** is selected. 
 
-![Make sure the version is 11.](https://i.imgur.com/PEO5miH.png)
+![image](https://github.com/MegaMek/megamek/assets/13752452/5bf19515-2e46-45dc-a718-0cc0783ac61a)
+
 ### We have recently added support for Java 17 and is ONLY available for 0.49.11 or higher versions. 
-### The recommend version of Java is still **Java 11**. 
+### The recommend version of Java is still **Java 11 - LTS**. 
 
 4. Download the version for your OS
 5. Download and run the installer.
