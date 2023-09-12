@@ -17,6 +17,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[What Can Princess (the Bot) Currently Do?]]
 
+[[MegaMek, 2d6, and the Art of Rolling the Dice Without Losing Your Mechs—or Your Mind]]
+
 ***
 
 ### User Manual
