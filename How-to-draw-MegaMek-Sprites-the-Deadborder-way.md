@@ -119,7 +119,7 @@ The process is repeated with a new icon for each variant as needed.
 
 **Step 10: Import**
 
-This one is relatively simple. The icons are copied over to the /Megamek/data/images/(vehicle type) folder. I then edit the mechset.txt file to refer to the new icons by file name.
+This one is relatively simple. The icons are copied over to the /Megamek/data/images/(vehicle type) folder. I then edit the local_mechset.txt file to refer to the new icons by file name.
 
 **DEV WARNING**
 
