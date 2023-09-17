@@ -59,15 +59,15 @@ Mac Issues
 ### How to's ###
 [[Creating an Issue (Bug Report, Request for Enhancement, Errata)]]
 
-[[How to draw MegaMek Sprites the Deadborder way]]
-
 [[How do I get Fluff Images to work]]
 
 [[How do I get Record Sheets I can use with table top game?]]
 
-[[How do I add custom units?]]
+[[How to join and host a game of MegaMek]]
 
-[[How do I add Quirks to Customs Units]]
+[[Running a Co-op campaign with MekHQ.]]
+
+[[Drawing Boards: Advanced Topics]]
 
 [[How to join and host a game of MegaMek]]
 
@@ -77,6 +77,15 @@ Mac Issues
 
 [[How do I print a MegaMek Map for Tabletop.]]
 
+
+## Custom Units ##
+[[How do I add custom units?]]
+
+[[How do I add Sprites to Custom Units]]
+
+[[How do I add Quirks to Customs Units]]
+
+[[How to draw MegaMek Sprites the Deadborder way]]
 ***
 
 ### How to's - In-game stuff ###
