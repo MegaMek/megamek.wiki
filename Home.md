@@ -11,7 +11,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
 
-[[Stable vs. Development]]
+[[Stable vs. Development (Deprecated)]] - January 2024
 
 [[I want to help]]
 
