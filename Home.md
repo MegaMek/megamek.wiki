@@ -11,6 +11,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Development Mailing List]] - A mailing list for receiving emails about commit messages
 
+[[Milestone Releases]] - Information and reasoning for the change to the MILESTONE approach
+
 [[Stable vs. Development (Deprecated)]] - January 2024
 
 [[I want to help]]
