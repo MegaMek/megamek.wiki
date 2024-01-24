@@ -52,14 +52,13 @@ Find your OS and _unless_ you are planning to code for the projects you only nee
 
 6. **Install Options (Critical Step)**:
    
-   When you get to the install options, you need to change the bottom 2 (Set JAVA_HOME variable, and JavaSoft (Oracle) registration keys) to be installed. Click the drop-down and set to "Will be installed on local hard drive".
+   When you get to the install options, you need to change the bottom 2 (Set JAVA_HOME variable, and JavaSoft (Oracle) registration keys) to be installed. Click the drop-down and set to "**Will be installed on local hard drive**".
 
-   ![Install Options](https://i.imgur.com/yZR2GTIl.png)
+![image](https://github.com/MegaMek/megamek/assets/13752452/d6868387-0956-4a0f-89f9-8230873b6b48m)
 
    When done, it should look like this:
 
-   ![Completed Install Options](https://i.imgur.com/FWXRvx7l.png)
-
+![image](https://github.com/MegaMek/megamek/assets/13752452/3e2d1a93-267f-45d4-8b75-49bd082c1b78)
 
 ***
 
