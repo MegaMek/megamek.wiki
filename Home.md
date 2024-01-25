@@ -13,11 +13,13 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Milestone Releases]] - Information and reasoning for the change to the MILESTONE approach
 
-[[Stable vs. Development (Deprecated)]] - January 2024
+[[Stable vs. Development (Deprecated)]] - January 
 
 [[I want to help]]
 
 [[What Units does MegaMekLab build and Print]]
+
+[[Large Craft in MegaMek, MegaMekLab, and MekHQ]]
 
 [[What Can Princess (the Bot) Currently Do?]]
 
