@@ -30,7 +30,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 ### User Manual
 [[Java and MegaMek]]
 
-[[Upgrading from Java 8 issue.]]
+[[Issues upgrading from Java 8 (Upgrade loop)]]
 
 [[Updating to Adoptium]]
 
