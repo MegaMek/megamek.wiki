@@ -23,7 +23,9 @@ Go to and make sure the dropdown menu (highlighted yellow and underlined in red)
 
 Find your OS and _unless_ you are planning to code for the projects you only need the JRE version. The JDK (Java Development Kit) isn't required and just has extra files.
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/7ed6b5f1-3a6c-4d49-a8cf-47ec48606ebb)
+Make sure to download the **64-bit version** (underlined in Red for Windows) for your OS. If you are on an old version of Windows (XP and before) you'll need to 32 bit Java and its likely the MILESTONE won't run. You'll need to stay with the old 0.48.0 Stable. 
+
+![image](https://github.com/MegaMek/megamek/assets/13752452/01819108-d91c-449c-905c-2c9be6e6094c)
 
 
 ***
