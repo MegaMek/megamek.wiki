@@ -1,4 +1,4 @@
-We are an open source project, so anyone is welcome to help. Consider what you can offer (as described below), and make sure you join our our [Discord](https://discord.gg/XM54YH9396) and our [Slack channel](http://megamek.org:3000/). It's important for us to be able to easily communicate and the two chat setups (the first being our community and most contributor discussion, the later for reaching most of the development team) allow us to do that while reaching more of our community.
+We are an open source project, so anyone is welcome to help. Consider what you can offer (as described below), and make sure you join our our [Discord](https://discord.gg/XM54YH9396). It's important for us to be able to easily communicate and the two chat setups (the first being our community and most contributor discussion, the later for reaching most of the development team) allow us to do that while reaching more of our community.
 
 **I know how to code**
 
