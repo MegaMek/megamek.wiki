@@ -87,7 +87,7 @@ If the number of extra parentheses makes the expression hard to read, it needs t
 ## Classes
 Names of classes, interfaces, and enums should always be UpperCamelCase, with the first letter of every word capitalized and all other letters lowercase.
 ## Variables and Methods
-The names of methods and variables (including fields, local variables, and named parameters) should be lowerCamelCase, starting with a lower case letter and having the first letter of each additional word capitalized.
+The names of methods and variables (including fields, local variables, and named parameters) should be lowerCamelCase, starting with a lower case letter and having the first letter of each additional word capitalized. The this. keyword as a prefix should only be used where necessary (e.g. in this.name = name).
 ## Constants
 Constants should be in all caps, with an underscore used to separate words. This includes fields that are declared
 static final and enum values.
