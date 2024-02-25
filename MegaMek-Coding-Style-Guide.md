@@ -30,7 +30,7 @@ Wildcard imports are permitted.
 
 # Formatting
 ## Braces
-Braces follow the Kernigan and Ritchie style. The opening brace comes at the end of the line with the class declaration, method declaration, or control statement, and the end brace is on a line by itself unless followed
+Braces follow the Kernigan and Ritchie style. The opening brace comes at the end of the line with the class declaration, method declaration, or control statement, separated from the closing round bracket by a space. The end brace is on a line by itself unless followed
 by a reserved word that is part of the block or connects a multi-block statement (else, catch, finally, while).
 
 Examples:
