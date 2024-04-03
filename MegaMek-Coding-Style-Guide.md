@@ -83,6 +83,9 @@ rather than
 
 If the number of extra parentheses makes the expression hard to read, it needs to be refactored anyway.
 
+## Text String Handling and Localization
+Any text strings displayed in the UI, either as UI elements or Report strings, should be stored in the appropriate messages.properties file to facilitate localization efforts.
+
 # Identifiers
 ## Classes
 Names of classes, interfaces, and enums should always be UpperCamelCase, with the first letter of every word capitalized and all other letters lowercase.
@@ -94,7 +97,7 @@ static final and enum values.
 
 # Comments and Documentation
 ## JavaDoc
-All public or protected methods and classes should be documented with a JavaDoc comment, but is good practice to do so for package and private methods as well. Exceptions can be made when in trivial cases where it is obvious what the method does, such as basic setters and getters, but it is better to err on the side of overdocumenting. It is not necessary to repeat the documentation when overriding a method that is documented in the parent class unless the method is overridden to do something that is not covered in the documentation of the parent class.
+All public or protected methods and classes should be documented with a JavaDoc comment, but is good practice to do so for package and private methods as well. Exceptions can be made when in trivial cases where it is obvious what the method does, such as basic setters and getters, but it is better to err on the side of over documenting. It is not necessary to repeat the documentation when overriding a method that is documented in the parent class unless the method is overridden to do something that is not covered in the documentation of the parent class.
 
 ## Annotations
 When overriding an inherited method, the @Override annotation should always be used.
