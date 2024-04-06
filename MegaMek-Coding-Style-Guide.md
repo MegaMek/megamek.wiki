@@ -91,8 +91,8 @@ Any text strings displayed in the UI, either as UI elements or Report strings, s
 Names of classes, interfaces, and enums should always be UpperCamelCase, with the first letter of every word capitalized and all other letters lowercase.
 ## Variables and Methods
 The names of methods and variables (including fields, local variables, and named parameters) should be lowerCamelCase, starting with a lower case letter and having the first letter of each additional word capitalized. The this. keyword as a prefix should only be used where necessary (e.g. in this.name = name).
-
-Variable names, need to be descriptive rather than single letter.
+## Variable Name
+When picking variable names, use descriptive names. IE: `AmmoType ammoType` instead of `AmmoType at`. Code for humans, not computers.
 ## Constants
 Constants should be in all caps, with an underscore used to separate words. This includes fields that are declared
 static final and enum values.
