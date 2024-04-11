@@ -45,13 +45,21 @@ Examples:
        // do a different thing  
     }  
 
+An exception to this style rule may be made for simple single-line functions, e.g. getters and setters:
+    
+    public String getFoo() { return this.foo; }
+    
+
 Braces are never omitted following **if**, **else**, **for**, **while**, or **do**, even for a single statement or an empty block:
 
     if (booleanExpr) doSomething(); // wrong
 
     if (booleanExpr) { //right  
         doSomething();  
-    }  
+    }
+
+    if (booleanExpr) { doSomething(); } // also right
+  
 
 Empty blocks may appear on the same line if not part of a multi-block (if/else or try/catch) statement:
 
