@@ -46,3 +46,9 @@ Statistical fluctuations happen. Even in MegaMek, if you're looking at small sam
 - **10,000 rolls**: Here, the outcomes should be very close to the theoretical expectations.
 
 So there you have it, MechWarrior. The next time you find yourself cursing the RNG gods, just remember: the dice are as impartial as a MechWarrior is to overheating—it’s all part of the game.
+
+### Additional Reading.
+
+[How to Interpret Probabilities](https://aifactory.co.uk/probability_advice.htm)
+
+[RNG Cheating Exposed.](https://www.aifactory.co.uk/backgammon.htm)
