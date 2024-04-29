@@ -52,7 +52,7 @@ This is the simplest method of running unit tests for a given project: run all d
 
 ## Running A Single Test Suite
 
-The process for running a specific test suite - all of the unit tests in one Java file - is similar, but it is easiest to navigate to the file via the file explorer, open the file, and start all tests within it from the class declaration level:
+The process for running a specific test suite - all of the unit tests in one Java file - is similar, but it is easiest to navigate to the file via the file explorer, open the file, and start all tests within it from the class declaration level by right-clicking on the green (or red, if after a failure) icon next to the class declaration:
 
 <a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240429_151153_navigate_to_specific_test_suite.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240429_151153_navigate_to_specific_test_suite.png" alt="Running a Single Suite" width="250"/></a>
 
@@ -60,7 +60,7 @@ After the test has run once, it will be entered into the Gradle task dropbox at 
 
 ## Running A Single Unit Test
 
-Similar to the above, but the simplest approach is to find the unit test function within the Java file and run it from that point:
+Similar to the above, but the simplest approach is to find the unit test function within the Java file and run it from that point, by right-clicking on the green (or red if after a failure) icon next to the function definition:
 
 <a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240429_151324_run_specific_test_case.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240429_151324_run_specific_test_case.png" alt="Running a Single Unit Test" width="250"/></a>
 
