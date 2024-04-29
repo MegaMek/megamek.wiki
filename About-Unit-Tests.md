@@ -16,3 +16,9 @@ Unit testing is intended to ensure that the units meet their design and behave a
 By writing tests first for the smallest testable units, then the compound behaviors between those, one can build up comprehensive tests for complex applications.
 
 One goal of unit testing is to isolate each part of the program and show that the individual parts are correct.  A unit test provides a strict, written contract that the piece of code must satisfy.
+
+# More Information
+
+[Running Unit Tests](https://github.com/MegaMek/megamek/wiki/Running-Unit-Tests)
+
+[Writing Unit Tests](https://github.com/MegaMek/megamek/wiki/Writing-Unit-Tests)
