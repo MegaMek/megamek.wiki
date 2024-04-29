@@ -53,3 +53,9 @@
 ## Examples From Our Tests
 
 (WIP)
+
+# More Information
+
+[About Unit Tests](https://github.com/MegaMek/megamek/wiki/About-Unit-Tests)
+
+[Running Unit Tests](https://github.com/MegaMek/megamek/wiki/Running-Unit-Tests)
