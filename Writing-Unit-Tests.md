@@ -79,6 +79,34 @@ under test.
 
 For instance, the above unit test describes what it tests, uses a real Entity (in this case an instance of DropShip), and tests exactly one call.  This is a fine, if minimal, test.
 
+# Creating A New Test Suite
+
+MegaMek and MekHQ already have extensive Unit Test coverage, so most likely you will be able to put new unit tests into existing suites without needing to add any setup or teardown functionality.  But MML will almost certainly require creating Unit Test suites from scratch, and writing new Unit Tests for the other two projects will as well, if working in areas that lack test coverage right now.
+
+The Idea IDE provides a simple and reliable test suite generation method via its context menu, and I highly recommend using that to create any new test suites.  Another method is copying and renaming an existing suite within the `../unittests/` directory structure, although this can be messy and leave superfluous imports or other unnecessary configuration in place.
+
+A test suite file is a standard Java class that lives in `../unittests/` within a given project's source repo, and its name should be `<Class under test> + Test.java` (or ` + Tests.java`).  Ideally it should be placed in a directory structure that matches the original Java class's namespace, e.g. `src/megamek/common/AmmoType.java` has a matching test suite at `unittests/megamek/common/AmmoTypeTest.java`.  Provided that the test suite is located in the `/unittests/` directory, though, Gradle will detect it and run its contents when the "test" task is selected and started.
+
+To generate a new test suite using the IDE, follow these steps:
+
+1. Open the Java class to be tested, right-click anywhere within its text to bring up the context menu, and select "Generate":
+
+<a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_1.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_1.png" alt="Generate in Context Menu" width="250"/></a>
+
+2. From the Generate sub-menu, select "Test...":
+
+<a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_2.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_2.png" alt="Generate Test in Generate Menu" width="250"/></a>
+
+3. Within the "Create Test" options dialog, choose _at least_ "Generate: setUp/@Before" and one or more functions of the Class under test ("tearDown/@After" is useful when creating on-disk artifacts during tests):
+
+<a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_3.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_094826_generate_context_menu_3.png" alt="Create Test Options" width="250"/></a>
+
+4. Click "Ok", the IDE will display your new Unit Test Suite class with auto-generated imports, and the skeleton of your selected options already in place:
+
+<a href="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_095134_new_test_file_1.png"><img src="https://megamekwiki.s3.us-west-2.amazonaws.com/Screenshot_20240430_095134_new_test_file_1.png" alt="New Test File" width="250"/></a>
+
+Note: many of our suites require @BeforeAll methods to properly properly initialize EquipmentType entries; the auto-generation method does not do this step.
+
 # Mocks
 
 While mocks are very useful for unit testing and can simplify test setup considerably, try to avoid using mocks unless absolutely necessary, for a couple reasons:
