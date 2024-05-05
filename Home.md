@@ -120,6 +120,8 @@ Mac Issues
 
 [[Complete Development Environment Setup using IntelliJ Idea]]
 
+[[Setting Up Multiple Interdependent Projects in IntelliJ IDEA]]
+
 [[Importing Projects to Eclipse]]
 
 [[Configuring EGit plugin within Eclipse|HowTo:-Eclipse-EGit-and-the-Projects]]
