@@ -6,8 +6,8 @@ Setting up multiple interdependent projects in IntelliJ IDEA, especially when th
    - If you haven't already cloned the repositories, you can do so directly from IntelliJ IDEA:
      1. Open IntelliJ IDEA.
      2. Select File > New > Project from Version Control.
-     3. Enter the repository URL (for example, `https://github.com/MegaMek/megameklab.git`) and choose where to store the project locally.
-     4. Repeat for the other repositories (MegaMek and MekHQ).
+     3. Enter the repository URL (for example, `https://github.com/MegaMek/megamek.git`) and choose where to store the project locally.
+     4. Repeat for the other repositories (MegaMekLab and MekHQ).
 
 2. **Open MegaMek as a Main Project**
    - Since MegaMek is the base project that others depend on, open it first:
