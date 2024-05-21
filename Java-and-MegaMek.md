@@ -1,15 +1,22 @@
-We currently (11-Apr-2022) recommend Java 11 for all players and require it for all releases starting with 0.49.x. Stable 0.48.X is our final release supporting Java 8. All new MILESTONE releases will require Java 11 or 17 ONLY.
+**Recommended Version as off 20-May-2024:**  
+**Java 17**  
+[Link to Install](https://github.com/MegaMek/megamek/wiki/Updating-to-Adoptium)
 
-As of the 0.49.11 MegaMek/MegaMekLab/MekHQ releases (December 22/2022) we've added support for Java 17. 
+Java 11 is required for all releases starting with 0.49.x. Stable 0.48.X is our final release supporting Java 8. All new **MILESTONE** releases will require Java 11 or 17 ONLY.
 
-The [Oracle Java SE Support Roadmap](https://www.oracle.com/technetwork/java/javase/eol-135779.html) shows Oracle's version of supporting future Java releases, and is as of time of writing a solid source of future information about Java releases. The roadmap is about how long they will provide public support for certain versions. First, one must explain the split between Java versions. The primary Java versions are long-term support (LTS), which means that they will provide updates and fixes until they determine it end of life (EoL) (expected 5+ years from release). As of the day of writing, these are Java 8 (EoL), Java 11, and Java 17. All other Java versions are short-term, which means that they stop providing support when the next version is released.
+As of the 0.49.11 MegaMek/MegaMekLab/MekHQ releases (December 22/2022), we've added support for Java 17.
 
-Date: 22-December-2022
+**Maximum Supported Version:**  
+Java 17 - this is ONLY for releases including and after 0.49.11 (December 22nd/2022). Any releases prior to this will have issues on Java 17.
 
-Minimum Version (0.48.X): Java 8
+---
 
-Minimum Version (Any 0.49.x release): Java 11
+| MegaMek Version Supported   | Java Version Required | Java Release Date | Java End of Availability (EOL) |
+|-----------------------------|-----------------------|--------------------|---------------------------|
+| 0.48.0-Stable*              | Java 8 (LTS)          | Mar 2014           | At least Nov 2026         |
+| 0.49.0 to 0.49.x            | Java 11 (LTS)         | Sep 2018           | At least Oct 2027         |
+| 0.49.11 to 0.49.x           | Java 17 (LTS)         | Sep 2021           | At least Oct 2027         |
+| Unknown at this time        | Java 21 (LTS)         | Sep 2023           | At least Dec 2029         |
+| Unknown at this time        | Java 23               | Expected Sep 2024  | Expected Mar 2025         |
 
-Recommended Version: **Java 11**
-
-Maximum Supported Version: Java 17 - this is ONLY for releases including and after 0.49.11 (December 22nd/2022). Any releases prior to this will have issues on Java 17
+* MegaMek no longer supports 0.48.0-Stable
