@@ -19,4 +19,4 @@ Java 17 - this is ONLY for releases including and after 0.49.11 (December 22nd/2
 | Unknown at this time        | Java 21 (LTS)         | Sep 2023           | At least Dec 2029         |
 | Unknown at this time        | Java 23               | Expected Sep 2024  | Expected Mar 2025         |
 
-* MegaMek no longer supports 0.48.0-Stable
+* This version is available as a legacy release but is no longer being maintained
