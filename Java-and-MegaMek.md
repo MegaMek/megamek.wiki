@@ -11,7 +11,7 @@ Java 17 - this is ONLY for releases including and after 0.49.11 (December 22nd/2
 
 ---
 
-| Compatible MegaMek Versions   | Java Version | Java Release Date | Java End of Availability (EOL) |
+| MegaMek Versions   | Compatible Java Version | Java Release Date | Java End of Availability (EOL) |
 |-----------------------------|-----------------------|--------------------|---------------------------|
 | 0.48.0-Stable*              | Java 8 (LTS)          | Mar 2014           | At least Nov 2026         |
 | 0.49.0 to 0.49.x            | Java 11 (LTS)         | Sep 2018           | At least Oct 2027         |
