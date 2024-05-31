@@ -9,6 +9,8 @@ Before beginning, please note that these directions require a comfort level with
 
 Managing multiple Java versions on a single machine can be a challenge, especially when different applications require different versions. Here’s a step-by-step guide to help you set up a batch file that lets you switch between Oracle Java 8 and Adoptium Java 17 effortlessly.
 
+We recommend using [Notepad++](https://notepad-plus-plus.org/downloads/) for this. 
+
 ## Step 1: Install Java Versions
 
 ### 1. Download and Install Oracle Java 8
