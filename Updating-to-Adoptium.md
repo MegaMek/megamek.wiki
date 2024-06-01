@@ -121,3 +121,78 @@ When done, it should look like this (Note the Red X in the first Pics are change
 If this doesn't work, return to step 1, and redo all steps and double check STEP 6! 
 
 You should now have the recommended Java version installed.
+
+***
+## TROUBLESHOOTING AND TESTING
+***
+For detailed help you'll need to join [our Discord](https://discord.gg/megamek). Before you do having these tests run will help us out. 
+
+## Checking the Java Version via Command Line on Windows, Mac, and Linux
+
+***
+### Windows 10 and 11
+
+To check the installed Java version on Windows 10 or 11, you can use the Command Prompt. Follow these steps:
+
+1. **Open Command Prompt:**
+   - Press `Windows + R` to open the Run dialog box.
+   - Type `cmd` and press `Enter`, or click `OK`.
+
+2. **Check the Java Version:**
+   - In the Command Prompt window, type the following command and press `Enter`:
+     ```sh
+     java -version
+     ```
+   - This command will display the currently installed Java version.
+
+3. **Verify JAVA_HOME:**
+   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
+     ```sh
+     echo %JAVA_HOME%
+     ```
+   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
+
+***
+### Mac
+
+To check the installed Java version on a Mac, you can use the Terminal. Follow these steps:
+
+1. **Open Terminal:**
+   - Press `Command + Space` to open Spotlight Search.
+   - Type `Terminal` and press `Enter`.
+
+2. **Check the Java Version:**
+   - In the Terminal window, type the following command and press `Enter`:
+     ```sh
+     java -version
+     ```
+   - This command will display the currently installed Java version.
+
+3. **Verify JAVA_HOME:**
+   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
+     ```sh
+     echo $JAVA_HOME
+     ```
+   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
+
+***
+### Linux
+
+To check the installed Java version on a Linux system, you can use the Terminal. Follow these steps:
+
+1. **Open Terminal:**
+   - This can usually be done by pressing `Ctrl + Alt + T` or by searching for `Terminal` in your applications menu.
+
+2. **Check the Java Version:**
+   - In the Terminal window, type the following command and press `Enter`:
+     ```sh
+     java -version
+     ```
+   - This command will display the currently installed Java version.
+
+3. **Verify JAVA_HOME:**
+   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
+     ```sh
+     echo $JAVA_HOME
+     ```
+   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
