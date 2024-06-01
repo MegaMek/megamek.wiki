@@ -1,6 +1,8 @@
-**Recommended Version as of 20-May-2024:**  
-**Java 17**  
-[Link to Install](https://github.com/MegaMek/megamek/wiki/Updating-to-Adoptium)
+**Our Recommended Version as of 20-May-2024:**  
+
+##
+## Java 17 - [Link to Install](https://github.com/MegaMek/megamek/wiki/Updating-to-Adoptium)
+## 
 
 Java 11 is required for all releases starting with 0.49.x. Stable 0.48.X is our final release supporting Java 8. All new **MILESTONE** releases will require Java 11 or 17 ONLY.
 
