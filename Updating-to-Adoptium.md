@@ -1,15 +1,75 @@
-First, I must specify two things. Today's date is 21-January-2024, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
+First, We must specify two things:
+Today's date is **31-May-2024**, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
 
-This guide is written to assist one in switching to the recommended version when using Adoptium.
+## Our current recommended version of Java is **Adoptium Java 17 - LTS**.
+***
 
+This guide is written to assist you in switching to the recommended version when using Adoptium. Adoptium offers a free, open-source alternative to Oracle Java, focusing on community collaboration and vendor neutrality. In contrast, Oracle Java provides enterprise-level support and proprietary features at a cost.
+
+**Why use Adoptium over Oracle, especially for a community open-source project like MegaMek?**
+
+Adoptium is ideal for community open-source projects like MegaMek because it:
+- Is free to use, eliminating licensing costs.
+- Is open-source, allowing the community to inspect, modify, and contribute to the code.
+- Ensures vendor neutrality, preventing vendor lock-in and fostering a diverse, collaborative development environment.
+- Offers high-quality, compatible Java runtimes maintained by a global community.
 
 ***
 
-### The Steps below (need to be followed **EXACTLY!**):
+As of the date above we are recommending player use the 0.49.19.1-MILESTONE release with Java 17. But the Table is designed to help players determine the best Java for the version of the program they are using. 
+
+| Program Version                      | Minimum Java Version Required     | Java Version Recommended | Recommendation     |                                
+|------------------------------|------------------------------|--------------------------|----------------------------------------------------------|
+| **0.49.7-MILESTONE**         | **Java 11**          | **Java 11**                      | Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) and **Java 17**|
+| **0.49.11-Development or later**      | **Java 11** | **Java 17**              | Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) and **Java 17**|
+| **0.49.19.1-MILESTONE**      | **Java 11**    | **Java 17**              | Current Recommended Version. Ensure you're running **Java 17**                                          |
+| **0.48.0-Stable**              | **Java 8**     | **Java 17**              | No longer supported. Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) |
+| **0.50.0-Development (Coming Soon)**|**Java 17** |  **Java 17**              |This Development Cycle hasn't started yet |
+
+
+Please note the Adoptium links default to 64 Bit, Java 17 JRE.  If you make changes to the default choices its the players responsibility to understand what they are choosing. Our standard answer will always be to follow the install steps outlined below. 
+***
+
+## INSTALLATION: The Steps below need to be followed **EXACTLY!**
 
 ***
 
-1. **Uninstall Your Current Java Install**: Uninstall your current Java installation **first**, or you **will** have problems (multiple players have found this out the hard way and reported it to us).
+1. **Uninstall Your Current Java Install**: 
+
+#### Uninstalling Java on Windows
+
+1. **Open Control Panel**:
+   - Press `Windows + R`, type `control`, and press `Enter`.
+
+2. **Go to Programs**:
+   - Click on "Programs" or "Programs and Features".
+
+3. **Uninstall Java**:
+   - Find "Java" in the list of installed programs.
+   - Select it and click on "Uninstall".
+   - Follow the prompts to complete the uninstallation.
+
+#### Uninstalling Java on macOS
+
+1. **Open Terminal**:
+   - Press `Command + Space`, type `Terminal`, and press `Enter`.
+
+2. **Remove Java Versions**:
+   - For JDK: Run `sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk`
+   - For JRE: Run `sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin`
+   - For Java Web Start: Run `sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane`
+
+#### Uninstalling Java on Linux
+
+1. **Open Terminal**:
+   - Use your preferred method to open the terminal.
+
+2. **Remove Java**:
+   - For Debian-based systems (e.g., Ubuntu): `sudo apt-get remove --purge openjdk*`
+   - For Red Hat-based systems (e.g., CentOS): `sudo yum remove java-*`
+   - For systems using `dnf` (e.g., Fedora): `sudo dnf remove java-*`
+
+By following these steps, you can uninstall Java from your operating system.
 
 ***
 
@@ -17,34 +77,20 @@ This guide is written to assist one in switching to the recommended version when
 
 ***
 
-3. **Go to Adoptium Archive: [Adoptium Archive](https://adoptium.net/temurin/archive/?version=11)**
+3. **Go to:**
+## [Eclipse Temurin™ Latest Releases:](https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=17&os=any)
 
-Go to and make sure the dropdown menu (highlighted yellow and underlined in red) says version **11 - LTS** is selected.
+The link above is preset to pick the 64 bit JRE (what is needed for play) and **Java 17** which we are now recommending as the preferred Java version.
 
-Find your OS and _unless_ you are planning to code for the projects you only need the JRE version. The JDK (Java Development Kit) isn't required and just has extra files.
+You will need to use the dropdown highlighted in Yellow to choose your Operating System. We recommend leaving the other fields preselected unless you have specific needs.
 
-Make sure to download the **64-bit version** (underlined in Red for Windows) for your OS. If you are on an old version of Windows (XP and before) you'll need to 32 bit Java and its likely the MILESTONE won't run. You'll need to stay with the old 0.48.0 Stable. 
-
-![image](https://github.com/MegaMek/megamek/assets/13752452/01819108-d91c-449c-905c-2c9be6e6094c)
-
-
-***
-
-   Note:
-
-     If using the 0.49.7-MILESTONE you **MUST** use **Java 11**.
-
-   If using 0.49.11-Development releases or later.
-
-     Support has been added for Java 17, which is **ONLY** available for 0.49.11 or higher versions.
-
-***
-
-## However, the recommended version of Java is still **Java 11 - LTS**.
-
-***
+![image](https://github.com/MegaMek/megamek/assets/13752452/f63b8814-551f-4fba-8143-e2a3e4231eaf)
 
 4. **Download for Your OS**: Select and download the version appropriate for your operating system.
+
+![image](https://github.com/MegaMek/megamek/assets/13752452/c9425cb6-45f5-4545-9fb5-3ebc88d1bbb7)
+
+Windows shown as an example. MSI is the installer file, Zip would need to be unzipped and then installed.
 
 ***
 
@@ -52,18 +98,17 @@ Make sure to download the **64-bit version** (underlined in Red for Windows) for
 
 ***
 
-6. **Install Options (Critical Step)**:
-   
-   When you get to the install options, you need to change the bottom 2 (Set JAVA_HOME variable, and JavaSoft (Oracle) registration keys) to be installed. Click the drop-down and set to "**Will be installed on local hard drive**".
+6. **(CRITICAL STEP) Custom Setup**:
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/d6868387-0956-4a0f-89f9-8230873b6b48m)
+   When you get to the "CUSTOM SETUP" Screen, you need to change the bottom **2** (Set JAVA_HOME variable, and JavaSoft (Oracle) registration keys) to be installed. Click the drop-down and set to "**Will be installed on local hard drive**".
 
-   When done, it should look like this:
+![image](https://github.com/MegaMek/megamek/assets/13752452/49ee9fa1-7f25-4ff4-b907-69e6d84cd79b)
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/3e2d1a93-267f-45d4-8b75-49bd082c1b78)
+When done, it should look like this (Note the Red X in the first Pics are changed):
+
+![image](https://github.com/MegaMek/megamek/assets/13752452/0adcfeb7-a388-499a-b97f-9528f86d5b3d)
 
 ***
-
 
 7. **Complete Installation**: Click next to finish the install.
 
