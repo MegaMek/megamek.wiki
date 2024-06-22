@@ -88,7 +88,7 @@ You will need to use the dropdown highlighted in Yellow to choose your Operating
 
 4. **Download for Your OS**: Select and download the version appropriate for your operating system.
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/c9425cb6-45f5-4545-9fb5-3ebc88d1bbb7)
+![image](https://github.com/MegaMek/megamek/assets/13752452/a3fdca5a-07cd-436e-b6bd-cb88e93c7cc5)
 
 Windows shown as an example. MSI is the installer file, Zip would need to be unzipped and then installed.
 
