@@ -10,7 +10,9 @@
    - In the Command Prompt window, type `java -version` and press `Enter`.
    - The version of Java installed will be displayed.
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/be8d783c-9dc5-4008-9d4d-e9e88566e2a7)
+![image](https://github.com/MegaMek/megamek/assets/13752452/75ac2fd2-cd35-45ff-8bbf-f57cb323d463)
+
+
 
 ## Checking Java Version on macOS
 
