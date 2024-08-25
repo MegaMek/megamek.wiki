@@ -98,7 +98,17 @@ Windows shown as an example. MSI is the installer file, Zip would need to be unz
 
 ***
 
-6. **(CRITICAL STEP) Custom Setup**:
+6. **(CRITICAL STEPS) Installation Scope and Custom Setup**:
+
+In the newer versions of Adoptium Java they are defaulting the installation scope to "Install just for you...". It's critical you select
+
+## "Install for all users of this machine" 
+
+<img width="494" alt="image1" src="https://github.com/user-attachments/assets/3af43606-b8ea-4dfe-9444-ffe6d5484251">
+
+If you don't you'll likely get the following error:
+
+![image](https://github.com/user-attachments/assets/173e6e86-ed93-40be-822e-2eec50765baf)
 
    When you get to the "CUSTOM SETUP" Screen, you need to change the bottom **2** (Set JAVA_HOME variable, and JavaSoft (Oracle) registration keys) to be installed. Click the drop-down and set to "**Will be installed on local hard drive**".
 
