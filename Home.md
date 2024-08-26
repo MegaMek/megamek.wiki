@@ -32,7 +32,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Issues upgrading from Java 8 (Upgrade loop)]]
 
-[[Updating to Adoptium]]
+[[[Updating to Adoptium (Eclipse Temurin Open Source Java)]]
 
 *** 
 ### Known Issues and Workarounds
