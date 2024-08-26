@@ -1,12 +1,17 @@
 First, We must specify two things:
 Today's date is **31-May-2024**, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
 
-## Our current recommended version of Java is **Adoptium Java 17 - LTS**.
+## Our current recommended version of Java is:
+
+***    
+
+# Eclipse Temurin Java 17 - LTS    <img src="https://github.com/user-attachments/assets/18918249-5b4b-4d32-99f6-9cd617283194" height="100">    
+
 ***
 
 This guide is written to assist you in switching to the recommended version when using Adoptium. Adoptium offers a free, open-source alternative to Oracle Java, focusing on community collaboration and vendor neutrality. In contrast, Oracle Java provides enterprise-level support and proprietary features at a cost.
 
-**Why use Adoptium over Oracle, especially for a community open-source project like MegaMek?**
+**Why use Eclipse Temurin by Adoptium over Oracle, especially for a community open-source project like MegaMek?**
 
 Adoptium is ideal for community open-source projects like MegaMek because it:
 - Is free to use, eliminating licensing costs.
@@ -34,20 +39,38 @@ Please note the Adoptium links default to 64 Bit, Java 17 JRE.  If you make chan
 
 ***
 
-1. **Uninstall Your Current Java Install**: 
-
+### Uninstall the old Java versions.
 #### Uninstalling Java on Windows
 
-1. **Open Control Panel**:
-   - Press `Windows + R`, type `control`, and press `Enter`.
+1. **Open the Programs and Features Settings**:
+   - On Windows, search for "Add or Remove Programs" in the Start menu search bar and click on the result that appears.
 
-2. **Go to Programs**:
-   - Click on "Programs" or "Programs and Features".
+2. **Find Java Installations**:
+   - In the list of installed programs, look for entries related to Java. These could include:
+     - Eclipse Temurin
+     - Oracle JDK (Java Development Kit)
+     - Oracle JRE (Java Runtime Environment)
+     - OpenJDK
+     - Amazon Corretto
+     - Search for "JRE" or "JDK"
 
-3. **Uninstall Java**:
-   - Find "Java" in the list of installed programs.
-   - Select it and click on "Uninstall".
-   - Follow the prompts to complete the uninstallation.
+3. **Select the Java Version to Uninstall**:
+   - Click on the name of the Java version you want to uninstall. If you see multiple entries, select each one you wish to remove.
+
+4. **Click 'Uninstall'**:
+   - After selecting the Java program, click the "Uninstall" button or option.
+
+5. **Follow the On-screen Prompts**:
+   - Follow the prompts to complete the uninstallation process. You may need to confirm the action and wait for the uninstallation to finish.
+
+6. **Repeat for Other Java Versions**:
+   - If there are multiple Java versions or distributions installed, repeat steps 3-5 for each one you want to remove.
+
+7. **Check for Leftover Files** (Optional):
+   - After uninstalling, you can manually check your system for any leftover Java folders or files, often found in locations like `C:\Program Files\Java` or `C:\Program Files (x86)\Java`. Delete these folders if you no longer need them.
+
+9. Reboot after the Uninstall.
+
 
 #### Uninstalling Java on macOS
 
