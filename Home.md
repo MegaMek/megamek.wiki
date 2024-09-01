@@ -10,6 +10,7 @@
 ## Getting Started
 * [[Java and MegaMek]]
 * [[Updating to Adoptium (Eclipse Temurin Open Source Java)]]
+* [[tar.gz and the MegaMek Suite]]
 * [[Setting Up a Custom User Data Directory for MegaMek, MegaMekLab, and MekHQ]]
 * [[Links to Video Tutorials]]
 
