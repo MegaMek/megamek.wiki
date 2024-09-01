@@ -1,6 +1,8 @@
 ## Release Procedure
 The procedure for generating a release is nearly the same for each project.
-1. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the following areas:
+1. From Gradle Menu (in IDEA) MekHQ-Tasks-build-CleanAll
+
+2. Change the version number to the release version by removing __-SNAPSHOT__ from the end. This is done in the following areas:
 ### MegaMek: 
 * src/megamek/SuiteConstants.java
 * docs/history.txt
