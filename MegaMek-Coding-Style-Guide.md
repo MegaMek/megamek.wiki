@@ -91,15 +91,17 @@ Any text strings displayed in the UI, either as UI elements or Report strings, s
 Names of classes, interfaces, and enums should always be UpperCamelCase, with the first letter of every word capitalized and all other letters lowercase.
 ## Variables and Methods
 The names of methods and variables (including fields, local variables, and named parameters) should be lowerCamelCase, starting with a lower case letter and having the first letter of each additional word capitalized. The this. keyword as a prefix should only be used where necessary (e.g. in this.name = name).
-## Variable Name
-When picking variable names, use descriptive names. IE: `AmmoType ammoType` instead of `AmmoType at`. Code for humans, not computers.
 ## Constants
 Constants should be in all caps, with an underscore used to separate words. This includes fields that are declared
 static final and enum values.
 
-# Modernized Java
+# Modern Java
 
-We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. As many developers have to work with the code, it should prefer readability over being clever.
+We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. As many developers have to work with the code, it should prefer readability over being clever. Obvious ways to improve readability are:
+- use descriptive names for variables and methods: `AmmoType ammoType` instead of `AmmoType at` (write code for humans, not computers)
+- use intermediate boolean variables for complex tests, or
+- factor out to methods. This can be very useful to hide streams
+- add javadoc comments to methods and classes; write the javadoc for those who do *not* already know what the method does
 
 ## Streams and Optional
 
