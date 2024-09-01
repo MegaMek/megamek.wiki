@@ -19,7 +19,7 @@
 * [[How to join and host a game of MegaMek]]
 * [[How do I print a MegaMek Map for Tabletop]]
 
-# MegaMek In-game Mechanics
+### MegaMek In-game Mechanics
 * [[Plant Demolition Charges with Infantry]]
 * [[Laying Mines with the Fa Shih]]
 * [[Loading Infantry and Battle Armor]]
