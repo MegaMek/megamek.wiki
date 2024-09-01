@@ -19,6 +19,13 @@
 * [[How to join and host a game of MegaMek]]
 * [[How do I print a MegaMek Map for Tabletop]]
 
+# MegaMek In-game Mechanics
+* [[Plant Demolition Charges with Infantry]]
+* [[Laying Mines with the Fa Shih]]
+* [[Loading Infantry and Battle Armor]]
+* [[Using TAG with Artillery]]
+* [[Strafing]]
+
 ## MegaMekLab
 * [[What Units does MegaMekLab build and Print]]
 * [[Exporting PDFs in MegaMekLab]]
@@ -39,13 +46,6 @@
 * [[How do I add Sprites to Custom Units]]
 * [[How do I add Quirks to Customs Units]]
 * [[How to draw MegaMek Sprites the Deadborder way]]
-
-# In-game Mechanics
-* [[Plant Demolition Charges with Infantry]]
-* [[Laying Mines with the Fa Shih]]
-* [[Loading Infantry and Battle Armor]]
-* [[Using TAG with Artillery]]
-* [[Strafing]]
 
 # Troubleshooting and Known Issues
 ## General Issues
