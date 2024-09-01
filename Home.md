@@ -87,6 +87,7 @@ Mac Issues
 
 [[How do I print a MegaMek Map for Tabletop.]]
 
+[[StratCon Reference and FAQ]]
 
 ## Custom Units ##
 [[How do I add custom units?]]
