@@ -25,6 +25,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[MegaMek, 2d6, and the Art of Rolling the Dice Without Losing Your Mechs—or Your Mind]]
 
+[[Links to Video Tutorials]]
+
 ***
 
 ### User Manual
