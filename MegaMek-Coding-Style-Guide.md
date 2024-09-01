@@ -81,7 +81,7 @@ rather than
 
     if (a == b && c == d)
 
-If the number of extra parentheses makes the expression hard to read, it needs to be refactored anyway.
+If the number of extra parentheses makes the expression hard to read, consider introducing local boolean variables.
 
 ## Text String Handling and Localization
 Any text strings displayed in the UI, either as UI elements or Report strings, should be stored in the appropriate messages.properties file to facilitate localization efforts.
