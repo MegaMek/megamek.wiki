@@ -97,7 +97,7 @@ static final and enum values.
 
 # Modern Java
 
-We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. As many developers have to work with the code, it should prefer readability over being clever. Obvious ways to improve readability are:
+We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. As many developers have to work with the code, it should prefer readability over being clever. Good ways to improve readability are:
 - use descriptive names for variables and methods: `AmmoType ammoType` instead of `AmmoType at` (write code for humans, not computers)
 - use intermediate boolean variables for complex tests, or
 - factor out to methods. This can be very useful to hide streams
