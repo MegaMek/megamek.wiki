@@ -67,6 +67,8 @@ Mac Issues
 ### How to's ###
 [[Creating an Issue (Bug Report, Request for Enhancement, Errata)]]
 
+[[Moving MekHQ Campaign Files between versions]]
+
 [[How do I get Fluff Images to work]]
 
 [[How do I get Record Sheets I can use with table top game?]]
