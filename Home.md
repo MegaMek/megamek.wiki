@@ -38,6 +38,8 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Updating to Adoptium]]
 
+[[Setting Up a Custom User Data Directory for MegaMek, MegaMekLab, and MekHQ]]
+
 *** 
 ### Known Issues and Workarounds
 [[Weird artifacts Screen Distortions]]
