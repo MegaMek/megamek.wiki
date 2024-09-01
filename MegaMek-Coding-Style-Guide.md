@@ -97,6 +97,19 @@ When picking variable names, use descriptive names. IE: `AmmoType ammoType` inst
 Constants should be in all caps, with an underscore used to separate words. This includes fields that are declared
 static final and enum values.
 
+# Modernized Java
+
+We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. Code should prefer readability over being clever.
+
+## Streams and Optional
+
+Streams can be very useful and very concise. However, their readability is debatable and their preferred form comprises multiple lines. Therefore, preferrably
+- streams should not be used directly within the test expression of an if () statement
+- when applicable, stream results should be stored in variables with descriptive names or placed in methods with descriptive names
+
+Optionals can in some places improve the code, especially when used as a method return value, by forcing the caller to deal with the possibility of an empty return value. However, in other
+places they can be more cluttersome than helpful. Therefore, they should be used, but judiciously.
+
 # Comments and Documentation
 ## JavaDoc
 All public or protected methods and classes should be documented with a JavaDoc comment, but is good practice to do so for package and private methods as well. Exceptions can be made when in trivial cases where it is obvious what the method does, such as basic setters and getters, but it is better to err on the side of over documenting. It is not necessary to repeat the documentation when overriding a method that is documented in the parent class unless the method is overridden to do something that is not covered in the documentation of the parent class.
