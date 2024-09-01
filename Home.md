@@ -50,7 +50,7 @@ Our current [team members](https://github.com/orgs/MegaMek/people) can be viewed
 
 [[Slow Unzipping or Errors Unzipping (Depreciated after version 0.50.0)]]
 
-[[MegaMek - Single/Unified Package Release]] 
+[[MegaMek ‐ Single Unified Package Release]] 
 
 [[Tar.gz and the MegaMek Suite]] 
 
