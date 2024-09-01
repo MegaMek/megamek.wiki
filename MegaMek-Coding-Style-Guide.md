@@ -99,7 +99,7 @@ static final and enum values.
 
 # Modernized Java
 
-We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. Code should prefer readability over being clever.
+We strive to use modern Java code. Still, it is important to keep in mind that the most concise code is not always the most readable. As many developers have to work with the code, it should prefer readability over being clever.
 
 ## Streams and Optional
 
