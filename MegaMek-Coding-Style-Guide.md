@@ -1,7 +1,7 @@
 Consistency is an important factor in code readability. Any code submitted to MegaMek, MegaMekLab, or MekHQ should follow the coding style outlined here. Anything not covered in here can probably be left up to the coder's preference, but
 if there is any doubt the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) is a good source.
 
-Note that MegaMek has been around for decades and has had many contributors over the years. Not all of the current code base adheres to these guidelines. These are the guidelines for new code, and old code is being brought into compliance gradually. Note also that despite the general state of the code we are *not* looking for contributions that only mean to modernize the code without addressing a specific issue (i.e.: refactors), especially as a first time contribution.
+Note that MegaMek has been around for decades and has had many contributors over the years. Not all of the current code base adheres to these guidelines. These are the guidelines for new code, and old code is being brought into compliance gradually. Note also that despite the general state of the code we are *not* looking for contributions that only mean to modernize the code without addressing a specific issue (in other words, refactors), especially as a first time contribution.
 
 # Source File Structure
 
