@@ -113,7 +113,7 @@ You will need to use the dropdown highlighted in Yellow to choose your Operating
 
 ![image](https://github.com/MegaMek/megamek/assets/13752452/a3fdca5a-07cd-436e-b6bd-cb88e93c7cc5)
 
-Windows shown as an example. MSI is the installer file, Zip would need to be unzipped and then installed.
+Windows shown as an example. MSI is the installer file, don't grab the zip as the files manually installed and is NOT an installer.
 
 ***
 
