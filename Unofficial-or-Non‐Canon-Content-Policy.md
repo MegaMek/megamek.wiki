@@ -1,5 +1,3 @@
-# Unofficial or Non-Canon Content Policy
-
 ## Introduction
 
 When people want to help, we often get asked, "I'd like to do/add..." This policy outlines what we will and won’t do for content and code in our projects, which include MegaMek (MM), MegaMekLab (MML), and MekHQ (MHQ). The BattleTech universe is vast, and the community’s creativity knows no bounds. That’s why we’re laying out what you can expect regarding content integration. This policy explains what we’ll consider adding and what we won’t, ensuring that we maintain consistency with the official BattleTech experience.
