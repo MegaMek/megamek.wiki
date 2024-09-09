@@ -98,4 +98,5 @@
 * [[Slow Unzipping or Errors Unzipping (Depreciated after version 0.50.0)]]
 * [[HowTo: Eclipse EGit and the Projects]]
 * [[How do I add Sprites to Custom Units (Depreciated after 0.49.19)]]
+* [[How do I add Quirks to Customs Units (Depreciated)]]
 * *(Any other deprecated entries)*
