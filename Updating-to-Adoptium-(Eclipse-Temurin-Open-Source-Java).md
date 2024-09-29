@@ -39,6 +39,16 @@ Please note the Adoptium links default to 64 Bit, Java 17 JRE.  If you make chan
 
 ***
 
+### Video Tutorial
+
+Before proceeding with the written instructions, you may find it helpful to watch this step-by-step video guide:
+
+[**How to install Megamek & Java! Play Battletech online! by "The Many Voices"**](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+
+This video covers the installation process for both MegaMek and Java, providing a visual guide to complement the written instructions below.
+
+***
+
 ### Uninstall the old Java versions.
 #### Uninstalling Java on Windows
 
