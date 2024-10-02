@@ -24,9 +24,9 @@ Nightly builds are perfect for those who want early access to new features, but 
 
 ### Why This Schedule is Effective:
 
-- **North American Players**: The build completes late at night, meaning it will be ready for North American players early in the morning, around 5-6 AM ET, perfect for players starting their day.
-- **European Players**: Most players in the UK and Europe will have access to the build between 4-6 AM local time, making it available as soon as they wake up.
-- **Asian and Australian Players**: The build will be ready by midday, giving these players access in the afternoon and evening for their gaming sessions.
+- **North American Players**: The build completes late at night, meaning it will be ready for North American players early in the morning, around 6-7 AM ET, perfect for players starting their day.
+- **European Players**: Most players in the UK and Western Europe will have access to the build starting around 4-6 AM UK time (BST/GMT) and 5-7 AM Central European Time (CET), ensuring it’s ready as soon as they wake up.
+- **Asian and Australian Players**: The build will be ready by midday to early afternoon (around 12:00 PM JST for Japan and 1:00 PM AEST for Australia), giving these players access during their afternoon and evening gaming sessions.
 
 ---
 
