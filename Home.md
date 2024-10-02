@@ -73,6 +73,7 @@
 * [[Working With Gradle]]
 * [[Adding Language Support to MegaMek]]
 * [[Development Mailing List]]
+* [[Nightly Builds]]
 
 ## Setting up Development Environments
 * [[Complete Development Environment Setup using IntelliJ Idea]]
