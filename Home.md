@@ -41,6 +41,9 @@
 ## Common Features
 * [[Large Craft in MegaMek, MegaMekLab, and MekHQ]]
 * [[How do I get Fluff Images to work]]
+
+##Maps and Tilesets
+* [[MegaMek Tilesets and Tileincs]]
 * [[Drawing Boards: Advanced Topics]]
 
 ## Custom Units
