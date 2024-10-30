@@ -68,3 +68,7 @@ Dive into the arcane arts of 'Mech engineering without the risk of blowing yours
 - [Episode 6 - Clan Tech Upgrade to an Inner Sphere BattleMech](https://youtu.be/JjAOfaf04yM)
 - [Episode 7 - Using MegaMekLab for a War of 3039 Field Upgrade](https://youtu.be/lbzGo4ew6kM)
 - [Episode 8 - Designing a Quad Clan OmniMech](https://youtu.be/gczJZkCJZkg)
+
+## BigFluff10000
+The difference between Against the Bot (AtB) and Stratcon.
+- [ATB vs StratCon Campaigns in MegaMek MekHQ Explained](https://youtu.be/ZAsn8BVaukw?si=STTNO3QqwSGHhuE7)
