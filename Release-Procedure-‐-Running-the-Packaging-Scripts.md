@@ -51,6 +51,18 @@ Commit the changes with the message:
 
 Unzip all the releases and run each one to ensure they launch properly.
 
+November 2024 - The build packages are adding the local preferences to the package and need to be deleted before uploading. 
+
+Delete the following from each zip if present. 
+* clientsettings.xml
+* gameoptions.xml
+* megameklab.properties
+* megameklab.properties.bak
+* mhq.preferences
+* mm.preferences
+* mml.preferences
+
+
 ### 7. Upload the Packages
 
 If testing is successful, upload all packages to their appropriate repositories.
