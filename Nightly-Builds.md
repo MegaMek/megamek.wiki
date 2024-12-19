@@ -9,18 +9,22 @@ The *Nightly Build** is an automated process that compiles the latest version of
 
 Nightly builds are perfect for those who want early access to new features, but keep in mind that they may introduce issues that aren’t present in stable releases. If stability is a priority for you, it’s recommended to stick with the latest stable release.
 
-### Local Time Conversions for a 3:00 AM UTC Build:
+# Time Zone Conversion Table for 3:00 AM UTC Build
 
-- **Eastern Time (ET, UTC -4)**: 11:00 PM the previous night
-- **Central Time (CT, UTC -5)**: 10:00 PM the previous night
-- **Mountain Time (MT, UTC -6)**: 9:00 PM the previous night
-- **Pacific Time (PT, UTC -7)**: 8:00 PM the previous night
-- **UK (BST/GMT, UTC +0)**: 4:00 AM
-- **Central European Time (CET, UTC +1)**: 5:00 AM
-- **Eastern European Time (EET, UTC +2)**: 6:00 AM
-- **India Standard Time (IST, UTC +5:30)**: 8:30 AM
-- **Japan Standard Time (JST, UTC +9)**: 12:00 PM (Noon)
-- **Australia Eastern Time (AEST, UTC +10)**: 1:00 PM
+| Region | Time During DST | Time During Standard |
+|--------|-----------------|---------------------|
+| Eastern Time (ET) | 11:00 PM (EDT) | 10:00 PM (EST) |
+| Central Time (CT) | 10:00 PM (CDT) | 9:00 PM (CST) |
+| Mountain Time (MT) | 9:00 PM (MDT) | 8:00 PM (MST) |
+| Pacific Time (PT) | 8:00 PM (PDT) | 7:00 PM (PST) |
+| United Kingdom | 4:00 AM (BST) | 3:00 AM (GMT) |
+| Central European | 5:00 AM (CEST) | 4:00 AM (CET) |
+| Eastern European | 6:00 AM (EEST) | 5:00 AM (EET) |
+| India (IST) | 8:30 AM | 8:30 AM |
+| Japan (JST) | 12:00 PM | 12:00 PM |
+| Australia Eastern | 2:00 PM (AEDT) | 1:00 PM (AEST) |
+
+*Note: Times for US time zones are for the previous day. India and Japan do not observe DST, so their times remain constant year-round.*
 
 ### Why This Schedule is Effective:
 
