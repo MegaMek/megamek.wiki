@@ -14,6 +14,7 @@
 * [[tar.gz and the MegaMek Suite]]
 * [[Setting Up a Custom User Data Directory for MegaMek, MegaMekLab, and MekHQ]]
 * [[Links to Video Tutorials]]
+* [[Creating an Issue (Bug Report, Request for Enhancement, Errata)]]
 
 ## MegaMek
 * [[What Can Princess (the Bot) Currently Do?]]
