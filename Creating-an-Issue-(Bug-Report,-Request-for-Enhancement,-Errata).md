@@ -22,6 +22,11 @@ Effective issue reporting is crucial for software development, aiding in the eff
 
 4. **One Issue Per Ticket**: This ensures clarity and focus, allowing for individual tracking and resolution.
 
+## Information needed. 
+All information on OS, Java, and program version can be found at the top of the log file. 
+
+<a href="https://imgur.com/KD8cnvf"><img src="https://i.imgur.com/KD8cnvf.png" title="source: imgur.com" /></a>
+
 ## Crafting Your Issue
 1. **Title**: Start with the version number for bugs and errata. Prefix enhancement requests with "[RFE]". Be concise yet descriptive.
 2. **Body**: Detail is key. Describe the issue thoroughly, providing steps to reproduce bugs. For bugs, attach log files and, if possible, a saved game. For rules-related issues, include references. Only report one issue per ticket.
