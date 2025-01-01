@@ -18,7 +18,7 @@ Effective issue reporting is crucial for software development, aiding in the eff
 
 2. **Check for Duplicates**: Avoid creating a new issue if one already exists.
 
-3. **Clarify Confusions Elsewhere**: If your issue stems from misunderstanding functionality, consult the forums rather than the issue tracker.
+3. **Check the Discord and Forums**: Ask on the [Discord](https://discord.gg/megamek) if your issue is not understanding the funcationality or an actually issue.
 
 4. **One Issue Per Ticket**: This ensures clarity and focus, allowing for individual tracking and resolution.
 
