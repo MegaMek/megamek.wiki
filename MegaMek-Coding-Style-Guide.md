@@ -8,7 +8,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
 ```
 /*
- * Copyright (c) 2024 - The MegaMek Team. All Rights Reserved.
+ * Copyright (c) 2025 - The MegaMek Team. All Rights Reserved.
  *
  * This file is part of MegaMek.
  *
@@ -91,6 +91,9 @@ Any text strings displayed in the UI, either as UI elements or Report strings, s
 Names of classes, interfaces, and enums should always be UpperCamelCase, with the first letter of every word capitalized and all other letters lowercase.
 ## Variables and Methods
 The names of methods and variables (including fields, local variables, and named parameters) should be lowerCamelCase, starting with a lower case letter and having the first letter of each additional word capitalized. The this. keyword as a prefix should only be used where necessary (e.g. in this.name = name).
+
+The 'var' keyword can be used where it is helpful to avoid overly verbose declarations. It should however not be used when the type of the variable can't easily be seen from the declaration. In other words, avoid lines such as - var result = getResult();
+
 ## Constants
 Constants should be in all caps, with an underscore used to separate words. This includes fields that are declared
 static final and enum values.
