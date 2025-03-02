@@ -7,26 +7,32 @@ Note that MegaMek has been around for decades and has had many contributors over
 
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
 ```
-/*
- * Copyright (c) 2025 - The MegaMek Team. All Rights Reserved.
+ * Copyright (C) 2025 The MegaMek Team
  *
- * This file is part of MegaMek.
+ * This file is part of <Package Name - IE: MegaMek, MegaMekLab, MekHQ>.
  *
  * MegaMek is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
+ * it under the terms of the GNU General Public License (GPL),
+ * version 3 or (at your option) any later version,
+ * as published by the Free Software Foundation.
  *
  * MegaMek is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
- * GNU General Public License for more details.
+ * but WITHOUT ANY WARRANTY; without even the implied warranty
+ * of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+ * See the GNU General Public License for more details.
  *
- * You should have received a copy of the GNU General Public License
- * along with MegaMek. If not, see <http://www.gnu.org/licenses/>.
+ * A copy of the GPL should have been included with this project;
+ * if not, see <https://www.gnu.org/licenses/>.
+ *
+ * NOTICE: The MegaMek organization is a non-profit group of volunteers
+ * creating free software for the BattleTech community. BattleMech,
+ * BattleTech, and MechWarrior are trademarks of The Topps Company, Inc.
+ * The MegaMek organization is not affiliated with The Topps Company, Inc.
+ * or Catalyst Game Labs.
  */
 ```
-Wildcard imports are permitted.
+
+Wildcard imports are permitted for more than 10 imports from the same package.
 
 # Formatting
 ## Braces
