@@ -8,7 +8,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
 ```
 /*
- * Copyright (C) 2025 The MegaMek Team
+ * Copyright (C) 2025 The MegaMek Team. All Rights Reserved.
  *
  * This file is part of <Package Name - IE: MegaMek, MegaMekLab, MekHQ>.
  *
