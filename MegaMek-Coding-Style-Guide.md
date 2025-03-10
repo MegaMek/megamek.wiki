@@ -5,19 +5,22 @@ Note that MegaMek has been around for decades and has had many contributors over
 
 # Source File Structure
 
-All source files must begin with a block comment that contains a copyright notice and the text of the license, such as the following:
-```
+All source files must begin with a block comment that contains a copyright notice and the text of the license. Adjust the copyright year to be the current year when adding a new file. For existing files, this is to be merged at the top with existing copyrights that are NOT related to The MegaMek Team. If a new year and updating, hyphenate it with the current year. If it is already hyphenated, increment the end year to the current year.
+
+In the below example, replace all comments of `<Package Name>` with either MegaMek, MegaMekLab, or MekHQ and `<Version for Package>` with either 2 for MegaMek or MegaMekLab or 3 for MekHQ
+
+```java
 /*
  * Copyright (C) 2025 The MegaMek Team. All Rights Reserved.
  *
- * This file is part of <Package Name - IE: MegaMek, MegaMekLab, MekHQ>.
+ * This file is part of <Package Name>.
  *
- * MegaMek is free software: you can redistribute it and/or modify
+ * <Package Name> is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License (GPL),
- * version 3 or (at your option) any later version,
+ * version <Version for Package> or (at your option) any later version,
  * as published by the Free Software Foundation.
  *
- * MegaMek is distributed in the hope that it will be useful,
+ * <Package Name> is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty
  * of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
  * See the GNU General Public License for more details.
