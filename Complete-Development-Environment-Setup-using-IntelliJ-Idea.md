@@ -95,71 +95,10 @@ With all the installs done thus far, I highly recommend rebooting your computer 
 15. Enter `git fetch --all` into the Git Terminal
 16. Enter `git push` into the Git Terminal. If this executes fine, your git repositories should be properly setup. Otherwise, open a PowerShell or Command prompt window. If you opened a PowerShell window, enter `cmd`, then `git push`. It should bring up the ability to sign into GitHub using the website. If you do so, it will set up an OAuth token for the computer, which will allow you to push to GitHub going forward.
 
-# Step 6: Rename Git Repositories (Optional)
-I personally rename the megamek, megameklab, and mekhq folders to mm, mml, and mhq. This makes it far faster to navigate between the repositories, but does require an additional step down the road. This leaves you with the following base file setup if you do step 7.
-
-![My file setup](https://i.imgur.com/bAtwrNk.png)
-
-# Step 7: Download Reference Copies (Recommended)
+# Step 6: Download Reference Copies (Recommended)
 Go to [here](https://megamek.org/downloads.html) and download a stable and a recent dev release MekHQ bundle. These allow one to refer to the previous behaviour while coding, and are great for keeping ones test campaign files in. I put these into the same folder as the upper level of my git repositories.
 
-# Step 8: Setup Composite Build
-This just provides a faster step by step guide to doing so. There's significantly more detail information about it [[here|Working-With-Gradle]].
-## Step 8.1: MegaMekLab
-1. Open the MegaMekLab folder
-2. Copy the settings.gradle file, and rename the copy to settings_local.gradle.
-3. Open settings_local.gradle in Notepad++.
-4. Delete all of the contents
-5. Paste the following text into the file, using the first version if you did the rename in Step 6 and otherwise using the second.
-```
-if (gradle.parent == null) {
-    includeBuild '../mm'
-}
-```
-or
-```
-if (gradle.parent == null) {
-    includeBuild '../megamek'
-}
-```
-6. If you did not do the rename in Step 6, your composite build in MegaMekLab is setup. Otherwise, you'll need to continue as one more file needs to be added.
-7. Copy the settings_local.gradle file, and rename the copy to properties_local.gradle
-8. Open properties_local.gradle in Notepad++
-9. Delete all of the contents
-10. Paste the following text into the file.
-```
-mmDir = '../mm'
-```
-
-## Step 8.2: MekHQ
-1. Open the MekHQ folder
-2. Copy the settings.gradle file, and rename the copy to settings_local.gradle.
-3. Open settings_local.gradle in Notepad++.
-4. Delete all of the contents
-5. Paste the following text into the file, using the first version if you did the rename in Step 6 and otherwise using the second.
-```
-includeBuild '../mm'
-includeBuild '../mml'
-```
-or
-```
-includeBuild '../megamek'
-includeBuild '../megameklab'
-```
-6. If you did not do the rename in Step 6, your composite build in MekHQ is setup. Otherwise, you'll need to continue as one more file needs to be added.
-7. Copy the settings_local.gradle file, and rename the copy to properties_local.gradle
-8. Open properties_local.gradle in Notepad++
-9. Delete all of the contents
-10. Paste the following text into the file.
-```
-mmDir = '../mm'
-mmlDir = '../mml'
-```
-
-## Step 8.3: Save the File Changes
-You need to save all of the file changes in Notepad++ before continuing to the next step.
-
-# Step 9: Setup IDEA
+# Step 7: Setup IDEA
 1. Open IDEA. We would recommend not doing this from one of the repository folders, but instead just using the standard launcher.
 2. Go through the initial load pages, which last until you hit a welcome page.
 3. Select Open
@@ -167,7 +106,7 @@ You need to save all of the file changes in Notepad++ before continuing to the n
 
 ![Post-Navigation File System Image](https://i.imgur.com/E5varT5.png)
 
-5. Select the megamek / mm folder, then press "OK"
+5. Select the megamek folder, then press "OK"
 6. Select Gradle project, as this will then automatically configure the repositories 
 
 ![Make sure you select Gradle!](https://i.imgur.com/Ok15DNE.png)
@@ -196,13 +135,13 @@ You need to save all of the file changes in Notepad++ before continuing to the n
 
 ![MegaMek Default should be here!](https://i.imgur.com/wtSXkLH.png)
 
-15. Next, go to File/Open in the top bar, and open the megameklab / mml folder. Trust the project, and open in this window.
+15. Next, go to File/Open in the top bar, and open the megameklab folder. Trust the project, and open in this window.
 
-16. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek / mm and megameklab / mml repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+16. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek and megameklab repositories listed there pretty soon after your initial load (mine was there within a few seconds).
 
 17. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, repeat steps 11 to 13 for MegaMekLab.
 
-18. Next, go to File/Open in the top bar, and open the mekhq / mhq folder. Trust the project, and open in this window.
+18. Next, go to File/Open in the top bar, and open the mekhq folder. Trust the project, and open in this window.
 
 19. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the mekhq / mhq project). You should see all three repositories listed there pretty soon after your initial load (mine was there within a few seconds).
 
@@ -216,3 +155,4 @@ You need to save all of the file changes in Notepad++ before continuing to the n
 Author: Windchild
 
 Date: 08-Jan-2022
+Updated: 17-03-2025 - rjhancock
