@@ -6,6 +6,7 @@
 * [[Milestone Releases]]
 * [[Unofficial or Non‐Canon Content Policy]]
 * [[I want to help]]
+* [[CASPAR TACTICAL EVOLUTION INITIATIVE]]
 
 # For Players
 ## Getting Started
