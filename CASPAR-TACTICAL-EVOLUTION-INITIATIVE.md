@@ -2,6 +2,8 @@
 
 Field commanders: CASPAR is evolving by learning from real combat data. After promising tests against Princess, our system now refines its tactics using genuine game engagements—no outdated strategies here.
 
+If you don't know what [CASPAR is give this blog post](https://megamek.org/2025/02/28/Princess-vs.-CASPAR-A-BattleTech-Tale.html)
+
 #### HOW TO CONTRIBUTE TO CASPAR TRAINING
 
 With the release of version 50.04, built-in tools let you help train CASPAR directly. All you need to do is enable game action logging in your client.
@@ -13,15 +15,12 @@ With the release of version 50.04, built-in tools let you help train CASPAR dire
 3. Enable the "log all game actions (server only)" option.  
 4. Save settings and restart if needed.
 
-
 <img width="995" alt="enable_game_actions" src="https://github.com/user-attachments/assets/846ef562-593b-4727-a0b2-554371d462a7" />
-
 
 **PRIVACY NOTE:** No personal data is collected—unless you add it into unit names.
 
 You can see a sample of a TSV file here:
 [TSV Sample](https://i.imgur.com/ulsaZ3J.gifv)
-
 
 ### CONTRIBUTING BATTLE DATA
 
