@@ -34,7 +34,6 @@ You can see a sample of a TSV file here:
 #### DATASET REQUIREMENTS
 
 - Ground combat games only  
-- No custom units  
 - Must include human players (all-bot games are not acceptable)  
 - More human vs human games yield better training
 
