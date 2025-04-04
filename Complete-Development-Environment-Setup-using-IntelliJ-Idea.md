@@ -1,158 +1,139 @@
 # Overview
-This goes over a complete development environment setup for MegaMek, MegaMekLab, and MekHQ. It starts assuming a completely fresh Windows computer, which was my starting state for the guide. This includes setting up a composite build for the three programs, so that the local code is used for all builds.
 
-# Table of Contents
-1. Install Base Programs
-    1. Install Notepad++
-    2. Install a Zipper - 7-Zip
-    3. Install Git
-    4. Install JDK
-    5. Install IntelliJ IDEA
-    6. Install Discord
+This goes over a complete development environment setup for MegaMek, MegaMekLab, and MekHQ. It assumes you have some familiarity with your operating system of choice. For all three major platforms, you'll need to make sure you have [Git](https://git-scm.com) and a [Java Development Kit](https://adoptium.net/temurin/releases/?version=17) already installed. We are currently using Java 17 for development.
+
+## Table of Contents
+
+1. Download and Install IntelliJ IDEA
 2. Create Accounts and Account Setup
-    1. Create GitHub Account and Setup Forks
-    2. Create Discord Account and Join Our Discord Server
-3. Reboot Your Computer (Recommended)
-4. Setup Git
-5. Initialize Git Repositories
-6. Rename Git Repositories (Optional)
-7. Download Reference Copies (Recommended)
-8. Setup Composite Build
+3. Git Configuration
+4. Initialize Git Repositories
+5. Rename Git Repositories (Optional)
+6. Download Reference Copies (Recommended)
+7. Setup Composite Build
     1. MegaMekLab
     2. MekHQ
     3. Save the File Changes
-9. Setup IDEA
+8. Setup IDEA
 
-# Step 1: Install Base Programs
-This goes over downloading and installing the base programs you will need to work on the suite.
-## Step 1.1: Install Notepad++
-1. Download the latest version listed [here](https://notepad-plus-plus.org/downloads/). We recommend downloading the 64-bit installer.
-2. Run the installer to install Notepad++.
-## Step 1.2: Install a Zipper - 7-Zip
-1. Select your preferred zipper. We recommend using 7-Zip. Do not use the built-in Windows Zipper (see [[here|Slow Unzipping or Errors Unzipping]] for reasons why).
-2. Download the latest stable (non-Alpha/Beta/Dev) release listed [here](https://www.7-zip.org/download.html). I recommend downloading the 64-bit exe installer.
-3. Run the installer to install 7-Zip.
-## Step 1.3: Install Git
-1. Download the installer [here](https://git-scm.com/downloads) for your operating system. You do NOT want a GUI client as the vast majority of people find them harder to use.
-2. Start running the installer, selecting options as desired (I left mine as the default) until you reach the default editor.
-3. Change the default editor to Notepad++, as per below.
+## Step 1: Download and Install IntelliJ IDEA
 
-![Default Text Editor Selection](https://i.imgur.com/0DjZIaa.png)
+This is currently the preferred IDE for development and the one we'll be going over. We are looking at getting instructions for Eclipse and VS Code as well but will take time. There are certain features of IDEA that make it ideal to ensure compliance with our Coding Style configuration.
 
-4. Continue through the installer. We use the recommended settings, and highly recommend the "Checkout Windows-style, commit Unix-style line endings", "Use MinTTY", and "Enable file system caching" option selections, all of which should be as per default.
-## Step 1.4: Install JDK
-This is best covered by [[this guide|Updating to OpenJDK]].
-## Step 1.5: Installing IntelliJ IDEA
-1. Download the installer [here](https://www.jetbrains.com/idea/download/). We recommend the Community version, .exe installer.
-2. Run the installer. The only part you'll need to make changes to is the installation options. We recommend (and use) the following settings.
+Download the [installer](https://www.jetbrains.com/idea/download) for your platform and run through the initial setup. Unless you have a paid account, or access to the GitHub Education, use the Community Edition.
+
+On Windows, there are a few changes that we recommend during installation that you make as indicated below in the image.
 
 ![Recommended IDEA Settings](https://i.imgur.com/g7waW02.png)
 
-3. We went with restart later, which is step 3.
-## Step 1.6: Install Discord
-1. Download the installer [here](https://discord.com/download) for your operating system.
-2. Run the installer.
+For Windows users, go ahead and restart. It'll help prevent potential problems later. For all other platforms, carry on.
 
-# Step 2: Create Accounts and Account Setup
-## Step 2.1: Create GitHub Account and Setup Forks
-1. Go to [here](https://github.com/).
-2. Select Sign Up (at the top right)
-3. Go through the sign up to create your account.
-4. Open the [MegaMek](https://github.com/MegaMek/megamek), [MegaMekLab](https://github.com/MegaMek/megameklab), and [MekHQ](https://github.com/MegaMek/mekhq) GitHub pages.
-5. Select Fork on the top right of each webpage to create the fork for that part of the suite. Don't click on the numbers, as that just opens up a list of all forks.
-## Step 2.2: Create Discord Account and Join Our Discord Server
-1. Load the Discord App.
-2. Selected Register, which is currently located right under login.
-3. Fill everything in, thus creating the account.
-4. Join our Discord using [this link](https://discord.gg/XM54YH9396).
+## Step 2: Create Accounts and Account Setup
 
-# Step 3: Reboot Your Computer (Recommended)
-With all the installs done thus far, I highly recommend rebooting your computer at this stage.
+You're here on GitHub so, if you haven't already, make a GitHub account and create a fork of the three repositories into your account. This can be done by navigating to each one and clicking the `Fork` button in the top right of the page. Process should be near instant.
 
-# Step 4: Setup Git
-1. Create a folder to hold your development setup.
-2. Right click on the white space below any files and select "Git Bash Here" from the popup list.
-3. Enter `git config --global user.name "John Doe"` into the Git terminal, replacing "John Doe" with your GitHub username.
-4. Enter `git config --global user.email johndoe@example.com` into the Git terminal, replacing "johndoe@example.com" with your GitHub username.
-5. Enter `git init`
-6. Leave the terminal open, as you'll continue to need it
+The three repositories are at [MegaMek](https://github.com/MegaMek/megamek), [MegaMekLab](https://github.com/MegaMek/megameklab), and [MekHQ](https://github.com/MegaMek/mekhq) respectfully.
 
-# Step 5: Initialize Git Repositories
-1. Open [GitHub](https://github.com/)
-2. Select your user image on the top right, and then select "Your repositories" from the dropdown.
-3. Open the three repositories you previously forked.
-4. In your Git terminal, type in `git clone https://github.com/JohnDoe/megamek` three times, replacing the link with the one from your forks one by one.
-5. Enter `cd megamek` into the Git Terminal
-6. Enter `git remote add upstream https://github.com/MegaMek/megamek` into the Git Terminal
-7. Enter `git fetch --all` into the Git Terminal
-8. Enter `cd ..` into the Git Terminal
-9. Enter `cd megameklab` into the Git Terminal
-10. Enter `git remote add upstream https://github.com/MegaMek/megameklab` into the Git Terminal
-11. Enter `git fetch --all` into the Git Terminal
-12. Enter `cd ..` into the Git Terminal
-13. Enter `cd mekhq` into the Git Terminal
-14. Enter `git remote add upstream https://github.com/MegaMek/mekhq` into the Git Terminal
-15. Enter `git fetch --all` into the Git Terminal
-16. Enter `git push` into the Git Terminal. If this executes fine, your git repositories should be properly setup. Otherwise, open a PowerShell or Command prompt window. If you opened a PowerShell window, enter `cmd`, then `git push`. It should bring up the ability to sign into GitHub using the website. If you do so, it will set up an OAuth token for the computer, which will allow you to push to GitHub going forward.
+Be sure to also join our [Discord](https://discord.gg/XM54YH9396) so you can converse with the rest of the development team and get any additional help along the way as well as get early insights into what is being worked on.
 
-# Step 6: Download Reference Copies (Recommended)
-Go to [here](https://megamek.org/downloads.html) and download a stable and a recent dev release MekHQ bundle. These allow one to refer to the previous behaviour while coding, and are great for keeping ones test campaign files in. I put these into the same folder as the upper level of my git repositories.
+## Step 3: Git Configuration
 
-# Step 7: Setup IDEA
-1. Open IDEA. We would recommend not doing this from one of the repository folders, but instead just using the standard launcher.
-2. Go through the initial load pages, which last until you hit a welcome page.
-3. Select Open
-4. Navigate to your local repositories. You should note that they have a black box (see below) on the folder. I believe that means that project files have been detected.
+The follow steps are recommended and may later be enforced. Need to configure Git with your name (can be your user name or actual name, something we can use to identify you in essence) and an email address that is verified by GitHub. These two things allows Git to show that they are verified commits by you.
 
-![Post-Navigation File System Image](https://i.imgur.com/E5varT5.png)
+```bash
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
 
-5. Select the megamek folder, then press "OK"
-6. Select Gradle project, as this will then automatically configure the repositories 
+As an added step, we encourage you to also Sign your commits. This is an extra step that ensures the commits you make really are coming from you as only you'll have the key for it. The instructions for that can be [found here](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
 
-![Make sure you select Gradle!](https://i.imgur.com/Ok15DNE.png)
+## Step 4: Clone and setup local copies
 
-7. Select "Trust the Project", then okay.
+Setup a folder somewhere on your computer to hold your development work. On macOS, if you create a `~/Developer` account you'll get a special icon for it. We suggest a similar path for Linux users as well to keep it in your home folder.
 
-8. It will now load the project. You can close the daily hint and what's new, but otherwise just wait. In the backend it is doing a sync, base build, configuration, and creating an index. This will take a few minutes to do. I don't use the prebuild indexes, but that may speed it up a bit.
+For Windows users, make sure that where you put the folder is NOT managed by OneDrive as it WILL mess things up. We'd suggest at `C:\Developer`.
 
-9. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, download the Settings Repository plugin from [https://plugins.jetbrains.com/plugin/7566-settings-repository/versions/stable](https://plugins.jetbrains.com/plugin/7566-settings-repository/versions/stable). Choose the latest version created before your IDE download date. Go to Settings, select Plugins, click the Gear symbol and then click Install Plugin from Disk. Select the Plugin archive just downloaded and click ok. Click ok again and restart the IDE.
+Inside of this `Developer` folder, create a folder called `MegaMek` to store the three repositories. Whether you wish to contribute to all three or not, we strongly urge you to clone all three as changes in MegaMek or MegaMekLab CAN impact MekHQ and MegaMekLab, and to compile MekHQ you also need MegaMek and MegaMekLab.
 
-10. Go to File, Manage IDE Settings, and select Settings Repository.
+Inside this `MegaMek` folder, clone the three repositories. If you're using a Git GUI, follow their instructions on how to do that. From a terminal window however, enter the following commands:
 
-![Settings Repository](https://i.imgur.com/9U7sxdg.png)
+```bash
+git clone https://github.com/JohnDoe/megamek
+git clone https://github.com/JohnDoe/megameklab
+git clone https://github.com/JohnDoe/mekhq
+```
 
-11. Enter `https://github.com/MegaMek/IDEASettings` into the Upstream URL field, then select overwrite local. This will pull down the standard MegaMek configuration settings.
+An optional step that will make updating the repositories easier is to run the following commands which configures the main repositories as upstreams to yours.
 
-![Make sure you overwrite local, not remote!](https://i.imgur.com/2Zp0BG2.png)
+```bash
+cd megamek
+git remote add upstream https://github.com/MegaMek/megamek
+git fetch --all
+git push
+cd ../megameklab
+git remote add upstream https://github.com/MegaMek/megameklab
+git fetch --all
+git push
+cd ../mekhq
+git remote add upstream https://github.com/MegaMek/mekhq
+git fetch --all
+git push
+```
 
-12. Next, go to File and select Settings.
+These commands change into each folder, adds the main repositories as upstream remotes, fetches the latest changes into the current branch, and then pushes then to your fork. If all things go well, there will be no errors.
 
-13. Go to Code Style, expand it, and then ensure all of the code styles use the Default IDE scheme.
+### Updating forks with latest changes
 
-![Default IDE should be here!](https://i.imgur.com/Iyxr0au.png)
+Before starting work on a new branch, it is advised you update all to the latest revisions which can be done as follows from the parent `MegaMek` (not repository) folder:
 
-14. In the same settings dialog, select Inspections and change the profile from Project Default to MegaMek Default.
+```bash
+cd megamek
+git checkout master
+git fetch upstream master
+git push
 
-![MegaMek Default should be here!](https://i.imgur.com/wtSXkLH.png)
+cd ../megameklab
+git checkout master
+git fetch upstream master
+git push
 
-15. Next, go to File/Open in the top bar, and open the megameklab folder. Trust the project, and open in this window.
+cd ../mekhq
+git checkout master
+git fetch upstream master
+git push
+```
 
-16. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the megameklab / mml project). You should see both the megamek and megameklab repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+## Step 5: Download Reference Copies (Recommended)
 
-17. Once the sync is done and there is no longer anything mentioning indexing in the bottom right, repeat steps 11 to 13 for MegaMekLab.
+Go to [here](https://megamek.org/downloads.html) and download the latest released version of the MekHQ bundle. These allow one to refer to the previous behavior while coding, and are great for keeping ones test campaign files in. For easier references, it is advisable to store them within the same parent `MegaMek` folder.
 
-18. Next, go to File/Open in the top bar, and open the mekhq folder. Trust the project, and open in this window.
+## Step 6: Setup IDEA
 
-19. Wait for the initial sync and indexing is done, but in the meanwhile watch the projects listed in the top left project view (you may have to collapse the mekhq / mhq project). You should see all three repositories listed there pretty soon after your initial load (mine was there within a few seconds).
+Load up IDEA and go through the initial Welcome screens. You'll eventually get to a screen similar to this: 
 
-20. Repeat steps 11 to 13 for MekHQ.
+<img width="1000" alt="IDEA Open Dialog" src="https://github.com/user-attachments/assets/b321fe36-fdef-4c14-a168-7d0d4d22e703" />
 
-21. The repositories are now setup and will do a composite build.
+Click on `Open` and navigate to where you cloned the repositories and open up `MekHQ`. You'll get a popup talking about project configurations, select `Gradle Project`.
 
-22. This is just a verification, to ensure the build happens properly. We suggest going to the Gradle bar on the top of the right side bar, then go through the MekHQRoot/MekHQRoot/Tasks/application, and double clicking run. That will cause MegaMek, then MegaMekLab, and finally MekHQ to build. If MekHQ loads, then you've got your setup done.
+<img width="302" alt="Maven or Gradle" src="https://github.com/user-attachments/assets/7250ad40-5494-4338-84c6-8d09d3333949" />
 
-# Guide Information
-Author: Windchild
+Give it a few minutes to do what it needs to do. It'll import MekHQ, MegaMekLab, and MegaMek for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
 
-Date: 08-Jan-2022
-Updated: 17-03-2025 - rjhancock
+Under IDEA Settings, the following two things need to be configured if they are different than shown. First is related to Imports:
+<img width="1511" alt="Imports Configuration" src="https://github.com/user-attachments/assets/19b1d085-7e58-4577-81a9-f741a95bea2a" />
+
+And the other for Actions on Save:
+<img width="920" alt="Actions on Save" src="https://github.com/user-attachments/assets/ae5836c0-0938-4a37-b3cd-a31c031f6ab1" />
+
+These two things adjusts the `import` styling at the top of the file to unify it across the entire code base and reduce the chance of errors happening due to the wrong Type being imported.
+
+The second thing will do code cleanup on the file you're working on to ensure it matches the Code Style. This helps ensure you are following the established guide to make it easier for everyone.
+
+To ensure everything is setup correctly, need to run the `testAll` command from MekHQ. This will perform a `cleanAll` for all three projects then run all three tests. If that succeeds, everything is in good order and you're ready to go!
+
+Note: Warnings are to be expected but so long as no errors show up, things are fine.
+
+<img width="575" alt="Where to find the testAll Command" src="https://github.com/user-attachments/assets/98f4577f-3c19-4e81-bd30-09f519694e05" />
+
+---
+Updated: 2025-04-04 - rjhancock
