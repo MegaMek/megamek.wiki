@@ -69,17 +69,17 @@ An optional step that will make updating the repositories easier is to run the f
 cd megamek
 git remote add upstream https://github.com/MegaMek/megamek
 git fetch --all
-git pull
+git pull upstream master
 git push
 cd ../megameklab
 git remote add upstream https://github.com/MegaMek/megameklab
 git fetch --all
-git pull
+git pull upstream master
 git push
 cd ../mekhq
 git remote add upstream https://github.com/MegaMek/mekhq
 git fetch --all
-git pull
+git pull upstream master
 git push
 ```
 
