@@ -7,8 +7,7 @@ Note that MegaMek has been around for decades and has had many contributors over
 
 All source files must begin with a block comment that contains a copyright notice and the text of the license. Adjust the copyright year to be the current year when adding a new file. For existing files, this is to be merged at the top with existing copyrights that are NOT related to The MegaMek Team. If a new year and updating, hyphenate it with the current year. If it is already hyphenated, increment the end year to the current year.
 
-In the below example, replace all comments of `<Package Name>` with either MegaMek, MegaMekLab, or MekHQ and `<Version for Package>` with either 2 for MegaMek or MegaMekLab or 3 for MekHQ
-
+In the below example, replace all comments of `<Package Name>` with either MegaMek, MegaMekLab, or MekHQ.
 ```java
 /*
  * Copyright (C) 2025 The MegaMek Team. All Rights Reserved.
@@ -17,7 +16,7 @@ In the below example, replace all comments of `<Package Name>` with either MegaM
  *
  * <Package Name> is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License (GPL),
- * version <Version for Package> or (at your option) any later version,
+ * version 3 or (at your option) any later version,
  * as published by the Free Software Foundation.
  *
  * <Package Name> is distributed in the hope that it will be useful,
