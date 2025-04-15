@@ -82,7 +82,6 @@
 
 ## Setting up Development Environments
 * [[Complete Development Environment Setup using IntelliJ Idea]]
-* [[Setting Up Multiple Interdependent Projects in IntelliJ IDEA]]
 * [[Importing Projects to Eclipse]]
 
 ## Contribution Guidelines
@@ -105,4 +104,5 @@
 * [[HowTo: Eclipse EGit and the Projects]]
 * [[How do I add Sprites to Custom Units (Depreciated after 0.49.19)]]
 * [[How do I add Quirks to Customs Units (Depreciated)]]
+* [[Setting Up Multiple Interdependent Projects in IntelliJ IDEA]]
 * *(Any other deprecated entries)*
