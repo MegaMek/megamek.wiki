@@ -29,7 +29,7 @@ As of the date above we are recommending player use the 0.49.19.1-MILESTONE rele
 | **0.49.11-Development or later**      | **Java 11** | **Java 17**              | Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) and **Java 17**|
 | **0.49.19.1-MILESTONE**      | **Java 11**    | **Java 17**              | Current Recommended Version. Ensure you're running **Java 17**                                          |
 | **0.48.0-Stable**              | **Java 8**     | **Java 17**              | No longer supported. Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) |
-| **0.50.0-Development (Coming Soon)**|**Java 17** |  **Java 17**              |This Development Cycle hasn't started yet |
+| **0.50.0-Development**|**Java 17** |  **Java 17**              |In Progress |
 
 
 Please note the Adoptium links default to 64 Bit, Java 17 JRE.  If you make changes to the default choices its the players responsibility to understand what they are choosing. Our standard answer will always be to follow the install steps outlined below. 
