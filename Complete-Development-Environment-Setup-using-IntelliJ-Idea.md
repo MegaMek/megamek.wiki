@@ -8,13 +8,9 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 2. Create Accounts and Account Setup
 3. Git Configuration
 4. Initialize Git Repositories
-5. Rename Git Repositories (Optional)
-6. Download Reference Copies (Recommended)
-7. Setup Composite Build
-    1. MegaMekLab
-    2. MekHQ
-    3. Save the File Changes
-8. Setup IDEA
+5. Download Reference Copies (Recommended)
+6. Setup IDEA
+7. MekHQ Inspection
 
 ## Step 1: Download and Install IntelliJ IDEA
 
@@ -91,17 +87,17 @@ Before starting work on a new branch, it is advised you update all to the latest
 
 ```bash
 cd megamek
-git checkout master
+git switch master
 git pull upstream master
 git push
 
 cd ../megameklab
-git checkout master
+git switch master
 git pull upstream master
 git push
 
 cd ../mekhq
-git checkout master
+git switch master
 git pull upstream master
 git push
 ```
@@ -114,19 +110,20 @@ Go to [here](https://megamek.org/downloads.html) and download the latest release
 
 Load up IDEA and go through the initial Welcome screens. You'll eventually get to a screen similar to this: 
 
-<img width="1000" alt="IDEA Open Dialog" src="https://github.com/user-attachments/assets/b321fe36-fdef-4c14-a168-7d0d4d22e703" />
+<img width="1000" title="IDEA Open Dialog" src="https://github.com/user-attachments/assets/b321fe36-fdef-4c14-a168-7d0d4d22e703" />
 
 Click on `Open` and navigate to where you cloned the repositories and open up `MekHQ`. You'll get a popup talking about project configurations, select `Gradle Project`.
 
-<img width="302" alt="Maven or Gradle" src="https://github.com/user-attachments/assets/7250ad40-5494-4338-84c6-8d09d3333949" />
+<img width="302" title="Maven or Gradle" src="https://github.com/user-attachments/assets/7250ad40-5494-4338-84c6-8d09d3333949" />
 
 Give it a few minutes to do what it needs to do. It'll import MekHQ, MegaMekLab, and MegaMek for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
 
 Under IDEA Settings, the following two things need to be configured if they are different than shown. First is related to Imports:
-<img width="1511" alt="Imports Configuration" src="https://github.com/user-attachments/assets/19b1d085-7e58-4577-81a9-f741a95bea2a" />
+<img width="1511" title="Imports Configuration" src="https://github.com/user-attachments/assets/19b1d085-7e58-4577-81a9-f741a95bea2a" />
 
 And the other for Actions on Save:
-<img width="920" alt="Actions on Save" src="https://github.com/user-attachments/assets/ae5836c0-0938-4a37-b3cd-a31c031f6ab1" />
+
+<img width="920" title="Actions on Save" src="https://github.com/user-attachments/assets/ae5836c0-0938-4a37-b3cd-a31c031f6ab1" />
 
 These two things adjusts the `import` styling at the top of the file to unify it across the entire code base and reduce the chance of errors happening due to the wrong Type being imported.
 
@@ -136,7 +133,37 @@ To ensure everything is setup correctly, need to run the `testAll` command from 
 
 Note: Warnings are to be expected but so long as no errors show up, things are fine.
 
-<img width="575" alt="Where to find the testAll Command" src="https://github.com/user-attachments/assets/98f4577f-3c19-4e81-bd30-09f519694e05" />
+<img width="575" title="Where to find the testAll Command" src="https://github.com/user-attachments/assets/98f4577f-3c19-4e81-bd30-09f519694e05" />
 
----
-Updated: 2025-04-04 - rjhancock
+### MekHQ Inspection
+
+MekHQ makes use of some amount of runtime and reflection code use, to make sure that methods that are used show as being in use we have to teach IntelliJ inspection module to understand the custom annotations we have.
+
+Here I show you how to specifically recognize methods annotated with @Subscribe as potentially being in use, instead of showing up marked as `unused`.
+
+First open Settings, then Editor and inside Editor you select Inspections:
+
+<img width="1404" alt="Screenshot 2025-04-26 at 18 29 38" src="https://github.com/user-attachments/assets/83e0c4dc-d9cb-406e-8500-931f99687e09" />
+
+In that window you will select the search bar and write Unused, or look for the entry `Java > Declaration redundancy > Unused declaration`, click in that entry and look into the lower right corner of the window.
+
+<img width="562" alt="Screenshot 2025-04-26 at 18 29 45" src="https://github.com/user-attachments/assets/636933f1-cf47-43c0-a71e-fe5aa2a4c1dd" />
+
+There you can see the options pane for the Unused declaration inspection, click in the tab which says `Entry points` and there you will find the button `Annotations...`, you click on it.
+ 
+<img width="576" alt="Screenshot 2025-04-26 at 18 29 53" src="https://github.com/user-attachments/assets/0f31257d-4f23-495f-9284-6dddfeb87be9" />
+
+The button `Annotations...` will open a small dialog, in it you will select the top most `+` button in the top panel.
+
+<img width="312" alt="Screenshot 2025-04-26 at 18 30 15" src="https://github.com/user-attachments/assets/841452a3-cacf-48fb-b8a5-284144c791b5" />
+
+Write the name of the annotation we want, in this case is `Subscribe`, it will show up in the list of possible choices, select it and click `Ok`. Now click `Ok` in the dialog to finish the addition of this annotation to it, and then click `Apply` in the Settings dialog and close it by clicking `Ok`
+
+<img width="537" alt="Screenshot 2025-04-26 at 18 30 22" src="https://github.com/user-attachments/assets/c82fa69b-e1c1-496a-98e0-10e3aa56e32a" />
+
+<img width="312" alt="Screenshot 2025-04-26 at 18 30 28" src="https://github.com/user-attachments/assets/418994d2-046c-481a-bc9c-f94651b7c218" />
+
+<img width="574" alt="Screenshot 2025-04-26 at 18 30 44" src="https://github.com/user-attachments/assets/72887dd7-fb9d-4715-98fa-4005bca93e79" />
+
+
+Updated: 2025-04-26 - Scoppio
