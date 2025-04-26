@@ -135,7 +135,7 @@ Note: Warnings are to be expected but so long as no errors show up, things are f
 
 <img width="575" title="Where to find the testAll Command" src="https://github.com/user-attachments/assets/98f4577f-3c19-4e81-bd30-09f519694e05" />
 
-### Step 7: MekHQ Inspection
+## Step 7: MekHQ Inspection
 
 MekHQ makes use of some amount of runtime and reflection code use, to make sure that methods that are used show as being in use we have to teach IntelliJ inspection module to understand the custom annotations we have.
 
