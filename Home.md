@@ -77,7 +77,7 @@
 * [[MegaMek Coding Style Guide]]
 * [[Working With Gradle]]
 * [[Adding Language Support to MegaMek]]
-* [[Development Mailing List]]
+
 * [[Nightly Builds]]
 
 ## Setting up Development Environments
@@ -104,5 +104,6 @@
 * [[HowTo: Eclipse EGit and the Projects]]
 * [[How do I add Sprites to Custom Units (Depreciated after 0.49.19)]]
 * [[How do I add Quirks to Customs Units (Depreciated)]]
-* [[Setting Up Multiple Interdependent Projects in IntelliJ IDEA]]
+* [[Setting Up Multiple Interdependent Projects in IntelliJ IDEA (Deprecated)]]
+* [[Development Mailing List (Deprecated)]]
 * *(Any other deprecated entries)*
