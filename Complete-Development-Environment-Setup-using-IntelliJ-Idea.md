@@ -4,15 +4,15 @@ This goes over a complete development environment setup for MegaMek, MegaMekLab,
 
 ## Table of Contents
 
-1. Download and Install IntelliJ IDEA
-2. Create Accounts and Account Setup
-3. Git Configuration
-4. Initialize Git Repositories
-5. Download Reference Copies (Recommended)
-6. Setup IDEA
-7. MekHQ Inspection
+1. [Download and Install IntelliJ IDEA](#step-1-download-and-install-intellij-idea)
+2. [Create Accounts and Account Setup](#step-2-create-accounts-and-account-setup)
+3. [Git Configuration](#step-3-git-configuration)
+4. [Initialize Git Repositories](#step-4-clone-and-setup-local-copies)
+5. [Download Reference Copies (Recommended)](#step-5-download-reference-copies-recommended)
+6. [Setup IDEA](#step-6-setup-idea)
+7. [MekHQ Inspection](#step-7-mekhq-inspection)
 
-## Step 1: Download and Install IntelliJ IDEA
+## [[Step 1: Download and Install IntelliJ IDEA]]
 
 This is currently the preferred IDE for development and the one we'll be going over. We are looking at getting instructions for Eclipse and VS Code as well but will take time. There are certain features of IDEA that make it ideal to ensure compliance with our Coding Style configuration.
 
@@ -24,7 +24,7 @@ On Windows, there are a few changes that we recommend during installation that y
 
 For Windows users, go ahead and restart. It'll help prevent potential problems later. For all other platforms, carry on.
 
-## Step 2: Create Accounts and Account Setup
+## [[Step 2: Create Accounts and Account Setup]]
 
 You're here on GitHub so, if you haven't already, make a GitHub account and create a fork of the three repositories into your account. This can be done by navigating to each one and clicking the `Fork` button in the top right of the page. Process should be near instant.
 
@@ -32,7 +32,7 @@ The three repositories are at [MegaMek](https://github.com/MegaMek/megamek), [Me
 
 Be sure to also join our [Discord](https://discord.gg/XM54YH9396) so you can converse with the rest of the development team and get any additional help along the way as well as get early insights into what is being worked on.
 
-## Step 3: Git Configuration
+## [[Step 3: Git Configuration]]
 
 The follow steps are recommended and may later be enforced. Need to configure Git with your name (can be your user name or actual name, something we can use to identify you in essence) and an email address that is verified by GitHub. These two things allows Git to show that they are verified commits by you.
 
@@ -43,7 +43,7 @@ git config --global user.email johndoe@example.com
 
 As an added step, we encourage you to also Sign your commits. This is an extra step that ensures the commits you make really are coming from you as only you'll have the key for it. The instructions for that can be [found here](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
 
-## Step 4: Clone and setup local copies
+## [[Step 4: Clone and setup local copies]]
 
 Setup a folder somewhere on your computer to hold your development work. On macOS, if you create a `~/Developer` account you'll get a special icon for it. We suggest a similar path for Linux users as well to keep it in your home folder.
 
@@ -102,7 +102,7 @@ git pull upstream master
 git push
 ```
 
-## Step 5: Download Reference Copies (Recommended)
+## [[Step 5: Download Reference Copies (Recommended)]]
 
 Go to [here](https://megamek.org/downloads.html) and download the latest released version of the MekHQ bundle. These allow one to refer to the previous behavior while coding, and are great for keeping ones test campaign files in. For easier references, it is advisable to store them within the same parent `MegaMek` folder.
 
@@ -135,7 +135,7 @@ Note: Warnings are to be expected but so long as no errors show up, things are f
 
 <img width="575" title="Where to find the testAll Command" src="https://github.com/user-attachments/assets/98f4577f-3c19-4e81-bd30-09f519694e05" />
 
-### MekHQ Inspection
+### [[Step 7: MekHQ Inspection]]
 
 MekHQ makes use of some amount of runtime and reflection code use, to make sure that methods that are used show as being in use we have to teach IntelliJ inspection module to understand the custom annotations we have.
 
