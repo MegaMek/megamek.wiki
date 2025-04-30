@@ -86,6 +86,7 @@
 
 ## Contribution Guidelines
 * [[Commit Procedures]]
+* [[Release Notes and History.txt Process]]
 * [[Creating a Pull Request (PR) as an Outside Contributor]]
 
 ## Testing
