@@ -45,9 +45,12 @@ This approach:
 - Provides direct links to full changelogs comparing versions
 - Assists with addressing pending issues and tracking changes
 
-## Required Commit Message Formatting
+## Required Commit Message (The PR Title) Formatting
 
 To make this process work effectively, **all commit messages must use specific formatting**:
+As an example:
+![image](https://github.com/user-attachments/assets/9bd4e628-324d-402e-a8e3-28fcfafffc0f)
+
 
 ### For bug fixes:
 Start with the word "Fix" followed by a clear description
