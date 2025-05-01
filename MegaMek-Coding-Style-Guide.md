@@ -138,3 +138,36 @@ All public or protected methods and classes should be documented with a JavaDoc 
 
 ## Annotations
 When overriding an inherited method, the @Override annotation should always be used.
+
+# Deleting and Deprecating Code
+## General Rule
+As a general rule, anything that is `public` is open to use, and once you publish a public API (or ABI) then its out there for the world to consume, other people may fork the project and use it for their own needs, so anything you delete may inadvertently break code on other peoples projects, so as a matter of courtesy we don't outright delete public methods, functions or classes, instead we annotate them with the Deprecated annotation.
+
+```Java
+@Deprecated(since="{SEMVER}", forRemoval=true)
+```
+
+The `since` will receive the semantic version of the current nightly builds, so if you are deprecating a class or method and the current version of the nightly builds is `0.50.06` then thats the value you are going to hard code in there. We always add the `forRemoval=true` to communicate to everyone that this method is going to be removed in a future release.
+
+Every deprecated class or method is deleted in the next release cycle.
+
+## After deprecating code
+
+After you deprecate something you must make sure that it is not used anymore, you can't mark a piece of code as deprecated just because you dislike it, you need to offer an alternative to it, this alternative needs to serve the function the previous code was serving, and it must most of the time work as a *in-place replacement*, with little to no extra work required.
+
+## When not to deprecate code
+You can add the deprecated annotation to anything you want, variables, methods, enums, static functions, constructors, classes, interfaces, however only those that are not private are required to have the annotation. Private methods can only be used outside the class if you runtime editing of classes, javacode edits on classes at runtime or reflection access with access editing, and adding the annotation in there would not help anyone.
+
+# Logging
+
+## Properly using the different log levels
+
+This is not a policy, but a suggestion how one of the developers personally uses the different log levels:
+- **Special rule**: Don't add logs inside of loops/for-each, it can generate an obscene amount of log that generates barely any kind of value.
+- **Formatting**: Logger is static so it should be called `LOGGER` in every place it's used. And when passing arguments to the log you should prefer to use the one which uses templated messages, e.g.: `LOGGER.debug("Loaded {} with crew {}", entity, entity.getCrew());`.
+- **Fatal**: The application died, this will dump EVERYTHING that is possible to dump of the context so it can be fixed IMMEDIATELY
+- **Error**: Something unexpected happened, it is possible for it to happen but it should never happen, it has to be fixed and the error message should have enough information to make it possible to fix the problem, it is usually a blocker or will impact some functionality. Usually an error will be in places where you want to intercept an explicit exception like an IOError, etc, but maybe you dont have anyway of dealing with it because that is required to work otherwise the code can't function.
+- **Warning**: Something wrong happened, maybe it could not load something it expected to be there. It's clearly problematic but it can be fixed and won't require engineering time to fix code, its usually wrong data or wrong config files, missing text on locales/i18n, etc. This should always contain the information necessary to guide the person to fix the error, like a wrongly configured planet file or academy file, an MTF or BLK file that has some error, a unit that doesnt pass validation, etc. Strive to make the warning have the information in there, so an experient user could fix the problem without outside help.
+- **Info**: Simply put, its information, it will say what is happening at a speed that makes sense and in a frequency that won't necessarily cause problems to performance. It should be present in places that make sense in a "flow" to say what is happening, for example saying that you are saving, saying that the save was a success, saying that it is going to load the cache or clear the cache, things that usually are "big" and give an overall idea of what is happening and where, but it should not be at places that will create one entry per second, or hundreds of entries per second. Remember that the info log is logged in the release too, so we should not endup with anything that could potentially generate gigabytes of log for players.
+- **Debug**: Debug logs will impact performance, it has the parameters that were used to call functions, it has the internal state of objects, it tells you what is going to happen and what happened, but you don't use logs inside loops, ever. If you need to workout what is happening in a loop you are entitled to make special considerations to it, like marking the number of iterations, give an aggregate information before the loop starts and another after it ends, add special handlers, etc.
+- **Trace**: Use it to mark where the code is passing through, it will basically print the places the code or data is touching while the log level is trace. It should be used only as a last resort as it will punish you with the worst performance ever, and it is allowed to generate enormous amounts of logs. It should not contain anything that will take alot of time to run, no calls, not parsing data, traces are most successful when they only have simple messages with some string format arguments. It can be used inside loops and other places where logs are not advised.
