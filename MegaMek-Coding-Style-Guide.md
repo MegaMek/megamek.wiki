@@ -147,7 +147,7 @@ As a general rule, anything that is `public` is open to use, and once you publis
 @Deprecated(since="{SEMVER}", forRemoval=true)
 ```
 
-The `since` will receive the semantic version of the current nightly builds, so if you are deprecating a class or method and the current version of the nightly builds is `0.50.06` then thats the value you are going to hard code in there. We always add the `forRemoval=true` to communicate to everyone that this method is going to be removed in a future release.
+The `since` will receive the semantic version of the current nightly builds, so if you are deprecating a class or method and the current version of the nightly builds is going to be hard coded in there (EXAMPLE CODE WITH EXAMPLE VERSION: `@Deprecated(since="0.50.06", forRemoval=true)`). We always add the `forRemoval=true` to communicate to everyone that this method is going to be removed in a future release.
 
 Every deprecated class or method is deleted in the next release cycle.
 
