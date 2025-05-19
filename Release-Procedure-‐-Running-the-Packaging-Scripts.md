@@ -6,6 +6,7 @@ The procedure for generating a release is nearly the same for each project.
 3. Add the release name in the format: `vX.XX.XX-Development`.
 4. Click the 'Generate Release Notes' button to automatically generate the list of changes.
    ![Generate Release Notes](https://github.com/user-attachments/assets/9f845189-054e-41ce-a312-8ad0f63ab5cc)
+5. Copy the Generated release notes to the History.txt files. Clean up entries as required
 ### 2. Clean All Build Artifacts
 1. From the Gradle menu in IntelliJ IDEA, navigate to `MekHQ -> Tasks -> build -> CleanAll`.
 
