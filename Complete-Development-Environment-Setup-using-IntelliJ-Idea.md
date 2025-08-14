@@ -26,9 +26,9 @@ For Windows users, go ahead and restart. It'll help prevent potential problems l
 
 ## Step 2: Create Accounts and Account Setup
 
-You're here on GitHub so, if you haven't already, make a GitHub account and create a fork of the three repositories into your account. This can be done by navigating to each one and clicking the `Fork` button in the top right of the page. Process should be near instant.
+You're here on GitHub so, if you haven't already, make a GitHub account and create a fork of the four repositories into your account. This can be done by navigating to each one and clicking the `Fork` button in the top right of the page. Process should be near instant.
 
-The three repositories are at [MegaMek](https://github.com/MegaMek/megamek), [MegaMekLab](https://github.com/MegaMek/megameklab), and [MekHQ](https://github.com/MegaMek/mekhq) respectfully.
+The four repositories are at [MegaMek](https://github.com/MegaMek/megamek), [MegaMekLab](https://github.com/MegaMek/megameklab), [MekHQ](https://github.com/MegaMek/mekhq), and [MM Data](https://github.com/MegaMek/mm-data) respectfully.
 
 Be sure to also join our [Discord](https://discord.gg/XM54YH9396) so you can converse with the rest of the development team and get any additional help along the way as well as get early insights into what is being worked on.
 
