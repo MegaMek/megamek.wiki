@@ -49,14 +49,15 @@ Setup a folder somewhere on your computer to hold your development work. On macO
 
 For Windows users, make sure that where you put the folder is NOT managed by OneDrive as it WILL mess things up. We'd suggest at `C:\Developer`.
 
-Inside of this `Developer` folder, create a folder called `MegaMek` to store the three repositories. Whether you wish to contribute to all three or not, we strongly urge you to clone all three as changes in MegaMek or MegaMekLab CAN impact MekHQ and MegaMekLab, and to compile MekHQ you also need MegaMek and MegaMekLab.
+Inside of this `Developer` folder, create a folder called `MegaMek` to store the four repositories. Whether you wish to contribute to all four or not, we strongly urge you to clone all four as changes in MegaMek or MegaMekLab CAN impact MekHQ and MegaMekLab, changes in MM-Data will impact the other three, and to compile MekHQ you also need MegaMek, MegaMekLab, and MM-Data.
 
-Inside this `MegaMek` folder, clone the three repositories. If you're using a Git GUI, follow their instructions on how to do that. From a terminal window however, enter the following commands:
+Inside this `MegaMek` folder, clone the four repositories. If you're using a Git GUI, follow their instructions on how to do that. From a terminal window however, enter the following commands:
 
 ```bash
 git clone https://github.com/JohnDoe/megamek
 git clone https://github.com/JohnDoe/megameklab
 git clone https://github.com/JohnDoe/mekhq
+git clone https://github.com/JohnDoe/mm-data
 ```
 
 An optional step that will make updating the repositories easier is to run the following commands which configures the main repositories as upstreams to yours.
@@ -65,17 +66,22 @@ An optional step that will make updating the repositories easier is to run the f
 cd megamek
 git remote add upstream https://github.com/MegaMek/megamek
 git fetch --all
-git pull upstream master
+git pull upstream main
 git push
 cd ../megameklab
 git remote add upstream https://github.com/MegaMek/megameklab
 git fetch --all
-git pull upstream master
+git pull upstream main
 git push
 cd ../mekhq
 git remote add upstream https://github.com/MegaMek/mekhq
 git fetch --all
-git pull upstream master
+git pull upstream main
+git push
+cd ../mm-data
+git remote add upstream https://github.com/MegaMek/mm-data
+git fetch --all
+git pull upstream main
 git push
 ```
 
@@ -87,18 +93,23 @@ Before starting work on a new branch, it is advised you update all to the latest
 
 ```bash
 cd megamek
-git switch master
-git pull upstream master
+git switch main
+git pull upstream main
 git push
 
 cd ../megameklab
-git switch master
-git pull upstream master
+git switch main
+git pull upstream main
 git push
 
 cd ../mekhq
-git switch master
-git pull upstream master
+git switch main
+git pull upstream main
+git push
+
+cd ../mm-data
+git switch main
+git pull upstream main
 git push
 ```
 
@@ -116,7 +127,7 @@ Click on `Open` and navigate to where you cloned the repositories and open up `M
 
 <img width="302" title="Maven or Gradle" src="https://github.com/user-attachments/assets/7250ad40-5494-4338-84c6-8d09d3333949" />
 
-Give it a few minutes to do what it needs to do. It'll import MekHQ, MegaMekLab, and MegaMek for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
+Give it a few minutes to do what it needs to do. It'll import MekHQ, MegaMekLab, MegaMek, and MM Data for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
 
 Under IDEA Settings, the following two things need to be configured if they are different than shown. First is related to Imports:
 <img width="1511" title="Imports Configuration" src="https://github.com/user-attachments/assets/19b1d085-7e58-4577-81a9-f741a95bea2a" />
@@ -166,4 +177,4 @@ Write the name of the annotation we want, in this case is `Subscribe`, it will s
 <img width="574" alt="Screenshot 2025-04-26 at 18 30 44" src="https://github.com/user-attachments/assets/72887dd7-fb9d-4715-98fa-4005bca93e79" />
 
 
-Updated: 2025-04-26 - Scoppio
+Updated: 2025-08-14 - rjhancock
