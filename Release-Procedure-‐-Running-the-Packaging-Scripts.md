@@ -12,9 +12,12 @@ The procedure for generating a release is nearly the same for each project.
 
    ![CleanAll](https://github.com/user-attachments/assets/aa32ed64-95e5-43ee-835b-e17780e75c71)
 
+![CleanAll]<img width="432" height="633" alt="image" src="https://github.com/user-attachments/assets/85f79ddd-ee66-4bd3-a01d-17a90061bc56" />
+
+
 ### 3. Update Version Numbers for Release
 Update the version number in the following file:
-- `megamek/src/megamek/resources/Version.properties`
+- `megamek/resources/Version.properties`
 
 Also update the following history files:
 - **MegaMek:** `docs/history.txt`
