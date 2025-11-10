@@ -6,7 +6,7 @@
 * [[Milestone Releases]]
 * [[Unofficial or Non‐Canon Content Policy]]
 * [[I want to help]]
-* [[CASPAR TACTICAL EVOLUTION INITIATIVE]]
+
 
 # For Players
 ## Getting Started
@@ -107,4 +107,5 @@
 * [[How do I add Quirks to Customs Units (Depreciated)]]
 * [[Setting Up Multiple Interdependent Projects in IntelliJ IDEA (Deprecated)]]
 * [[Development Mailing List (Deprecated)]]
+* [[CASPAR TACTICAL EVOLUTION INITIATIVE]]
 * *(Any other deprecated entries)*
