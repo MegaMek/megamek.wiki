@@ -1,3 +1,6 @@
+### ON INDEFINITE HOLD
+
+
 ### CASPAR TACTICAL EVOLUTION INITIATIVE
 
 Field commanders: CASPAR is evolving by learning from real combat data. After promising tests against Princess, our system now refines its tactics using genuine game engagements—no outdated strategies here.
