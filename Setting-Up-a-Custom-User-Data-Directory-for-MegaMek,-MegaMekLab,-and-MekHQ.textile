@@ -32,7 +32,7 @@ To ensure that the custom user data directory functions correctly, maintain the 
 
 * *Fonts:* Place font files (e.g., @.ttf@) anywhere within the user directory.
 * *Units:* Store unit files (@.mtf@, @.blk@) anywhere in the user directory. 
-*Note:* Only custom units should be stored in the user directory to avoid duplicate entries in the mech selector if files are also present in the local directory.
+*Note:* Only custom units should be stored in the user directory to avoid duplicate entries in the mek selector if files are also present in the local directory.
 * *Images:* Place images in the following subdirectories:
 ** @data/images/camo/@ for camo images
 ** @data/images/portraits/@ for portrait images
@@ -65,7 +65,7 @@ D:/myMMStuff
     │   │   ├── portraits/
     │   │   │   └── minscandboo.png
     │   │   └── fluff/
-    │   │       ├── Mech/
+    │   │       ├── Mek/
     │   │       │   └── Atlas.png
     │   │       └── DropShip/
     │   │           └── Colossus.png
