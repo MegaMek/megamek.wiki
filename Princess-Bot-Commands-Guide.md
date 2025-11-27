@@ -1,10 +1,10 @@
-# Commands Panel Guide
+# Princess Bot Commands Guide
 
-The Bot Commands Panel allows players to issue orders and adjust behavior settings for bot-controlled forces during gameplay.
+The Princess Bot Commands system allows players to issue orders and adjust behavior settings for bot-controlled forces during gameplay. Commands can be issued via the GUI panel or chat.
 
 ---
 
-## Quick Reference
+## Quick Reference - Panel Buttons
 
 | Button | Function | Sub-options |
 |--------|----------|-------------|
@@ -33,7 +33,7 @@ Button -> Option -> Bot Name
 
 ---
 
-## Button Reference
+## Panel Button Reference
 
 ### Pause/Continue Game
 
@@ -179,36 +179,55 @@ For Priority Target and Ignore Target commands:
 
 ---
 
-## Usage Tips
+## Artillery Commands
 
-- Commands take effect immediately
-- Multiple commands can be combined (e.g., set Tight Formation + retreat North)
-- Each command requires selecting which bot receives the order
-- Buttons are disabled while in the game lobby; they become active once the game starts
+Control Princess bot off-board artillery using either the GUI panel or chat commands.
+
+### Fire Orders
+
+| Order | Chat Code | Description |
+|-------|-----------|-------------|
+| **Cease Fire** | `HALT` | Immediately stop all artillery fire |
+| **Free Fire** | `AUTO` | Return control to AI for automatic targeting |
+| **Adjust Fire** | `SINGLE` | One artillery unit fires a single ranging shot |
+| **Fire for Effect** | `VOLLEY` | All units fire once in coordinated salvo |
+| **Fixed Barrage** | `BARRAGE` | Sustained continuous fire until ordered to stop |
+
+### Ammunition Types
+
+| Ammo Type | Chat Code | Effect |
+|-----------|-----------|--------|
+| **Best Available** | `NONE` | AI selects optimal ammunition |
+| **Smoke Rounds** | `SMOKE` | Creates smoke cover, blocks line of sight |
+| **Flare Rounds** | `FLARE` | Illuminates area, reveals hidden units |
+| **Mine Rounds** | `MINE` | Plants Thunder mines, creates area denial |
+
+### Artillery Chat Command Syntax
+
+```
+BotName: ar : ORDER AMMO TARGETS
+```
+
+**Examples:**
+```
+Princess: ar : HALT
+Princess: ar : AUTO
+Princess: ar : SINGLE NONE 0815
+Princess: ar : VOLLEY SMOKE 0815-0816-0817
+Princess: ar : BARRAGE MINE 1201-1202-1203
+```
+
+### Target Hex Format
+
+- Single hex: `0815`
+- Multiple hexes (chat): `0815-0816-0817` (dash-separated)
+- Multiple hexes (GUI): `0815, 0816, 0817` (comma-separated)
 
 ---
 
-## Bot Parameters Explained
+## Chat Commands
 
-The maneuver presets adjust these underlying bot behavior values:
-
-| Parameter | Range | Description |
-|-----------|-------|-------------|
-| **Aggression** | 0-10 | How aggressively the bot engages enemies |
-| **Bravery** | 0-10 | Willingness to take risks and engage stronger opponents |
-| **Avoidance** | 0-10 | Priority on avoiding damage vs dealing damage |
-| **Herd Mentality** | 0-10 | How much units stick together as a group |
-| **Caution** | 0-10 | Concern for piloting skill rolls and fall risk |
-
-Higher values mean more of that behavior. For example:
-- Aggression=10 means maximum aggression
-- Avoidance=0 means no attempt to avoid damage
-
----
-
-## Additional Chat Commands
-
-Beyond the Bot Commands Panel buttons, Princess bots support additional commands via chat. These provide more advanced control options.
+Beyond the panel buttons, Princess bots support commands via chat for advanced control.
 
 ### Command Syntax
 
@@ -218,45 +237,16 @@ BotName: abbreviation : arguments
 
 **Example:** `Princess: ig : 5` (ignore unit ID 5)
 
-### Artillery Commands
-
-For off-board artillery control, see the dedicated **[Bot Artillery Control Guide](bot-artillery-tutorial.md)**.
-
-Artillery fire orders include:
-- **Cease Fire** (HALT) - Stop all artillery
-- **Free Fire** (AUTO) - Resume AI control
-- **Adjust Fire** (SINGLE) - Single ranging shot
-- **Fire for Effect** (VOLLEY) - All units fire once
-- **Fixed Barrage** (BARRAGE) - Sustained fire
-
-**Quick Example:**
-```
-Princess: ar : VOLLEY SMOKE 0815-0816-0817
-```
-
 ---
 
 ### Ignore Commands
 
 | Command | Abbreviation | Description | Example |
 |---------|--------------|-------------|---------|
+| Ignore Target | `ig` | Don't attack specific unit | `Princess: ig : 5` |
 | Ignore Player | `ip` | Ignore all units from a player | `Princess: ip : PlayerName` |
 | Ignore Turrets | `it` | Ignore all turrets | `Princess: it` |
 | Clear Ignored | `cl` | Reset ignore list | `Princess: cl` |
-
----
-
-### Waypoint Commands
-
-Control bot movement paths with waypoints.
-
-| Command | Abbreviation | Description | Example |
-|---------|--------------|-------------|---------|
-| Add Waypoint | `aw` | Add waypoint for unit | `Princess: aw : unitId hexX hexY` |
-| Remove Waypoint | `rw` | Remove waypoint | `Princess: rw : unitId hexX hexY` |
-| Clear Waypoints | `cw` | Clear unit's waypoints | `Princess: cw : unitId` |
-| Clear All Waypoints | `nw` | Clear all waypoints | `Princess: nw` |
-| Set Waypoints | `sw` | Set waypoints for unit | `Princess: sw : unitId hex1-hex2-hex3` |
 
 ---
 
@@ -265,7 +255,6 @@ Control bot movement paths with waypoints.
 | Command | Abbreviation | Description | Example |
 |---------|--------------|-------------|---------|
 | Priority Target | `pr` | Prioritize attacking unit | `Princess: pr : 5` |
-| Ignore Target | `ig` | Don't attack unit | `Princess: ig : 5` |
 | Target Ground | `ta` | Target hex for area fire | `Princess: ta : 0815` |
 | Blood Feud | `bf` | Mark player as dishonorable | `Princess: bf : PlayerID` |
 
@@ -294,12 +283,98 @@ Control bot movement paths with waypoints.
 
 ---
 
+### Waypoint Commands
+
+Control bot movement paths with waypoints.
+
+| Command | Abbreviation | Description | Example |
+|---------|--------------|-------------|---------|
+| Add Waypoint | `aw` | Add waypoint for unit | `Princess: aw : unitId hexX hexY` |
+| Remove Waypoint | `rw` | Remove waypoint | `Princess: rw : unitId hexX hexY` |
+| Clear Waypoints | `cw` | Clear unit's waypoints | `Princess: cw : unitId` |
+| Clear All Waypoints | `nw` | Clear all waypoints | `Princess: nw` |
+| Set Waypoints | `sw` | Set waypoints for unit | `Princess: sw : unitId hex1-hex2-hex3` |
+
+---
+
 ### Utility Commands
 
 | Command | Abbreviation | Description |
 |---------|--------------|-------------|
 | List Commands | `li` | Show all available commands |
 | Show Dishonored | `di` | Show blood feud list |
+
+---
+
+## Bot Parameters Explained
+
+The maneuver presets and behavior commands adjust these underlying values:
+
+| Parameter | Range | Description |
+|-----------|-------|-------------|
+| **Aggression** | 0-10 | How aggressively the bot engages enemies |
+| **Bravery** | 0-10 | Willingness to take risks and engage stronger opponents |
+| **Avoidance** | 0-10 | Priority on avoiding damage vs dealing damage |
+| **Herd Mentality** | 0-10 | How much units stick together as a group |
+| **Caution** | 0-10 | Concern for piloting skill rolls and fall risk |
+
+Higher values mean more of that behavior. For example:
+- Aggression=10 means maximum aggression
+- Avoidance=0 means no attempt to avoid damage
+
+---
+
+## Tactical Examples
+
+### Smoke Screen (Cover Advance)
+
+**Scenario:** Your units need to cross open ground under enemy observation.
+
+**Method:**
+```
+Princess: ar : VOLLEY SMOKE 0815-0816-0817-0818
+```
+
+**Result:** Simultaneous smoke deployment creates instant concealment corridor.
+
+---
+
+### Area Denial (Block Retreat)
+
+**Scenario:** Enemy units trying to flee toward board edge.
+
+**Method:**
+```
+Princess: ar : BARRAGE MINE 1201-1202-1203-1301-1302-1303
+```
+
+**Result:** Sustained bombardment blocks retreat path; mines create lasting hazard.
+
+---
+
+### Night Illumination
+
+**Scenario:** Night battle, need to reveal enemy positions.
+
+**Method:**
+```
+Princess: ar : BARRAGE FLARE 0920-0921-1020-1021
+```
+
+**Result:** Continuous illumination reveals hidden units, improves targeting.
+
+---
+
+### Emergency Stop
+
+**Scenario:** Friendly unit unexpectedly enters ongoing barrage zone.
+
+**Method:**
+```
+Princess: ar : HALT
+```
+
+**Result:** All artillery immediately ceases fire.
 
 ---
 
@@ -330,3 +405,33 @@ Control bot movement paths with waypoints.
 | `sh` | show-behavior | Show current settings |
 | `sw` | set-waypoints | Set unit waypoints |
 | `ta` | target | Target ground hex |
+
+---
+
+## Troubleshooting
+
+**Q: Buttons are grayed out**
+- Ensure you're not in lobby/setup phase (commands only work during gameplay)
+- Verify you have bot allies or are game master
+
+**Q: No artillery units fire after command**
+- Check if bot actually has off-board artillery units
+- Verify artillery hasn't been destroyed
+- Confirm bot is under your command (ally or GM control)
+
+**Q: Chat command doesn't work**
+- Verify exact syntax: `BotName: abbreviation : arguments`
+- Check bot name spelling (case-sensitive)
+- Ensure codes are correct case (artillery orders are uppercase: HALT, AUTO, etc.)
+- Targets must be dash-separated for chat (0815-0816 not 0815, 0816)
+
+---
+
+## Usage Tips
+
+- Commands take effect immediately
+- Multiple commands can be combined (e.g., set Tight Formation + retreat North)
+- Each command requires selecting which bot receives the order
+- Buttons are disabled while in the game lobby; they become active once the game starts
+- Always issue Cease Fire before repositioning friendly units near barrage zones
+- Use Free Fire after manual artillery missions to restore AI control
