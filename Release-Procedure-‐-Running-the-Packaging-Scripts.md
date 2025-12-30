@@ -26,7 +26,8 @@ Commit the changes with the message:
 **Development snapshot `<v0.XX.XX>`**
 
 ### 5. Build All Packages
-1. To build releases for all packages at once, run the `buildAllPackages` task in the Gradle menu under `Tasks -> Distribution -> MekHQ`.
+1. To build releases for all packages at once, run the `buildAllPackages` task in the Gradle menu under `MekHQ -> Tasks -> Distribution`.
+
    ![Build All Packages](https://github.com/user-attachments/assets/ae738477-8c9c-43aa-a585-cdcf7a60a102)
 2. The packages will be found in the `build/distributions` directory.
 ### 6. Test the Releases
