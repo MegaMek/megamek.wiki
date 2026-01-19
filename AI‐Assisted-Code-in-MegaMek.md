@@ -1,8 +1,4 @@
-# DRAFT NOT IN FORCE - NOVEMBER 21/2025
-
-
-
-# Proposed Guidelines for AI-Assisted Code in MegaMek
+# Guidelines for AI-Assisted Code in MegaMek
 
 ## Purpose
 
