@@ -8,14 +8,14 @@ These guidelines aim to establish responsible use of AI tools in MegaMek develop
 
 ### 1. Contributor Requirements
 
-**AI-assisted code may only be submitted by established project developers.**
+**AI-generated code may only be submitted by established project developers.**
 
 - Rationale: AI is prone to being "confidently wrong." Developors familiar with the codebase can recognize when AI suggestions are problematic. Outside contributors lack this context and won't catch AI making poor architectural decisions.
-- An "established developer" is someone who has demonstrated familiarity with the MegaMek codebase is an active member of the Dev team.
+- An "established developer" is someone who has demonstrated familiarity with the MegaMek codebase and is an active member of the Dev team.
 
 ### 2. Mandatory Disclosure
 
-**All AI-generated or AI-assisted code must be clearly labeled as such.**
+**All AI-generated or AI-assisted code must be clearly labeled as such. AI-assisted code is defined as any PR where a significant portion of code added comes from an AI source. As 'significant' is a loose term, the development team reserves the right to make judgment calls as needed.**
 
 - Label AI-assisted PRs in the title or description (e.g., "[AI-Assisted]")
 - All PR's will be labeled as AI Code
@@ -34,6 +34,7 @@ Appropriate uses:
 - Bug fixes for isolated, non-critical issues
 
 Inappropriate uses:
+- Art assets (unless ethically sourced, such as using a model trained only on licensed images - this must be demonstrable)
 - Core functionality (e.g., Princess, game engine fundamentals)
 - Complex bugs (e.g., race conditions, threading issues)
 - Major new features (e.g., A new bot, New Unit Type, or complex equipment)
@@ -53,7 +54,7 @@ Reviewers should specifically check for:
 - **Test coverage**: Are there comprehensive tests, not just happy-path scenarios?
 - **Maintainability**: Can a human developer understand and modify this code?
 
-At least one active developer must AI-assisted PRs.
+At least one active developer must approve AI-assisted PRs.
 
 ### 5. Author Accountability
 
