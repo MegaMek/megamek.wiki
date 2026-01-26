@@ -10,7 +10,7 @@ All source files must begin with a block comment that contains a copyright notic
 In the below example, replace all comments of `<Package Name>` with either MegaMek, MegaMekLab, or MekHQ.
 ```java
 /*
- * Copyright (C) 2025 The MegaMek Team. All Rights Reserved.
+ * Copyright (C) 2026 The MegaMek Team. All Rights Reserved.
  *
  * This file is part of <Package Name>.
  *
@@ -121,7 +121,7 @@ We strive to use modern Java code. Still, it is important to keep in mind that t
 - use descriptive names for variables and methods: `AmmoType ammoType` instead of `AmmoType at` (write code for humans, not computers)
 - use intermediate boolean variables for complex tests, or
 - factor out to methods. This can be very useful to hide streams
-- add javadoc comments to methods and classes; write the javadoc for those who do *not* already know what the method does and do *not* want to read the method's code
+- add JavaDoc comments to methods and classes; write the JavaDoc for those who do *not* already know what the method does, do *not* want to read the method's code, and for those who may never have written code before.
 
 ## Streams and Optional
 
@@ -147,7 +147,9 @@ As a general rule, anything that is `public` is open to use, and once you publis
 @Deprecated(since="{SEMVER}", forRemoval=true)
 ```
 
-The `since` will receive the semantic version of the current nightly builds, so if you are deprecating a class or method and the current version of the nightly builds is going to be hard coded in there (EXAMPLE CODE WITH EXAMPLE VERSION: `@Deprecated(since="0.50.06", forRemoval=true)`). We always add the `forRemoval=true` to communicate to everyone that this method is going to be removed in a future release.
+The `since` will receive the semantic version of the current nightly builds, so if you are deprecating a class or method and the current version of the nightly builds is going to be hard coded in there (EXAMPLE CODE WITH EXAMPLE VERSION: `@Deprecated(since="0.50.11", forRemoval=true)`).
+
+Once a method or class has been marked Deprecated, start work to remove the dependency upon it from the rest of the code base. Once all instances have been removed, add the `forRemoval=true` to communicate to everyone that this method is going to be removed in a future release.
 
 Every deprecated class or method is deleted in the next release cycle.
 
