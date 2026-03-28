@@ -13,8 +13,10 @@ The procedure for generating a release is nearly the same for each project.
 ![CleanAll]<img width="432" height="633" alt="image" src="https://github.com/user-attachments/assets/85f79ddd-ee66-4bd3-a01d-17a90061bc56" />
 
 ### 3. Update Version Numbers for Release
-Update the version number in the following file:
-- `megamek/resources/Version.properties`
+- Confirm the version numbers are accurate in the version.properties. We only need to change the version number at the end. 
+
+### Was the last release confirmed as a Milestone?
+- If so please update mmconf/milestoneReleases.yml
 
 Also update the following history files:
 - **MegaMek:** `docs/history.txt`
