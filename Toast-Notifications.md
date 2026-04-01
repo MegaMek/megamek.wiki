@@ -2,6 +2,9 @@
 
 Toast notifications are non-blocking, transient messages that appear at the top-center of the board view during gameplay. They replace modal `doAlertDialog` calls for feedback that doesn't require player input.
 
+<img width="713" height="619" alt="Screenshot 2026-04-01 111812" src="https://github.com/user-attachments/assets/a667e002-8b7c-4f7b-be7c-69b060423eb1" />
+
+
 ## Quick Start
 
 ```java
