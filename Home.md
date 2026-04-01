@@ -78,6 +78,7 @@
 * [[MegaMek Coding Style Guide]]
 * [[Working With Gradle]]
 * [[Adding Language Support to MegaMek]]
+* [[Toast Notifications]]
 
 * [[Nightly Builds]]
 
