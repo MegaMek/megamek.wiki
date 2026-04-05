@@ -6,7 +6,7 @@
 * [[Milestone Releases]]
 * [[Unofficial or Non‐Canon Content Policy]]
 * [[I want to help]]
-* [[AI‐Assisted Code in MegaMek]]
+* [[[AI‐Assisted Code in MegaMek]]
 
 
 # For Players
