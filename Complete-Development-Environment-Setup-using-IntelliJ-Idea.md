@@ -123,14 +123,18 @@ Load up IDEA and go through the initial Welcome screens. You'll eventually get t
 
 <img width="1000" title="IDEA Open Dialog" src="https://github.com/user-attachments/assets/b321fe36-fdef-4c14-a168-7d0d4d22e703" />
 
-Click on `Open` and navigate to where you cloned the repositories and open up `MekHQ`. You'll get a popup talking about project configurations, select `Gradle Project`.
+In IntelliJ IDEA 2026.1 and later, you may see the following dialog. It is your choice for whether you trust all of the MM core projects or not, but be warned that you may not be able to run the various Gradle commands if you don't.
+
+<img width="653" height="212" alt="IntelliJ Trust Code Dialog" src="https://github.com/user-attachments/assets/82a99a18-687a-47ef-99ab-92ed1c96f554" />
+
+Click on `Open` and navigate to where you cloned the repositories and open up `MekHQ`. You'll might a popup talking about project configurations, select `Gradle Project`.
 
 <img width="302" title="Maven or Gradle" src="https://github.com/user-attachments/assets/7250ad40-5494-4338-84c6-8d09d3333949" />
 
-Give it a few minutes to do what it needs to do. It'll import MekHQ, MegaMekLab, MegaMek, and MM Data for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
+Give it a few minutes to do what it needs to do. You'll see the progress reported in the bottom right of the window. It'll import MekHQ, MegaMekLab, MegaMek, and MM Data for you automatically. Need to make 2 additional changes to ensure you stick closely with our Style Guide. We use an EditorConfig file to enforce most of the settings and this will change from time to time as the Development team tweaks it. Good news is IDEA helps with this by reading in the file for you automatically and will enforce them over local settings.
 
 Under IDEA Settings, the following two things need to be configured if they are different than shown. First is related to Imports:
-<img width="1511" title="Imports Configuration" src="https://github.com/user-attachments/assets/19b1d085-7e58-4577-81a9-f741a95bea2a" />
+<img width="1237" height="848" alt="Imports Configuration" src="https://github.com/user-attachments/assets/93be81c5-bb44-4a64-97d7-b6269c69b335" />
 
 And the other for Actions on Save:
 
@@ -177,4 +181,4 @@ Write the name of the annotation we want, in this case is `Subscribe`, it will s
 <img width="574" alt="Screenshot 2025-04-26 at 18 30 44" src="https://github.com/user-attachments/assets/72887dd7-fb9d-4715-98fa-4005bca93e79" />
 
 
-Updated: 2025-08-14 - rjhancock
+Updated: 2026-04-19 - rjhancock
