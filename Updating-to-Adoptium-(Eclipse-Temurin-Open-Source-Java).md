@@ -1,41 +1,49 @@
-First, We must specify two things:
-Today's date is **31-May-2024**, and [our current supported Java version(s) are specified here](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
+# Updating to Adoptium (Eclipse Temurin Open Source Java)
 
-## Our current recommended version of Java is:
+**Last updated:** May 2026  
+**See also:** [Java and MegaMek](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek) for the full version compatibility matrix.
 
-***    
+---
 
-# Eclipse Temurin Java 17 - LTS    <img src="https://github.com/user-attachments/assets/18918249-5b4b-4d32-99f6-9cd617283194" height="100">    
+## Our Current Recommended Version
 
-***
+# Eclipse Temurin Java 21 - LTS
 
-This guide is written to assist you in switching to the recommended version when using Adoptium. Adoptium offers a free, open-source alternative to Oracle Java, focusing on community collaboration and vendor neutrality. In contrast, Oracle Java provides enterprise-level support and proprietary features at a cost.
+---
 
-**Why use Eclipse Temurin by Adoptium over Oracle, especially for a community open-source project like MegaMek?**
+This guide walks you through installing Eclipse Temurin, the recommended Java distribution for MegaMek, MegaMekLab, and MekHQ.
 
-Adoptium is ideal for community open-source projects like MegaMek because it:
-- Is free to use, eliminating licensing costs.
-- Is open-source, allowing the community to inspect, modify, and contribute to the code.
-- Ensures vendor neutrality, preventing vendor lock-in and fostering a diverse, collaborative development environment.
-- Offers high-quality, compatible Java runtimes maintained by a global community.
+## A Quick Clarification: Adoptium Temurin IS Java
 
-***
+Temurin is the free, open-source build of Java maintained by the Eclipse Foundation — the same OpenJDK source code as Oracle's commercial distribution, just without the licensing strings attached. When this guide says "install Java," we mean Temurin.
 
-As of the date above we are recommending player use the 0.49.19.1-MILESTONE release with Java 17. But the Table is designed to help players determine the best Java for the version of the program they are using. 
+**Why use Temurin over Oracle Java for a community open-source project like MegaMek?**
 
-| Program Version                      | Minimum Java Version Required     | Java Version Recommended | Recommendation     |                                
-|------------------------------|------------------------------|--------------------------|----------------------------------------------------------|
-| **0.49.7-MILESTONE**         | **Java 11**          | **Java 11**                      | Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) and **Java 17**|
-| **0.49.11-Development or later**      | **Java 11** | **Java 17**              | Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) and **Java 17**|
-| **0.49.19.1-MILESTONE**      | **Java 11**    | **Java 17**              | Current Recommended Version. Ensure you're running **Java 17**                                          |
-| **0.48.0-Stable**              | **Java 8**     | **Java 17**              | No longer supported. Upgrade to [**0.49.19.1-MILESTONE**](https://megamek.org/downloads.html) |
-| **0.50.0-Development**|**Java 17** |  **Java 17**              |In Progress |
+- **Free to use** — no licensing costs
+- **Open source** — the community can inspect, modify, and contribute to the code
+- **Vendor neutral** — no lock-in, no surprise license changes
+- **Reliable** — high-quality Java runtimes maintained by a global community
 
+---
 
-Please note the Adoptium links default to 64 Bit, Java 17 JRE.  If you make changes to the default choices its the players responsibility to understand what they are choosing. Our standard answer will always be to follow the install steps outlined below. 
-***
+## Which Version Should I Install?
 
-## INSTALLATION: The Steps below need to be followed **EXACTLY!**
+| MegaMek Version | Required Java |
+| --- | --- |
+| **0.50.x** (current Milestone) | Java 17 LTS or newer (Java 21 LTS recommended) |
+| **0.51.0+** (next major) | Java 21 LTS |
+
+**Recommendation:** If your system supports it, install **Java 21 LTS**. It runs everything current and you'll be ready the moment 0.51.0 drops.
+
+**32-bit Windows users:** You can't use Java 21 — it dropped 32-bit support entirely. Stay on Java 17 LTS, and note that you'll be limited to the 0.50.x line once 0.51.0 ships.
+
+**Java 25:** Not officially supported yet. We're actively testing it. Stick with Java 21 LTS for now.
+
+For more detail on version compatibility, see [Java and MegaMek](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek).
+
+---
+
+## INSTALLATION: The Steps Below Need to Be Followed **EXACTLY!**
 
 ***
 
@@ -79,7 +87,7 @@ This video covers the installation process for both MegaMek and Java, providing 
 7. **Check for Leftover Files** (Optional):
    - After uninstalling, you can manually check your system for any leftover Java folders or files, often found in locations like `C:\Program Files\Java` or `C:\Program Files (x86)\Java`. Delete these folders if you no longer need them.
 
-9. Reboot after the Uninstall.
+8. Reboot after the Uninstall.
 
 
 #### Uninstalling Java on macOS
@@ -111,17 +119,19 @@ By following these steps, you can uninstall Java from your operating system.
 ***
 
 3. **Go to:**
-## [Eclipse Temurin™ Latest Releases:](https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=17&os=any)
+## 
+<img width="1432" height="844" alt="image" src="https://github.com/user-attachments/assets/5b346793-e423-4995-8b6a-fc3a4873f08b" />
 
-The link above is preset to pick the 64 bit JRE (what is needed for play) and **Java 17** which we are now recommending as the preferred Java version.
+
+The link above is preset to pick the 64 bit JRE (what is needed for play) and **Java 21 LTS**, the recommended Java version.
+
+> **32-bit Windows users:** Use [this Java 17 link instead](https://adoptium.net/temurin/releases/?arch=x86&package=jre&version=17&os=windows). Java 21 has no 32-bit build.
 
 You will need to use the dropdown highlighted in Yellow to choose your Operating System. We recommend leaving the other fields preselected unless you have specific needs.
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/f63b8814-551f-4fba-8143-e2a3e4231eaf)
-
 4. **Download for Your OS**: Select and download the version appropriate for your operating system.
 
-![image](https://github.com/MegaMek/megamek/assets/13752452/a3fdca5a-07cd-436e-b6bd-cb88e93c7cc5)
+<img width="1226" height="765" alt="image" src="https://github.com/user-attachments/assets/06cfa760-3145-4b48-88ca-b773c432f5e7" />
 
 Windows shown as an example. MSI is the installer file, don't grab the zip as the files manually installed and is NOT an installer.
 
@@ -161,81 +171,54 @@ When done, it should look like this (Note the Red X in the first Pics are change
 
 ***
 
-If this doesn't work, return to step 1, and redo all steps and double check STEP 6! 
+If something doesn't work, return to Step 1, redo all the steps, and double-check **Step 6** in particular. That's where most installations go sideways.
 
 You should now have the recommended Java version installed.
 
-***
+---
+
 ## TROUBLESHOOTING AND TESTING
-***
-For detailed help you'll need to join [our Discord](https://discord.gg/megamek). Before you do having these tests run will help us out. 
 
-## Checking the Java Version via Command Line on Windows, Mac, and Linux
+For detailed help, [join our Discord](https://discord.gg/megamek). Before you do, running these tests will help us diagnose your issue faster.
 
-***
-### Windows 10 and 11
+### Checking Your Installed Java Version
 
-To check the installed Java version on Windows 10 or 11, you can use the Command Prompt. Follow these steps:
+For the full guide, see: **[How to Check the Installed Java Version](https://github.com/MegaMek/megamek/wiki/How-to-Check-the-Installed-Java-Version)**.
 
-1. **Open Command Prompt:**
-   - Press `Windows + R` to open the Run dialog box.
-   - Type `cmd` and press `Enter`, or click `OK`.
+Quick reference:
 
-2. **Check the Java Version:**
-   - In the Command Prompt window, type the following command and press `Enter`:
-     ```sh
-     java -version
-     ```
-   - This command will display the currently installed Java version.
+#### Windows 10 and 11
 
-3. **Verify JAVA_HOME:**
-   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
-     ```sh
-     echo %JAVA_HOME%
-     ```
-   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
+1. Press `Windows + R`, type `cmd`, press `Enter`.
+2. Run:
+```
+   java -version
+```
+3. Verify `JAVA_HOME` is set:
+```
+   echo %JAVA_HOME%
+```
 
-***
-### Mac
+#### Mac
 
-To check the installed Java version on a Mac, you can use the Terminal. Follow these steps:
+1. Open Terminal (`Command + Space`, type `Terminal`, press `Enter`).
+2. Run:
+```
+   java -version
+```
+3. Verify `JAVA_HOME` is set:
+```
+   echo $JAVA_HOME
+```
 
-1. **Open Terminal:**
-   - Press `Command + Space` to open Spotlight Search.
-   - Type `Terminal` and press `Enter`.
+#### Linux
 
-2. **Check the Java Version:**
-   - In the Terminal window, type the following command and press `Enter`:
-     ```sh
-     java -version
-     ```
-   - This command will display the currently installed Java version.
-
-3. **Verify JAVA_HOME:**
-   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
-     ```sh
-     echo $JAVA_HOME
-     ```
-   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
-
-***
-### Linux
-
-To check the installed Java version on a Linux system, you can use the Terminal. Follow these steps:
-
-1. **Open Terminal:**
-   - This can usually be done by pressing `Ctrl + Alt + T` or by searching for `Terminal` in your applications menu.
-
-2. **Check the Java Version:**
-   - In the Terminal window, type the following command and press `Enter`:
-     ```sh
-     java -version
-     ```
-   - This command will display the currently installed Java version.
-
-3. **Verify JAVA_HOME:**
-   - To check if the `JAVA_HOME` environment variable is set, type the following command and press `Enter`:
-     ```sh
-     echo $JAVA_HOME
-     ```
-   - This command will display the path set for `JAVA_HOME`. If `JAVA_HOME` is not set, you will see an empty line or an error message.
+1. Open Terminal (`Ctrl + Alt + T` or via your applications menu).
+2. Run:
+```
+   java -version
+```
+3. Verify `JAVA_HOME` is set:
+```
+   echo $JAVA_HOME
+```
