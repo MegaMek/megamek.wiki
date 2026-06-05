@@ -120,7 +120,9 @@ By following these steps, you can uninstall Java from your operating system.
 
 3. **Go to:**
 
-[Java 21 link(https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=21&os=any&mode=filter)
+##
+
+# [Java 21 link](https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=21&os=any&mode=filter)
 
 ## 
 <img width="1432" height="844" alt="image" src="https://github.com/user-attachments/assets/5b346793-e423-4995-8b6a-fc3a4873f08b" />
