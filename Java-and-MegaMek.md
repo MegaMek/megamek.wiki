@@ -6,7 +6,7 @@
 
 - **0.50.x (current Milestone)** → requires Java 17 (LTS) or newer
 - **0.51.0 and later** → requires Java 21 (LTS)
-- **Recommended:** Install **[Java 21 LTS via Adoptium Temurin](https://adoptium.net/)**
+- **Recommended:** Install **[Java 21 LTS via Adoptium Temurin](https://adoptium.net/temurin/releases?version=21&os=any&arch=any)**
 
 ---
 
