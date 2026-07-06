@@ -25,11 +25,11 @@ Our recommended way of building custom units is with [[MegaMekLab](https://githu
 - Space Stations — Building and printing
 - ProtoMechs — Building and printing
 - Support Vehicles (standard support vehicles from Total Warfare/Tech Manual, except Airships, but including Rail) — Building
+- Handheld Weapons for Meks
 
 **Not yet supported (TBD):**
 
 - Support Vehicles from Tactical Operations (satellite, large naval, and airship)
-- Handheld Weapons for Meks
 - Mobile Structures
 
 ### A Note on Construction Rules
