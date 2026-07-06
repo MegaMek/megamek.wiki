@@ -23,6 +23,7 @@
 * [[MegaMek, 2d6, and the Art of Rolling the Dice Without Losing Your Mechs—or Your Mind]]
 * [[How to join and host a game of MegaMek]]
 * [[How do I print a MegaMek Map for Tabletop]]
+* [[Custom Units: Building and Storage Guide]]
 
 ### MegaMek In-game Mechanics
 * [[Plant Demolition Charges with Infantry]]
