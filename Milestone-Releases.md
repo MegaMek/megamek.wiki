@@ -29,7 +29,7 @@ It handles:
 
 * **Everything in one place:** MegaMek, MegaMekLab, MekHQ and MekBay.
 * **Multiple installations:** keep more than one copy of the suite side by side.
-* **Java:** the launcher installs Java for you, so no more manual Java setup.
+* **Java:** the launcher installers come with Java built in, so no more manual Java setup.
 * **One-click upgrades:** move to a new release with a single button press.
 * **Uninstalling old versions:** remove old installations with a click.
 * **Advanced settings:** available from the settings menu.

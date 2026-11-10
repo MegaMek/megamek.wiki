@@ -2,12 +2,12 @@
 
 **Last updated:** November 2026
 
-> **Using the MegaMek Launcher?** It installs Java for you, so you can skip this page. See [[Release Types: Core and Experimental|Milestone-Releases]]. This page is for anyone installing Java themselves.
+> **Using the MegaMek Launcher?** Its installers come with Java built in, so you can skip this page. See [[Release Types: Core and Experimental|Milestone-Releases]]. This page is for anyone installing Java themselves.
 
 ## TL;DR
 
-- **0.50.x** → requires Java 17 (LTS) or newer
-- **0.51.0 and later** → requires Java 21 (LTS)
+- **50.x** → requires Java 17 (LTS) or newer
+- **51.00 and later** → requires Java 21 (LTS)
 - **Recommended:** Use the MegaMek Launcher, or install **[Java 21 LTS via Adoptium Temurin](https://adoptium.net/temurin/releases?version=21&os=any&arch=any)** yourself
 
 ---
@@ -24,8 +24,8 @@ When this wiki says "install Java," we mean Temurin.
 
 | MegaMek Version | Required Java | Java Released | Adoptium Support Through |
 | --- | --- | --- | --- |
-| **0.50.x** | Java 17 (LTS) or newer | Sep 2021 | At least Oct 2027 |
-| **0.51.0+** (current) | Java 21 (LTS) | Sep 2023 | At least Oct 2029 |
+| **50.x** | Java 17 (LTS) or newer | Sep 2021 | At least Oct 2027 |
+| **51.00+** (current) | Java 21 (LTS) | Sep 2023 | At least Oct 2029 |
 
 ## Java 25
 
@@ -37,7 +37,7 @@ Java 25 LTS was released September 2025. We are **currently testing it** but it 
 
 32-bit Windows can only run Java 17 — Java 21 dropped 32-bit support entirely.
 
-**This means 32-bit Windows users are limited to the 0.50.x line.** 0.51.0 and later need Java 21. If you have the option to move to 64-bit Windows, this is a good time to plan that upgrade.
+**This means 32-bit Windows users are limited to the 50.x line.** 51.00 and later need Java 21. If you have the option to move to 64-bit Windows, this is a good time to plan that upgrade.
 
 ---
 
@@ -49,7 +49,7 @@ Not sure what's installed? See **[How to Check the Installed Java Version](https
 
 ## How to Install Java
 
-The MegaMek Launcher installs Java for you. To install it yourself, the current step-by-step installation guide (Windows + Mac, with screenshots) lives on the main MegaMek website:
+The MegaMek Launcher installers come with Java built in. To install Java yourself, the current step-by-step installation guide (Windows + Mac, with screenshots) lives on the main MegaMek website:
 
 → **[megamek.org Installation Guide](https://megamek.org/wiki/first_campaign_mhq_installation.html)**
 

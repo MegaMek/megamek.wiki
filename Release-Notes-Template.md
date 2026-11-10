@@ -24,20 +24,18 @@
 #### Improvements
 - [List of improvements specific to MekHQ]
 
-## Java 17 is _Required_ for all 0.50.x Releases
+## Java 21 is _Required_
 
-Starting with version 0.50.0-Development, Java 17 will be **REQUIRED** to play. We’ve updated our guide to [Updating to Adoptium (Eclipse Temurin Open Source Java)](https://github.com/MegaMek/megamek/wiki/Updating-to-Adoptium-(Eclipse-Temurin-Open-Source-Java)) with more detailed instructions.
+The MegaMek Launcher installers come with Java 21 built in, so launcher users don't need to install Java.
 
-It’s crucial to read the directions carefully, especially Step 6, which covers a recent change to the Adoptium installer. Make sure to select “Install for all users of this machine” in the Installation Scope.
-
-We will continue using Java 17 until Fall 2026. If you choose to use a Java version beyond 17, it isn’t officially supported, and our standard response for issues will be to revert to Java 17. We recommend upgrading to Java 17 before the new release; if you are running 0.49.12-Development or later, it will run on Java 17.
+If you download the archive yourself, you need **Java 21 LTS**. See [Java and MegaMek](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek) and our guide to [Updating to Adoptium (Eclipse Temurin Open Source Java)](https://github.com/MegaMek/megamek/wiki/Updating-to-Adoptium-(Eclipse-Temurin-Open-Source-Java)).
 
 ## A Few Reminders
 ### Release Types: Core and Experimental
 Starting with 51.01, Core and Experimental releases replace the Milestone system. Please see [this link](https://github.com/MegaMek/megamek/wiki/Milestone-Releases) for details.
 
-### Pre-Release Notes for 0.50.0-Development Cycle (August 25, 2024)
-This post covers some of the key changes that are happening as we go into the 0.50.xx-Development cycle. Read more [here](https://megamek.org/2024/08/25/Pre-Release-Notes-for-0.50.0-Development.html).
+### The MegaMek Launcher
+The launcher installs, updates and removes MegaMek, MegaMekLab and MekHQ for you. Read more in [Feature Highlight: The MegaMek Launcher](https://megamek.org/2026/11/02/Feature-Highlight-The-MegaMek-Launcher.html).
 
 ### State of the Universe (January 19, 2024)
 If you haven't given the [State of the Universe (read here if you missed it)](https://bg.battletech.com/forums/index.php?topic=83774.0) a read, please do. There's lots of information in there that is still recent and relevant.
@@ -59,19 +57,11 @@ We've added a customizable **User Data Directory** feature. This allows you to s
 
 ## Important: MekHQ Campaign Update Instructions
 
-It is critical to follow these steps to ensure the integrity of your MekHQ campaign when updating between versions. Failure to follow these steps can result in the corruption of your campaign file.
+It is critical to follow the update steps to ensure the integrity of your MekHQ campaign when updating between versions. Failure to follow them can result in the corruption of your campaign file.
 
-Treat each release as stand-alone; **Copy, never Move** your data forward from older versions. MekHQ is **NOT** backward compatible.
+**Always back up your campaign and custom files before updating.** MekHQ is **NOT** backward compatible, and the launcher can't roll back to an older version.
 
-1. Complete all ongoing contracts in your current campaign, save, and exit the program.
-2. **Make a backup of your campaign and custom files. This is a critical step to prevent data loss!**
-3. **DO NOT COPY** MegaMek saves or any preference file from a different version to avoid compatibility issues.
-4. Update MekHQ to the latest version. **NEVER** overwrite the existing folder; always keep each version in its own folder.
-5. In the new version, load your save file in MekHQ and advance the game by one day.
-6. Re-save any custom presets to ensure they are updated with the new version's settings.
-7. Exit MekHQ and restart the application to complete the update process.
-
-Following these steps will ensure that your campaign data initializes correctly and avoids potential issues. This process is essential for maintaining campaign stability.
+The steps differ for launcher and manual installs. Follow them here: [Moving MekHQ Campaign Files between versions](https://github.com/MegaMek/megamek/wiki/Moving-MekHQ-Campaign-Files-between-versions).
 
 ## Social Media
 
@@ -82,6 +72,8 @@ Join our [official MegaMek Discord](https://discord.gg/megamek), our primary com
 Interested in contributing? [Find out how here](https://megamek.org/wiki/I-want-to-help).
 
 ## Change Logs (Release Specific) and Download Links
+
+**Using the MegaMek Launcher?** Press **Update** on your installation to get this release. The links below are for manual downloads.
 
 ### MegaMek Change Log
 [Download](LINK TO RELEASE)

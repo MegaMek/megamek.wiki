@@ -1,3 +1,5 @@
+> **Using the MegaMek Launcher?** It downloads and unpacks each release for you, so you can skip this page. See [[Release Types: Core and Experimental|Milestone-Releases]]. This page is for anyone downloading the archive themselves.
+
 ### We've Transitioned to .tar.gz Files
 
 We've moved from using zip files to `.tar.gz` files for our downloads. This widely used archive format combines file packaging and compression, making it easier to manage the large number of files we have in the programs. Using `.tar.gz` provides an efficient way to package and compress files, reducing download sizes and simplifying distribution.

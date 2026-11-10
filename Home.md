@@ -11,6 +11,7 @@
 
 # For Players
 ## Getting Started
+* [[Installing with the MegaMek Launcher|Milestone-Releases]]
 * [[Java and MegaMek]]
 * [[Updating to Adoptium (Eclipse Temurin Open Source Java)]]
 * [[tar.gz and the MegaMek Suite]]
