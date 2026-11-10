@@ -81,8 +81,6 @@
 * [[Adding Language Support to MegaMek]]
 * [[Toast Notifications]]
 
-* [[Nightly Builds]]
-
 ## Setting up Development Environments
 * [[Complete Development Environment Setup using IntelliJ Idea]]
 * [[Importing Projects to Eclipse]]
@@ -104,6 +102,7 @@
 # Deprecated Content
 * [[Updating to Adoptium]]
 * [[Stable vs. Development (Deprecated)]]
+* [[Nightly Builds (Deprecated)|Nightly-Builds]]
 * [[Slow Unzipping or Errors Unzipping (Depreciated after version 0.50.0)]]
 * [[HowTo: Eclipse EGit and the Projects]]
 * [[How do I add Sprites to Custom Units (Depreciated after 0.49.19)]]

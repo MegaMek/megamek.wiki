@@ -1,6 +1,6 @@
 # Running Unit Tests in Intellij Idea
 
-Unit tests are meant to be run as part of the build system's code quality checks, and will be executed automatically whenever a Pull Request is submitted, as well as for nightly builds.
+Unit tests are meant to be run as part of the build system's code quality checks, and will be executed automatically whenever a Pull Request is submitted, as well as for the weekly Experimental builds.
 
 However, unit tests can also benefit developers while actively working on the code by providing quick notification of breaking changes or invalid code, in two ways:
 

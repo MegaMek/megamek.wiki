@@ -27,7 +27,7 @@ The launcher replaces downloading the full suite from the website or GitHub.
 
 It handles:
 
-* **All three programs in one place:** MegaMek, MegaMekLab and MekHQ.
+* **Everything in one place:** MegaMek, MegaMekLab, MekHQ and MekBay.
 * **Multiple installations:** keep more than one copy of the suite side by side.
 * **Java:** the launcher installs Java for you, so no more manual Java setup.
 * **One-click upgrades:** move to a new release with a single button press.

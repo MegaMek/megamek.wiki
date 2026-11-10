@@ -1,6 +1,8 @@
+> **Deprecated:** Nightly builds for players were retired in 51.01. If you want to test new features, use the weekly **Experimental** releases through the MegaMek Launcher instead. See [[Release Types: Core and Experimental|Milestone-Releases]]. This page is kept for reference.
+
 ## Nightly Build Schedule
 
-The *Nightly Build** is an automated process that compiles the latest version of the three projects codebase every night at **3:00 AM UTC**. These builds are created directly from the most recent code changes, meaning they include the latest features, fixes, and improvements. However, nightly builds are not as thoroughly tested as stable releases and may contain bugs or incomplete features.
+The **Nightly Build** is an automated process that compiles the latest version of the three projects codebase every night at **3:00 AM UTC**. These builds are created directly from the most recent code changes, meaning they include the latest features, fixes, and improvements. However, nightly builds are not as thoroughly tested as stable releases and may contain bugs or incomplete features.
 
 **Who Should Use Nightly Builds?**
 - **Test Pilots**: Players who enjoy testing the latest features and helping report bugs.

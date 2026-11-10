@@ -1,7 +1,9 @@
 # Updating to Adoptium (Eclipse Temurin Open Source Java)
 
-**Last updated:** May 2026  
+**Last updated:** November 2026  
 **See also:** [Java and MegaMek](https://github.com/MegaMek/megamek/wiki/Java-and-MegaMek) for the full version compatibility matrix.
+
+> **Using the MegaMek Launcher?** It installs Java for you, so you can skip this guide. See [[Release Types: Core and Experimental|Milestone-Releases]]. This guide is for anyone installing Java themselves.
 
 ---
 
@@ -31,11 +33,11 @@ Temurin is the free, open-source build of Java maintained by the Eclipse Foundat
 | MegaMek Version | Required Java |
 | --- | --- |
 | **0.50.x** | Java 17 LTS or newer (Java 21 LTS recommended) |
-| **0.51.0+** (next major) | Java 21 LTS |
+| **0.51.0+** (current) | Java 21 LTS |
 
-**Recommendation:** If your system supports it, install **Java 21 LTS**. It runs everything current and you'll be ready the moment 0.51.0 drops.
+**Recommendation:** If your system supports it, install **Java 21 LTS**. It runs every current release.
 
-**32-bit Windows users:** You can't use Java 21 — it dropped 32-bit support entirely. Stay on Java 17 LTS, and note that you'll be limited to the 0.50.x line once 0.51.0 ships.
+**32-bit Windows users:** You can't use Java 21 — it dropped 32-bit support entirely. Stay on Java 17 LTS, and note that you're limited to the 0.50.x line.
 
 **Java 25:** Not officially supported yet. We're actively testing it. Stick with Java 21 LTS for now.
 
