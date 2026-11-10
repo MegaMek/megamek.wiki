@@ -30,7 +30,7 @@ Temurin is the free, open-source build of Java maintained by the Eclipse Foundat
 
 | MegaMek Version | Required Java |
 | --- | --- |
-| **0.50.x** (current Milestone) | Java 17 LTS or newer (Java 21 LTS recommended) |
+| **0.50.x** | Java 17 LTS or newer (Java 21 LTS recommended) |
 | **0.51.0+** (next major) | Java 21 LTS |
 
 **Recommendation:** If your system supports it, install **Java 21 LTS**. It runs everything current and you'll be ready the moment 0.51.0 drops.

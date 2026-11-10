@@ -3,7 +3,7 @@
 * [[MegaMek and BattleTech]]
 * [[Contact us ‐ Social Media and Website locations]]
 * [Team members](https://github.com/orgs/MegaMek/people)
-* [[Milestone Releases]]
+* [[Release Types: Core and Experimental|Milestone-Releases]]
 * [[Unofficial or Non‐Canon Content Policy]]
 * [[I want to help]]
 * [[Guidelines for Developer‐Led AI Tool Usage in MegaMek]]

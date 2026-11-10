@@ -33,8 +33,8 @@ It’s crucial to read the directions carefully, especially Step 6, which covers
 We will continue using Java 17 until Fall 2026. If you choose to use a Java version beyond 17, it isn’t officially supported, and our standard response for issues will be to revert to Java 17. We recommend upgrading to Java 17 before the new release; if you are running 0.49.12-Development or later, it will run on Java 17.
 
 ## A Few Reminders
-### The Milestone System Summary
-Please see [this link](https://github.com/MegaMek/megamek/wiki/Milestone-Releases) for details on the replacement for the old Stable and Development cycle.
+### Release Types: Core and Experimental
+Starting with 51.01, Core and Experimental releases replace the Milestone system. Please see [this link](https://github.com/MegaMek/megamek/wiki/Milestone-Releases) for details.
 
 ### Pre-Release Notes for 0.50.0-Development Cycle (August 25, 2024)
 This post covers some of the key changes that are happening as we go into the 0.50.xx-Development cycle. Read more [here](https://megamek.org/2024/08/25/Pre-Release-Notes-for-0.50.0-Development.html).

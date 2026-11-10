@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-- **0.50.x (current Milestone)** → requires Java 17 (LTS) or newer
+- **0.50.x** → requires Java 17 (LTS) or newer
 - **0.51.0 and later** → requires Java 21 (LTS)
 - **Recommended:** Install **[Java 21 LTS via Adoptium Temurin](https://adoptium.net/temurin/releases?version=21&os=any&arch=any)**
 
@@ -22,7 +22,7 @@ When this wiki says "install Java," we mean Temurin.
 
 | MegaMek Version | Required Java | Java Released | Adoptium Support Through |
 | --- | --- | --- | --- |
-| **0.50.x** (current Milestone) | Java 17 (LTS) or newer | Sep 2021 | At least Oct 2027 |
+| **0.50.x** | Java 17 (LTS) or newer | Sep 2021 | At least Oct 2027 |
 | **0.51.0+** (next major) | Java 21 (LTS) | Sep 2023 | At least Oct 2029 |
 
 ## Java 25
@@ -55,7 +55,7 @@ The current step-by-step installation guide (Windows + Mac, with screenshots) li
 
 ## Legacy Version Information
 
-The following Java versions are no longer supported by any current MegaMek release. They are retained here for historical reference only. **If you are running any of these older MegaMek versions, please update to the current Milestone release.**
+The following Java versions are no longer supported by any current MegaMek release. They are retained here for historical reference only. **If you are running any of these older MegaMek versions, please update to the current Core release.**
 
 | MegaMek Version | Java | Status |
 | --- | --- | --- |
