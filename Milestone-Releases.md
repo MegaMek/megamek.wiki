@@ -21,7 +21,11 @@ Before getting into it, a reminder: all three programs are still in active devel
 
 ## The MegaMek Launcher
 
-The launcher replaces downloading the full suite from the website or GitHub. It handles:
+The launcher replaces downloading the full suite from the website or GitHub.
+
+![The MegaMek Launcher showing MegaMek, MegaMekLab and MekHQ in one window](https://megamek.org/assets/images/posts/2026/2026-11-02-the-megamek-launcher/launcher.png)
+
+It handles:
 
 * **All three programs in one place:** MegaMek, MegaMekLab and MekHQ.
 * **Multiple installations:** keep more than one copy of the suite side by side.
@@ -30,7 +34,19 @@ The launcher replaces downloading the full suite from the website or GitHub. It 
 * **Uninstalling old versions:** remove old installations with a click.
 * **Advanced settings:** available from the settings menu.
 
-For more detail and screenshots, see [Feature Highlight: The MegaMek Launcher](https://megamek.org/2026/11/02/Feature-Highlight-The-MegaMek-Launcher.html). Installation info is on the [Installation page](https://megamek.org/installation.html).
+### Multiple installations
+
+![The launcher managing several installations side by side](https://megamek.org/assets/images/posts/2026/2026-11-02-the-megamek-launcher/other_installations.png)
+
+### Uninstalling old versions
+
+![Uninstalling an old version from the launcher](https://megamek.org/assets/images/posts/2026/2026-11-02-the-megamek-launcher/uninstall.png)
+
+### Advanced settings
+
+![The launcher's settings menu](https://megamek.org/assets/images/posts/2026/2026-11-02-the-megamek-launcher/settings_menu.png)
+
+For more detail, see [Feature Highlight: The MegaMek Launcher](https://megamek.org/2026/11/02/Feature-Highlight-The-MegaMek-Launcher.html). Installation info is on the [Installation page](https://megamek.org/installation.html).
 
 ## Why We Changed
 
