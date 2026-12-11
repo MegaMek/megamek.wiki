@@ -101,13 +101,15 @@ The project has invested significant effort in modernizing the codebase. Don't l
 
 This section covers all non-code contributions where AI tools are involved. That includes unit fluff text, factory and manufacturer data, component assignments, planetary and system data in MekHQ, and other game data across the MegaMek suite.
 
+> **Update:** We have removed all AI-generated unit fluff text from the MegaMek Suite.
+
 ### B1. Deriving Lore from Source Materials
 
 **The MegaMek suite is an unofficial program and is NOT a canon source of BattleTech material.** Fluff text in MegaMek and system data in MekHQ should never be treated as official lore. MegaMek is a fan-created, unofficial project that is not affiliated with, endorsed by, or licensed by The Topps Company, Inc., Catalyst Game Labs, or Microsoft Corporation.
 
 The fluff we write tells the story of a unit or system within the game to support the player's experience. The developers may create fluff that supports the story of a unit or system in-universe using derived canon material. For example, if canon lists an extinction date for a unit but the game needs context for why that unit might still appear on a battlefield, the fluff can address that. Similarly, MekHQ system descriptions are written from canonical source information to give players context for the worlds they operate in during campaigns. We are telling these stories for gameplay purposes, not publishing official lore. Where a system description has a known canonical source, that source is tagged in the data.
 
-When a player clicks on a unit in MegaMek or views a system in MekHQ, they see a description of what it is and what it does. Those descriptions draw on widely known setting information like introduction dates, manufacturers, historical events, and planetary details. They are developed by human developers using AI tools and reviewed to produce original text.
+When a player clicks on a unit in MegaMek or views a system in MekHQ, they see a description of what it is and what it does. Those descriptions draw on widely known setting information like introduction dates, manufacturers, historical events, and planetary details. MekHQ system descriptions are developed by human developers using AI tools and reviewed to produce original text. Unit descriptions no longer include AI-generated text.
 
 Every unit in MegaMek includes a link to its entry on the Master Unit List. From there, players can find which books feature that unit and follow links to the official Catalyst Game Labs store. We want players to discover and support the published products that make this universe what it is.
 
@@ -167,6 +169,8 @@ Artists who have contributed to the MegaMek Suite include Sp00ky777, Eldon Cowgu
 ### C3. Portrait Packs
 
 The pilot portrait packs are the one exception to the generative AI art rule. The base images were sourced in 2020 from Generated Photos, a licensed service that uses licensed source images for its training data. Those images were paid for and then substantially reworked by Saxarba, a paid human artist, into the final portraits.
+
+The portrait packs are no longer included with the MegaMek Suite. They are now an optional download for players who want them.
 
 ---
 
