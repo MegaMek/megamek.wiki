@@ -168,7 +168,11 @@ Artists who have contributed to the MegaMek Suite include Sp00ky777, Eldon Cowgu
 
 ### C3. Portrait Packs
 
-The pilot portrait packs are the one exception to the generative AI art rule. The base images were sourced in 2020 from Generated Photos, a licensed service that uses licensed source images for its training data. Those images were paid for and then substantially reworked by Saxarba, a paid human artist, into the final portraits.
+The pilot portrait packs are the one exception to the generative AI art rule. This is how they came about.
+
+In 2020 MegaMek needed a few thousand pilot faces. The community portrait packs in use then were built from photos of actors and other real people, which raised legal concerns. We looked for base images that were as ethically sourced as we could get, and chose Generated Photos (Icons8). Its face generator was trained on photos the company took of people in its own studio. The images were paid for by the project lead and donated to the project.
+
+Saxarba, a paid human artist, then reworked the faces into the final portraits. Saxarba removed the backgrounds, added BattleTech outfits and new backgrounds, and applied a finishing filter. The 1,379 portraits shipped with v0.47.12 in November 2020. The release notes said at the time: "A big thanks to Saxarba for taking generic computer generated faces and turning them into a BattleTech feel."
 
 The portrait packs are no longer included with the MegaMek Suite. They are now an optional download for players who want them.
 
