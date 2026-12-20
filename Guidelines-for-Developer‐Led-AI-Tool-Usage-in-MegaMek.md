@@ -20,14 +20,17 @@ AI tools face this same challenge in a different way. Every time an AI tool open
 
 This is the fundamental reason we require established developers to be the ones using AI tools. The developer provides what the AI cannot: memory of past decisions, understanding of the codebase, knowledge of the BattleTech game system and tabletop rules, and the ability to research and interpret nuanced discussions across forums, chats, and community sources. They can guide the AI with the right context and catch its mistakes before they reach the project.
 
+If you are not on the Dev team, do not use AI tools on a contribution. Contributions you have written yourself are very welcome. The pull request template asks you to confirm this with its "Outside contributors only" box.
+
 ### 2. Mandatory Disclosure
 
 **All work that used AI tools must be clearly labeled.**
 
-* PRs that involved AI tools must be labeled in the title or description (e.g., "[AI-Assisted]")
-* All such PRs will be labeled as AI Code or AI Data as appropriate
+* PRs that involved AI tools get the **AI Assisted Development** label. The label is the disclosure, so no AI attribution line (such as "Generated with ...") is added to the PR, its commits or review replies
+* Once the change has been tested in game, the PR also gets the **AI ready for Review** label
 * Any PR with AI help, the whole PR will be considered an AI implementation
 * Reviewers need to know so they can apply appropriate scrutiny
+* Outside contributors tick the "Outside contributors only" box in the pull request template to confirm they did not use AI tools. A PR from outside the Dev team with that box unticked will be asked to confirm before it is reviewed
 
 ### 3. Responsibility
 
